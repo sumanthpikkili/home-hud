@@ -1,19 +1,96 @@
 {
- "updated": "2026-12-01T12:08:20.639Z",
+ "updated": "2026-12-02T11:16:51.135Z",
  "items": [
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Russian missile attacks kill 5 in Ukraine, leading to early morning panic in Kyiv",
-   "time": "2026-12-01T11:33:53.000Z",
-   "link": "https://www.cbc.ca/news/world/russia-ukraine-missile-attack-day-1742-9.7442876"
+   "title": "Home invasions have Toronto on edge. Why are they so hard to solve?",
+   "time": "2026-12-02T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/toronto/home-invasions-have-toronto-on-edge-why-are-they-so-hard-to-solve-9.7443801"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Charges over fatal Didcot Power Station collapse",
-   "time": "2026-12-01T12:05:59.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqlykdg89g4jo"
+   "title": "Premier League panel backs Yoro red despite FA overturning ban",
+   "time": "2026-12-02T11:03:18.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "New 'Chonk Finder' app maps neighbourhood cats in cities around the world",
+   "time": "2026-12-01T14:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/british-columbia/chonk-finder-cat-app-victoria-b-c-9.7439828"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+   "time": "2026-12-02T10:51:48.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "How traditional seal hunts are helping fight the mental health crisis in northern Quebec",
+   "time": "2026-12-02T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/montreal/saqijuq-kuujjuaq-on-the-land-program-inuit-youth-hunting-tradition-9.7436086"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Failure to investigate Digwa gunshots referred to watchdog",
+   "time": "2026-12-02T10:58:40.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw30gj38vq1po"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "P.E.I. farmers tap into mapping technology to manage expenses",
+   "time": "2026-12-01T10:00:00.000Z",
+   "link": "https://www.cbc.ca/player/play/9.7442232"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+   "time": "2026-12-02T07:15:18.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "When it comes to keeping kids active, Canada gets a D+, new global report card finds",
+   "time": "2026-12-02T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/health/canada-youth-physical-activity-report-card-9.7444002"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Open second bank account in case of cyber shutdown, AI minister advises",
+   "time": "2026-12-02T10:56:34.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "A weekend of earthquakes rattled the Pacific Coast. Does that mean the 'Big One' is closer?",
+   "time": "2026-11-30T22:34:29.000Z",
+   "link": "https://www.cbc.ca/news/canada/british-columbia/earthquake-pacific-coast-preparation-9.7442057"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "time": "2026-12-02T04:40:45.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "Huge storm causes flooding, mudslides in Southern California, leaving 1 person presumed dead",
+   "time": "2026-12-02T03:28:21.000Z",
+   "link": "https://www.cbc.ca/news/world/southern-california-storm-floods-9.7443616"
   },
   {
    "source": "CBC",
@@ -25,23 +102,51 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "How Nvidia became a money-making machine worth trillions",
-   "time": "2026-12-01T10:22:28.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do"
+   "title": "Could hackers take control of your car?",
+   "time": "2026-12-02T00:49:42.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "She miscarried on a flight to get health care. It spotlights gaps in coverage faced by migrants",
-   "time": "2026-12-01T10:00:16.000Z",
-   "link": "https://www.cbc.ca/news/canada/nova-scotia/she-miscarried-on-a-flight-to-get-health-care-spotlighting-migrant-coverage-gaps-9.7354998"
+   "title": "Singer nails her 2nd chance at O Canada | The Moment",
+   "time": "2026-12-02T03:05:02.000Z",
+   "link": "https://www.cbc.ca/player/play/9.7444368"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
-   "time": "2026-12-01T11:49:59.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no"
+   "title": "Former church worker to face murder retrial over death of university lecturer",
+   "time": "2026-12-02T10:50:46.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckreg328zy25o"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Banff superintendent received verbal warning for off-leash dog, no evidence of internal review: documents",
+   "time": "2026-11-30T13:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/calgary/banff-national-park-superintendent-salman-rasheed-dog-parks-canada-9.7418240"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Tech Life",
+   "time": "2026-12-01T20:30:00.000Z",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyy"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "This senator wants to decriminalize HIV non-disclosure. He says the law hasn't kept up with science",
+   "time": "2026-12-02T02:37:40.000Z",
+   "link": "https://www.cbc.ca/news/health/canada-hiv-non-disclosure-decriminalization-9.7443457"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+   "time": "2026-12-02T10:48:04.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o"
   },
   {
    "source": "CBC",
@@ -53,23 +158,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-   "time": "2026-12-01T08:40:34.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko"
+   "title": "Canada warns some public websites may go offline after AI cyber threats",
+   "time": "2026-12-01T19:35:47.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Why more businesses are offering seniors' deals to people aged 50-plus",
-   "time": "2026-12-01T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/seniors-discounts-offers-marketing-9.7442190"
+   "title": "Investor arranged texts from phone of 'Crypto King' during kidnapping, Crown alleges",
+   "time": "2026-12-02T01:17:38.000Z",
+   "link": "https://www.cbc.ca/news/canada/toronto/akil-heywood-cross-examination-9.7444207"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Nandy will demand explanation from Channel 4 if Huw Edwards unchallenged in documentary",
-   "time": "2026-12-01T11:49:06.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmd617633dp5o"
+   "title": "Exeter hold talks with Nowell over return",
+   "time": "2026-12-02T10:39:32.000Z",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ck8dvy0yq4zmo"
   },
   {
    "source": "CBC",
@@ -81,23 +186,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "DWP cyber attack likely carried out using AI, says Burnham",
-   "time": "2026-11-30T18:23:03.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o"
+   "title": "How Nvidia became a money-making machine worth trillions",
+   "time": "2026-12-01T10:22:28.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Blue Jays add 3 more contracts as lockout looms over MLB",
-   "time": "2026-12-01T09:00:00.000Z",
-   "link": "https://www.cbc.ca/sports/baseball/mlb/blue-jays-free-agent-signings-9.7442251"
+   "title": "Toronto-area trading card store owners devastated after thieves ram vehicles into shops, steal merchandise",
+   "time": "2026-12-02T00:49:06.000Z",
+   "link": "https://www.cbc.ca/news/canada/toronto/break-ins-trading-card-stores-9.7444146"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
-   "time": "2026-12-01T11:36:02.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmn907005893o"
+   "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+   "time": "2026-12-02T10:18:44.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo"
   },
   {
    "source": "CBC",
@@ -109,23 +214,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-   "time": "2026-11-30T10:17:10.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo"
+   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+   "time": "2026-12-01T08:40:34.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "CBC News is impartial, fair, balanced? Prove it",
-   "time": "2026-12-01T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/editorsblog/cbc-opens-new-world-bureaus-9.7442176"
+   "title": "P.E.I. couple says they’re living in fear, with youths seemingly targeting their home",
+   "time": "2026-12-02T00:30:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-east-royalty-family-youths-target-home-9.7443742"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Tiger victim's family start mental health campaign",
-   "time": "2026-12-01T11:22:41.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq62p02j6g51o"
+   "title": "Judges to be legally required to dispel rape myths under government plans",
+   "time": "2026-12-02T09:39:54.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cj752v3zvdxpo"
   },
   {
    "source": "CBC",
@@ -137,23 +242,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Pensions and benefits services still down after 'cyber incident'",
-   "time": "2026-11-28T16:01:09.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o"
+   "title": "DWP cyber attack likely carried out using AI, says Burnham",
+   "time": "2026-11-30T18:23:03.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Mpox cases are going up once again. How long is it infectious for? Do you need another vaccine dose?",
-   "time": "2026-12-01T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/health/mpox-cases-rising-canada-9.7441916"
+   "title": "Former chief trade negotiator warns of 'danger spots' in Canada's U.S. strategy",
+   "time": "2026-12-02T00:22:52.000Z",
+   "link": "https://www.cbc.ca/news/politics/steve-verheul-chat-9.7444091"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "French mother sentenced to 16 years for role as IS propagandist",
-   "time": "2026-12-01T11:16:35.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno"
+   "title": "Victims' groups welcome Channel 4 dropping Huw Edwards documentary after backlash",
+   "time": "2026-12-02T09:39:51.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo"
   },
   {
    "source": "CBC",
@@ -165,121 +270,9 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-   "time": "2026-11-28T11:35:34.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Ottawa says it has detected suspected AI-assisted cyberattack, may take some services offline",
-   "time": "2026-12-01T03:58:36.000Z",
-   "link": "https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Nearly 200 rescued from flooded retail park as rain disruption continues",
-   "time": "2026-12-01T10:56:33.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "First Nation in Ontario turns to digital mapping to defend traditional territory in Ring of Fire mining area",
-   "time": "2026-11-29T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/science/neskantaga-ring-of-fire-mapping-9.7439416"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-   "time": "2026-11-28T01:30:50.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Patient had acute kidney injury after donation at commercial plasma clinic, Manitoba doctors say in report",
-   "time": "2026-12-01T03:26:21.000Z",
-   "link": "https://www.cbc.ca/news/canada/manitoba/plasma-donation-adverse-reaction-kidney-9.7442804"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Emergency alerts to mobiles should be sent in English first and Welsh second, PM says",
-   "time": "2026-12-01T10:52:51.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6jeqkq7jxx7o"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "4.9 magnitude earthquake shakes Watson Lake, Yukon",
-   "time": "2026-11-28T21:31:06.000Z",
-   "link": "https://www.cbc.ca/news/canada/4-9-magnitude-earthquake-shakes-watson-lake-yukon-9.7440621"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Tech Now",
-   "time": "2026-11-28T01:00:00.000Z",
-   "link": "https://www.bbc.co.uk/iplayer/episode/m00353dd"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "He invited a therapist to Friendsgiving | The Moment",
-   "time": "2026-12-01T03:02:46.000Z",
-   "link": "https://www.cbc.ca/player/play/9.7442803"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "'Entire world' needs to see answers from VAR - Maresca",
-   "time": "2026-12-01T10:48:48.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwr5gzn49pjzo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "Building a neutrino telescope off the B.C. coast, and more",
-   "time": "2026-11-27T21:27:52.000Z",
-   "link": "https://www.cbc.ca/radio/quirks/neutrino-king-tides-wingless-ant-9.7438882"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Why is there a shortage of 'wizard' elevator mechanics?",
-   "time": "2026-11-27T00:02:19.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "B.C. finance minister announces independent panel to review province's fiscals",
-   "time": "2026-12-01T01:55:54.000Z",
-   "link": "https://www.cbc.ca/news/canada/british-columbia/peter-milobar-independent-panel-fiscal-situation-9.7442570"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Thames Water's lenders submit last ditch rescue plan",
-   "time": "2026-12-01T10:46:08.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "New study says Earth’s frozen water system is at a breaking point",
-   "time": "2026-11-27T11:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/saskatchewan/earth-frozen-water-system-breaking-point-9.7436890"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Asia made a big AI bet on Nvidia. What happens now?",
-   "time": "2026-11-26T23:08:12.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo"
+   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "time": "2026-11-30T10:17:10.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo"
   }
  ]
 }
