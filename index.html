@@ -58,34 +58,104 @@ body.no-hex #hex{-webkit-animation:none;animation:none;}
   -webkit-transition:opacity 2s ease;transition:opacity 2s ease;}
 #tickerWrap{position:relative;overflow:hidden;height:4.7rem;-webkit-flex:none;flex:none;margin:.9rem -1.5rem 0;-webkit-transition:opacity 2s ease;transition:opacity 2s ease;}
 
-/* ---------- calendar and notes screens (fade in over #main + #lower) ---------- */
-#main{-webkit-transition:opacity 1.2s ease;transition:opacity 1.2s ease;}
-#calView,#notesView{position:absolute;left:1.5rem;right:1.5rem;top:6.5rem;bottom:5.6rem;opacity:0;visibility:hidden;
+/* ---------- calendar and notes screens (glide in over #main + #lower) ---------- */
+#main,#lower{-webkit-transition:opacity .7s ease,-webkit-transform .9s cubic-bezier(.2,.8,.2,1);transition:opacity .7s ease,transform .9s cubic-bezier(.2,.8,.2,1);}
+body.cal #main,body.cal #lower,body.notes #main,body.notes #lower{opacity:0;-webkit-transform:scale(.96);transform:scale(.96);}
+.xv{position:absolute;left:1.5rem;right:1.5rem;top:6.5rem;bottom:5.6rem;opacity:0;visibility:hidden;
   display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;
-  -webkit-transition:opacity 1.2s ease,visibility 0s linear 1.2s;transition:opacity 1.2s ease,visibility 0s linear 1.2s;}
-body.cal #main,body.cal #lower,body.notes #main,body.notes #lower{opacity:0;}
-body.cal #calView,body.notes #notesView{opacity:1;visibility:visible;-webkit-transition:opacity 1.2s ease;transition:opacity 1.2s ease;}
-#calView .ph,#notesView .ph{margin-bottom:.8rem;}
-#calNow{font-size:1.5rem;color:#e6f9ff;margin-left:.8rem;}
-#calDays{-webkit-flex:1;flex:1;display:-webkit-flex;display:flex;min-height:0;}
-.cday{-webkit-flex:1;flex:1;min-width:0;margin-left:.6rem;padding:.7rem .6rem;overflow:hidden;}
-.cday:first-child{margin-left:0;border-color:rgba(0,229,255,.6);}
-.cday .lbl{margin-bottom:.6rem;white-space:nowrap;}
-.cday:first-child .lbl{color:#00e5ff;}
-.cev{font-size:1.1rem;line-height:1.3;padding:.35rem .5rem;margin-bottom:.45rem;border-left:.2rem solid #00e5ff;
-  background:rgba(0,229,255,.07);color:#dff6ff;word-wrap:break-word;overflow-wrap:break-word;}
-.cev b{font-weight:400;color:#8fc9db;margin-right:.35rem;}
-.cev.ad{background:rgba(255,179,0,.09);}
-.cmore{font-size:.75rem;letter-spacing:.16em;color:#5f93a6;}
-#notesBox{-webkit-flex:1;flex:1;min-height:0;overflow:hidden;display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;
-  -webkit-align-content:flex-start;align-content:flex-start;margin:0 -.3rem;}
-.npanel{-webkit-flex:1 1 20rem;flex:1 1 20rem;margin:0 .3rem .6rem;max-height:100%;overflow:hidden;}
-.npanel .pt{display:block;margin-bottom:.6rem;white-space:normal;}
-.nlines{-webkit-column-width:13rem;-moz-column-width:13rem;column-width:13rem;-webkit-column-gap:1.6rem;-moz-column-gap:1.6rem;column-gap:1.6rem;}
-.nl{position:relative;padding-left:1.2rem;margin-bottom:.3rem;font-size:1.15rem;line-height:1.4;color:#dff6ff;word-wrap:break-word;
-  -webkit-column-break-inside:avoid;page-break-inside:avoid;break-inside:avoid;}
-.nl:before{content:"";position:absolute;left:0;top:.45em;width:.5rem;height:.5rem;border:1px solid #00e5ff;}
-.nempty{font-size:.9rem;color:#5f93a6;}
+  -webkit-transition:opacity .5s ease,visibility 0s linear .5s;transition:opacity .5s ease,visibility 0s linear .5s;}
+body.cal #calView,body.notes #notesView{opacity:1;visibility:visible;-webkit-transition:opacity .5s ease .2s;transition:opacity .5s ease .2s;}
+.rise{opacity:0;}
+body.cal #calView .rise,body.notes #notesView .rise{-webkit-animation:rise .85s cubic-bezier(.16,1,.3,1) both;animation:rise .85s cubic-bezier(.16,1,.3,1) both;}
+.xv.calm .rise{-webkit-animation:none;animation:none;opacity:1;}
+@-webkit-keyframes rise{from{opacity:0;-webkit-transform:translate3d(0,1.6rem,0) scale(.97);}to{opacity:1;-webkit-transform:none;}}
+@keyframes rise{from{opacity:0;transform:translate3d(0,1.6rem,0) scale(.97);}to{opacity:1;transform:none;}}
+
+/* view header */
+.xh{display:-webkit-flex;display:flex;-webkit-align-items:flex-end;align-items:flex-end;-webkit-justify-content:space-between;justify-content:space-between;margin-bottom:1.1rem;-webkit-flex:none;flex:none;}
+.xk{font-size:.72rem;letter-spacing:.42em;text-transform:uppercase;color:#00e5ff;}
+.xt{font-size:2.3rem;font-weight:200;color:#eafcff;line-height:1.15;margin-top:.15rem;}
+.xm{text-align:right;}
+.xclock{font-size:2rem;font-weight:200;color:#eafcff;line-height:1;}
+.xm .pc{display:block;margin-top:.45rem;}
+
+/* glass card */
+.gl{position:relative;overflow:hidden;border-radius:1rem;border:1px solid rgba(0,229,255,.13);
+  background:linear-gradient(155deg,rgba(0,229,255,.085) 0%,rgba(3,16,28,.6) 42%,rgba(0,34,52,.4) 100%);
+  box-shadow:0 1rem 2.6rem rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.05);}
+
+/* calendar: today panel */
+#calBody{-webkit-flex:1;flex:1;display:-webkit-flex;display:flex;min-height:0;}
+#calToday{width:31%;-webkit-flex:none;flex:none;margin-right:1.1rem;padding:1.5rem 1.6rem;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;}
+.td-top{display:-webkit-flex;display:flex;-webkit-align-items:flex-end;align-items:flex-end;-webkit-flex:none;flex:none;}
+.td-num{font-size:6rem;font-weight:100;line-height:.8;color:#eafcff;margin-right:1.1rem;}
+.td-dow{font-size:1.2rem;letter-spacing:.3em;color:#00e5ff;text-transform:uppercase;}
+.td-mon{font-size:.78rem;letter-spacing:.3em;color:#5f93a6;text-transform:uppercase;margin-top:.4rem;}
+.nx{margin-top:1.4rem;padding:1.05rem 1.15rem;border-radius:.8rem;background:rgba(0,229,255,.08);border:1px solid rgba(0,229,255,.24);-webkit-flex:none;flex:none;}
+.nx-k{font-size:.64rem;letter-spacing:.36em;color:#5fd4f0;text-transform:uppercase;}
+.nx-t{font-size:1.5rem;color:#fff;margin:.4rem 0 .35rem;line-height:1.25;word-wrap:break-word;overflow-wrap:break-word;}
+.nx-w{font-size:.95rem;color:#8fc9db;}
+.nx-w b{font-weight:400;color:#ffb300;}
+.tl{margin-top:1.3rem;-webkit-flex:1;flex:1;min-height:0;overflow:hidden;position:relative;padding-left:1.4rem;}
+.tl:before{content:"";position:absolute;left:.32rem;top:.5rem;bottom:0;width:1px;background:linear-gradient(rgba(0,229,255,.5),rgba(0,229,255,0));}
+.ti{position:relative;margin-bottom:.85rem;font-size:1.08rem;color:#e6f9ff;line-height:1.3;word-wrap:break-word;overflow-wrap:break-word;}
+.ti small{display:block;font-size:.72rem;letter-spacing:.16em;color:#5f93a6;margin-bottom:.1rem;}
+.ti i{position:absolute;left:-1.4rem;top:.3rem;width:.62rem;height:.62rem;border-radius:50%;border:2px solid #00e5ff;background:#02060d;}
+.ti.past{opacity:.35;}
+.ti.now i{background:#00e5ff;box-shadow:0 0 .9rem #00e5ff;}
+.ti.now small{color:#00e5ff;}
+.tl-empty{font-size:1rem;color:#5f93a6;}
+
+/* calendar: the next six days */
+#calDays{-webkit-flex:1;flex:1;display:-webkit-flex;display:flex;min-width:0;}
+.xd{-webkit-flex:1;flex:1;min-width:0;margin-left:.75rem;padding:1.1rem .75rem;}
+.xd:first-child{margin-left:0;}
+.xd-h{margin-bottom:1rem;}
+.xd-n{font-size:2.3rem;font-weight:100;color:#eafcff;line-height:1;}
+.xd-d{font-size:.68rem;letter-spacing:.26em;color:#5f93a6;text-transform:uppercase;margin-top:.35rem;white-space:nowrap;}
+.xd.we .xd-d{color:#ffb300;}
+.ce{padding:.55rem .65rem .6rem .9rem;margin-bottom:.55rem;border-radius:.6rem;font-size:1rem;line-height:1.3;color:#eafcff;word-wrap:break-word;overflow-wrap:break-word;}
+.ce small{display:block;font-size:.68rem;letter-spacing:.12em;margin-bottom:.15rem;}
+.ce.ad{border-radius:2rem;padding:.35rem .8rem;font-size:.88rem;}
+.xd-more{font-size:.7rem;letter-spacing:.2em;color:#5f93a6;margin-top:.2rem;}
+.xd-free{font-size:.85rem;color:#3d6876;letter-spacing:.08em;}
+
+/* notes */
+#notesBox{-webkit-flex:1;flex:1;min-height:0;overflow:hidden;display:-webkit-flex;display:flex;}
+.ncol{-webkit-flex:1;flex:1;min-width:0;margin-left:1.1rem;}
+.ncol:first-child{margin-left:0;}
+.nc{padding:1.25rem 1.35rem 1.15rem;margin-bottom:1.1rem;}
+.nc-glow{position:absolute;left:0;right:0;top:0;height:2px;}
+.nc-h{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;margin-bottom:.95rem;}
+.nc-ic{width:2.4rem;height:2.4rem;border-radius:.7rem;-webkit-flex:none;flex:none;margin-right:.9rem;
+  display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;font-size:1.15rem;font-weight:400;}
+.nc-t{-webkit-flex:1;flex:1;min-width:0;font-size:1.5rem;font-weight:300;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.nc-c{-webkit-flex:none;flex:none;margin-left:.7rem;font-size:.66rem;letter-spacing:.2em;padding:.32rem .7rem;border-radius:1rem;border:1px solid;}
+.nli{position:relative;padding:.45rem 0 .45rem 2rem;font-size:1.12rem;line-height:1.35;color:#e6f9ff;border-top:1px solid rgba(255,255,255,.05);word-wrap:break-word;overflow-wrap:break-word;}
+.nli:first-child{border-top:0;}
+.nli i{position:absolute;left:0;top:.62rem;width:1.05rem;height:1.05rem;border-radius:50%;border:1.5px solid;}
+.chips{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;margin:-.25rem;}
+.chip{margin:.25rem;padding:.45rem .9rem;border-radius:2rem;font-size:1.05rem;color:#eafcff;border:1px solid;}
+.nc-empty{font-size:.95rem;color:#5f93a6;}
+
+/* screen switch: progress pager in the header, light sweep across the glass */
+#pager{display:none;}
+body.rot #pager{display:-webkit-flex;display:flex;}
+.pg{margin:0 .5rem;opacity:.4;-webkit-transition:opacity .6s ease;transition:opacity .6s ease;}
+.pg.on{opacity:1;}
+.pg b{display:block;font-size:.6rem;letter-spacing:.32em;font-weight:400;color:#8fc9db;text-transform:uppercase;margin-bottom:.4rem;}
+.pg.on b{color:#00e5ff;}
+.pg i{display:block;width:4.6rem;height:2px;border-radius:2px;overflow:hidden;background:rgba(0,229,255,.18);}
+.pg s{display:block;height:100%;background:#00e5ff;-webkit-transform-origin:0 50%;transform-origin:0 50%;-webkit-transform:scaleX(0);transform:scaleX(0);}
+.pg.on s{-webkit-animation:fill 30s linear both;animation:fill 30s linear both;}
+@-webkit-keyframes fill{from{-webkit-transform:scaleX(0);}to{-webkit-transform:scaleX(1);}}
+@keyframes fill{from{transform:scaleX(0);}to{transform:scaleX(1);}}
+#sweep{position:fixed;left:0;right:0;top:0;height:2px;z-index:6;opacity:0;pointer-events:none;
+  background:linear-gradient(90deg,rgba(0,229,255,0),#00e5ff 30%,#c8f8ff 50%,#00e5ff 70%,rgba(0,229,255,0));
+  box-shadow:0 0 1.2rem #00e5ff,0 0 3rem rgba(0,229,255,.45);}
+#sweep.go{-webkit-animation:sweep 1.1s cubic-bezier(.6,0,.3,1) both;animation:sweep 1.1s cubic-bezier(.6,0,.3,1) both;}
+@-webkit-keyframes sweep{0%{opacity:0;-webkit-transform:translate3d(0,8vh,0);}15%{opacity:1;}80%{opacity:.7;}100%{opacity:0;-webkit-transform:translate3d(0,88vh,0);}}
+@keyframes sweep{0%{opacity:0;transform:translate3d(0,8vh,0);}15%{opacity:1;}80%{opacity:.7;}100%{opacity:0;transform:translate3d(0,88vh,0);}}
 
 /* ---------- reveal-on-load ---------- */
 .rv{opacity:0;}
@@ -408,6 +478,7 @@ body.night .clk-main{color:#d6f3fa;}
       <div class="greeting" id="greeting">Good evening, <b>Friend</b></div>
       <div class="subline"><i class="caret"></i><span id="subTxt">All systems nominal</span></div>
     </div>
+    <div id="pager"></div>
     <div class="status">
       <span class="st"><i class="dot" id="netDot"></i><b id="netTxt" style="margin-left:0">ONLINE</b></span>
       <span class="st">WX<b id="wxUpd">--:--</b></span>
@@ -518,14 +589,20 @@ body.night .clk-main{color:#d6f3fa;}
   </div>
 
   <!-- CALENDAR SCREEN (rotates with the main screen when CONFIG.calendar is set up) -->
-  <section id="calView">
-    <div class="ph"><span class="pt">Schedule</span><span id="calNow" class="mono"></span><span class="pl"></span><span class="pc mono" id="calStat">CAL</span></div>
-    <div id="calDays"></div>
+  <section id="calView" class="xv">
+    <div class="xh rise">
+      <div><div class="xk">Schedule</div><div class="xt" id="calTitle">This week</div></div>
+      <div class="xm"><div class="xclock mono" id="calClock"></div><span class="pc mono" id="calStat">CAL</span></div>
+    </div>
+    <div id="calBody"><div id="calToday" class="gl"></div><div id="calDays"></div></div>
   </section>
 
   <!-- NOTES SCREEN (notes and lists sent by the iPhone Shortcut) -->
-  <section id="notesView">
-    <div class="ph"><span class="pt">Notes</span><span class="pl"></span><span class="pc mono" id="notesStat">NOTES</span></div>
+  <section id="notesView" class="xv">
+    <div class="xh rise">
+      <div><div class="xk">Notes &amp; lists</div><div class="xt" id="notesTitle">&nbsp;</div></div>
+      <div class="xm"><div class="xclock mono" id="notesClock"></div><span class="pc mono" id="notesStat">NOTES</span></div>
+    </div>
     <div id="notesBox"></div>
   </section>
 
@@ -546,6 +623,7 @@ body.night .clk-main{color:#d6f3fa;}
   </div>
 </div>
 
+<div id="sweep"></div>
 <div id="dim"></div>
 <div id="fps" class="mono"></div>
 
@@ -1979,41 +2057,105 @@ var CONFIG = {
     if (CONFIG.use24Hour) { return pad2(p.h) + ':' + pad2(p.mi); }
     return ((p.h % 12) || 12) + (p.mi ? ':' + pad2(p.mi) : '') + (p.h < 12 ? 'a' : 'p');
   }
-  // Each extra screen: id (also its ?mode= name), body class, CONFIG key, localStorage key, data check, render.
+  function until(ms) {
+    var m = Math.max(1, Math.round((ms - Date.now()) / 60000));
+    return m < 60 ? m + ' min' : Math.floor(m / 60) + ' h' + (m % 60 ? ' ' + (m % 60) + ' min' : '');
+  }
+  function rgba(hex, a) {
+    var m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(String(hex || '').replace(/^#?([0-9a-f])([0-9a-f])([0-9a-f])$/i, '$1$1$2$2$3$3'));
+    if (!m) { m = [0, '00', 'e5', 'ff']; }
+    return 'rgba(' + parseInt(m[1], 16) + ',' + parseInt(m[2], 16) + ',' + parseInt(m[3], 16) + ',' + a + ')';
+  }
+  function mk(tag, cl, txt, parent) {
+    var e = D.createElement(tag);
+    if (cl) { e.className = cl; }
+    if (hasVal(txt)) { e.textContent = txt; }
+    if (parent) { parent.appendChild(e); }
+    return e;
+  }
+  function rise(el, i) { el.classList.add('rise'); css(el, 'animationDelay', (0.12 + i * 0.07).toFixed(2) + 's'); return el; }
+  function clear(el) { while (el.firstChild) { el.removeChild(el.firstChild); } }
+  var DOWS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  var DOWL = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var MONS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  var NOTE_COLORS = ['#4dffb5', '#00e5ff', '#ffb300', '#b48cff', '#ff7aa8'];
+  function stamp(at) { return ymd(zParts(at)) === ymd(zParts()) ? fmtMs(at) : MONS[zParts(at).mo - 1] + ' ' + zParts(at).d; }
+
+  // Each extra screen: id (also its ?mode= name), body class, CONFIG key, localStorage key, data check, render(animate).
   var Cal = {
     id: 'calendar', cls: 'cal', store: 'hud_cal', data: null,
     cfg: function () { return CONFIG.calendar || {}; },
     valid: function (d) { return d && isArr(d.events) && isArr(d.cals); },
     has: function () { return !!Cal.data; }, // an empty week still shows
-    render: function () {
-      var d = Cal.data, max = +Cal.cfg().maxPerDay || 7, box = $('calDays'), p = zParts(), base = Date.UTC(p.y, p.mo - 1, p.d);
-      var DOW = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'], days = [], i, j, t, ev, a, b, col, el, list;
-      for (i = 0; i < 7; i++) { t = new Date(base + i * 86400000); days.push({ key: t.toISOString().slice(0, 10), dow: t.getUTCDay(), d: t.getUTCDate(), evs: [] }); }
+    render: function (anim) {
+      var d = Cal.data, max = +Cal.cfg().maxPerDay || 6, p = zParts(), now = Date.now(), base = Date.UTC(p.y, p.mo - 1, p.d);
+      var days = [], i, j, t, ev, a, b, k = 0, col, h, el, w, tp, tl, nx, next = null, nextDay = 0, list, shown;
+      cls($('calView'), 'calm', !anim);
+      for (i = 0; i < 7; i++) { t = new Date(base + i * 86400000); days.push({ key: t.toISOString().slice(0, 10), dow: t.getUTCDay(), d: t.getUTCDate(), mo: t.getUTCMonth(), evs: [] }); }
       for (j = 0; j < d.events.length; j++) {
         ev = d.events[j];
         if (typeof ev.s === 'string') { a = ev.s; b = ev.e > ev.s ? ev.e : ev.s + '~'; } // all-day: end date is exclusive
         else { a = ymd(zParts(ev.s)); b = ymd(zParts(Math.max(ev.s, ev.e - 1))) + '~'; }
         for (i = 0; i < 7; i++) { if (days[i].key >= a && days[i].key < b) { days[i].evs.push(ev); } }
       }
-      while (box.firstChild) { box.removeChild(box.firstChild); }
       for (i = 0; i < 7; i++) {
-        col = D.createElement('div'); col.className = 'panel cday';
-        el = D.createElement('div'); el.className = 'lbl'; el.textContent = (i === 0 ? 'Today' : DOW[days[i].dow]) + ' ' + days[i].d; col.appendChild(el);
-        list = days[i].evs.sort(function (x, y) { return (typeof x.s === 'string' ? -1 : x.s) - (typeof y.s === 'string' ? -1 : y.s); });
-        for (j = 0; j < list.length && j < max; j++) { col.appendChild(Cal.item(list[j], days[i].key, d.cals)); }
-        if (list.length > max) { el = D.createElement('div'); el.className = 'cmore'; el.textContent = '+' + (list.length - max) + ' MORE'; col.appendChild(el); }
-        box.appendChild(col);
+        days[i].evs.sort(function (x, y) { return (typeof x.s === 'string' ? -1 : x.s) - (typeof y.s === 'string' ? -1 : y.s); });
+        for (j = 0; !next && j < days[i].evs.length; j++) { ev = days[i].evs[j]; if (typeof ev.s !== 'string' && ev.e > now) { next = ev; nextDay = i; } }
       }
-      setText($('calNow'), fmtMs());
-      var bad = isArr(d.failed) && d.failed.length, old = Date.now() - (d.at || 0) > 3600000, st = $('calStat');
-      setText(st, bad ? 'NO SYNC · ' + d.failed.join(', ').toUpperCase() : old ? 'STALE · ' + fmtMs(d.at) : 'SYNC ' + fmtMs(d.at));
+
+      setText($('calTitle'), MONS[days[0].mo] + ' ' + days[0].d + ' – ' + (days[6].mo !== days[0].mo ? MONS[days[6].mo] + ' ' : '') + days[6].d);
+      setText($('calClock'), fmtMs());
+      var bad = isArr(d.failed) && d.failed.length, old = now - (d.at || 0) > 3600000, st = $('calStat');
+      setText(st, bad ? 'NO SYNC · ' + d.failed.join(', ').toUpperCase() : (old ? 'STALE · ' : 'SYNC ') + stamp(d.at));
       cls(st, 'stale', bad || old);
+
+      // today: big date, "up next", and today's timeline
+      tp = $('calToday'); clear(tp); rise(tp, k++);
+      el = mk('div', 'td-top', null, tp);
+      mk('div', 'td-num', String(p.d), el);
+      w = mk('div', null, null, el); mk('div', 'td-dow', DOWL[p.dow], w); mk('div', 'td-mon', MONS[p.mo - 1] + ' ' + p.y, w);
+      nx = rise(mk('div', 'nx', null, tp), k++);
+      mk('div', 'nx-k', next && next.s <= now ? 'Happening now' : 'Up next', nx);
+      mk('div', 'nx-t', next ? next.t : 'All clear', nx);
+      w = mk('div', 'nx-w', null, nx);
+      if (!next) { w.textContent = 'Nothing else this week'; }
+      else if (next.s <= now) { w.textContent = 'Until ' + shortHM(next.e); }
+      else if (nextDay === 0) { mk('b', null, 'In ' + until(next.s), w); w.appendChild(D.createTextNode(' · ' + shortHM(next.s))); }
+      else { w.textContent = (nextDay === 1 ? 'Tomorrow' : DOWL[days[nextDay].dow]) + ' · ' + shortHM(next.s); }
+      tl = rise(mk('div', 'tl', null, tp), k++);
+      list = days[0].evs;
+      for (j = 0; j < list.length && j < 8; j++) {
+        ev = list[j];
+        var allDay = typeof ev.s === 'string', c = (d.cals[ev.c] && d.cals[ev.c].color) || '#00e5ff';
+        el = mk('div', 'ti' + (!allDay && ev.e <= now ? ' past' : '') + (!allDay && ev.s <= now && ev.e > now ? ' now' : ''), null, tl);
+        mk('i', null, null, el).style.borderColor = c;
+        mk('small', null, allDay ? 'All day' : (ymd(zParts(ev.s)) === days[0].key ? shortHM(ev.s) + ' – ' + shortHM(ev.e) : 'Until ' + shortHM(ev.e)), el);
+        el.appendChild(D.createTextNode(ev.t));
+      }
+      if (list.length > 8) { mk('div', 'xd-more', '+' + (list.length - 8) + ' MORE', tl); }
+      if (!list.length) { mk('div', 'tl-empty', 'Nothing on the calendar today.', tl); }
+
+      // the next six days
+      el = $('calDays'); clear(el);
+      for (i = 1; i < 7; i++) {
+        col = rise(mk('div', 'gl xd' + (days[i].dow === 0 || days[i].dow === 6 ? ' we' : ''), null, el), k++);
+        h = mk('div', 'xd-h', null, col);
+        mk('div', 'xd-n', String(days[i].d), h);
+        mk('div', 'xd-d', i === 1 ? 'Tomorrow' : DOWS[days[i].dow], h);
+        list = days[i].evs; shown = Math.min(list.length, max);
+        for (j = 0; j < shown; j++) { col.appendChild(Cal.item(list[j], days[i].key, d.cals)); }
+        if (list.length > shown) { mk('div', 'xd-more', '+' + (list.length - shown) + ' MORE', col); }
+        if (!list.length) { mk('div', 'xd-free', 'Free', col); }
+      }
     },
     item: function (ev, dayKey, cals) {
-      var el = D.createElement('div'), b, allDay = typeof ev.s === 'string';
-      el.className = allDay ? 'cev ad' : 'cev';
-      el.style.borderLeftColor = (cals[ev.c] && cals[ev.c].color) || '#00e5ff';
-      if (!allDay) { b = D.createElement('b'); b.textContent = ymd(zParts(ev.s)) === dayKey ? shortHM(ev.s) : '…'; el.appendChild(b); }
+      var c = (cals[ev.c] && cals[ev.c].color) || '#00e5ff', allDay = typeof ev.s === 'string', el = mk('div', allDay ? 'ce ad' : 'ce');
+      el.style.background = rgba(c, allDay ? 0.14 : 0.1);
+      if (allDay) { el.style.border = '1px solid ' + rgba(c, 0.45); }
+      else {
+        el.style.boxShadow = 'inset .22rem 0 0 ' + c;
+        mk('small', null, ymd(zParts(ev.s)) === dayKey ? shortHM(ev.s) + ' – ' + shortHM(ev.e) : 'Until ' + shortHM(ev.e), el).style.color = c;
+      }
       el.appendChild(D.createTextNode(ev.t));
       return el;
     }
@@ -2024,20 +2166,36 @@ var CONFIG = {
     cfg: function () { return CONFIG.notes || {}; },
     valid: function (d) { return d && isArr(d.notes); },
     has: function () { return !!(Notes.data && Notes.data.notes.length); },
-    render: function () {
-      var d = Notes.data, box = $('notesBox'), i, j, n, p, el, ul;
-      while (box.firstChild) { box.removeChild(box.firstChild); }
+    chippy: function (lines) { // a list of short items (groceries) reads best as chips
+      var i; if (lines.length < 5) { return false; }
+      for (i = 0; i < lines.length; i++) { if (lines[i].length > 22) { return false; } }
+      return true;
+    },
+    render: function (anim) {
+      var d = Notes.data, box = $('notesBox'), ncols = Math.min(3, d.notes.length), cols = [], h = [], total = 0, i, j, n, c, at, chips, card, hd, body, el;
+      cls($('notesView'), 'calm', !anim);
+      clear(box);
+      for (i = 0; i < ncols; i++) { cols.push(mk('div', 'ncol', null, box)); h.push(0); }
       for (i = 0; i < d.notes.length; i++) {
-        n = d.notes[i];
-        p = D.createElement('div'); p.className = 'panel npanel';
-        el = D.createElement('div'); el.className = 'pt'; el.textContent = n.title; p.appendChild(el);
-        ul = D.createElement('div'); ul.className = 'nlines';
-        for (j = 0; j < n.lines.length; j++) { el = D.createElement('div'); el.className = 'nl'; el.textContent = n.lines[j]; ul.appendChild(el); }
-        if (!n.lines.length) { el = D.createElement('div'); el.className = 'nempty'; el.textContent = 'Nothing here'; ul.appendChild(el); }
-        p.appendChild(ul); box.appendChild(p);
+        n = d.notes[i]; c = NOTE_COLORS[i % NOTE_COLORS.length]; chips = Notes.chippy(n.lines); total += n.lines.length;
+        for (at = 0, j = 1; j < ncols; j++) { if (h[j] < h[at]) { at = j; } } // shortest column first
+        h[at] += 3 + (chips ? Math.ceil(n.lines.length / 4) : n.lines.length);
+        card = rise(mk('div', 'gl nc', null, cols[at]), i);
+        mk('div', 'nc-glow', null, card).style.background = 'linear-gradient(90deg,' + rgba(c, 0) + ',' + c + ',' + rgba(c, 0) + ')';
+        hd = mk('div', 'nc-h', null, card);
+        el = mk('div', 'nc-ic', n.title.charAt(0).toUpperCase(), hd); el.style.background = rgba(c, 0.14); el.style.color = c;
+        mk('div', 'nc-t', n.title, hd);
+        el = mk('div', 'nc-c', n.lines.length ? n.lines.length + (n.lines.length === 1 ? ' ITEM' : ' ITEMS') : 'DONE', hd); el.style.color = c; el.style.borderColor = rgba(c, 0.4);
+        if (!n.lines.length) { mk('div', 'nc-empty', 'All done.', card); continue; }
+        body = mk('div', chips ? 'chips' : 'nis', null, card);
+        for (j = 0; j < n.lines.length; j++) {
+          if (chips) { el = mk('div', 'chip', n.lines[j], body); el.style.borderColor = rgba(c, 0.35); el.style.background = rgba(c, 0.08); }
+          else { el = mk('div', 'nli', null, body); mk('i', null, null, el).style.borderColor = rgba(c, 0.75); el.appendChild(D.createTextNode(n.lines[j])); }
+        }
       }
-      var today = ymd(zParts(d.at)) === ymd(zParts());
-      setText($('notesStat'), 'UPDATED ' + (today ? fmtMs(d.at) : ymd(zParts(d.at))));
+      setText($('notesTitle'), d.notes.length + (d.notes.length === 1 ? ' list' : ' lists') + ' · ' + total + (total === 1 ? ' item' : ' items'));
+      setText($('notesClock'), fmtMs());
+      setText($('notesStat'), 'UPDATED ' + stamp(d.at));
     }
   };
 
@@ -2059,8 +2217,9 @@ var CONFIG = {
         Screens.load(all[i]);
         setInterval(guard((function (s) { return function () { Screens.load(s); }; })(all[i])), Math.max(5, +all[i].cfg().refreshMinutes || 15) * 60000);
       }
-      setInterval(guard(function () { if (Screens.cur.render && Screens.cur.has()) { Screens.cur.render(); } }), 60000); // clock, "today", midnight rollover
-      if (Screens.fixed) { if (Screens.fixed.has()) { Screens.show(Screens.fixed); } return; }
+      // quiet re-render: clock, countdown, "today", midnight rollover
+      setInterval(guard(function () { if (Screens.cur.render && Screens.cur.has()) { Screens.cur.render(false); } }), 60000);
+      if (Screens.fixed) { if (Screens.fixed.has()) { Screens.show(Screens.fixed, true); } return; }
       Screens.cycle();
       D.addEventListener('click', guard(function () { Screens.next(); Screens.cycle(); })); // tap to switch now
     },
@@ -2068,24 +2227,40 @@ var CONFIG = {
       getJSON(s.cfg().url, 20000, function (d) {
         if (!s.valid(d)) { return; }
         s.data = d; sSet(s.store, d);
-        if (Screens.fixed === s || Screens.cur === s) { Screens.show(s.has() ? s : Screens.main); }
+        if (Screens.fixed === s || Screens.cur === s) { Screens.show(s.has() ? s : Screens.main, Screens.cur !== s); }
       }, null, { Authorization: 'Bearer ' + Screens.k });
     },
-    show: function (s) {
-      var i;
+    show: function (s, anim) {
+      var i, sw = $('sweep');
       Screens.cur = s;
-      if (s.render) { s.render(); }
+      if (s.render) { s.render(anim); }
       for (i = 1; i < Screens.list.length; i++) { cls(body, Screens.list[i].cls, Screens.list[i] === s); }
+      if (anim) { sw.classList.remove('go'); void sw.offsetWidth; sw.classList.add('go'); }
     },
     next: function () { // the next screen that has something to show
       var n = Screens.list.length, at = Screens.list.indexOf(Screens.cur), j, s;
-      for (j = 1; j <= n; j++) { s = Screens.list[(at + j) % n]; if (s === Screens.main || s.has()) { Screens.show(s); return; } }
+      for (j = 1; j <= n; j++) { s = Screens.list[(at + j) % n]; if (s === Screens.main || s.has()) { if (s !== Screens.cur) { Screens.show(s, true); } return; } }
     },
     cycle: function () {
       var c = Screens.cur, sec = +QS[c.id] || (c === Screens.main ? +(CONFIG.screens && CONFIG.screens.mainSeconds) || 30 : +c.cfg().seconds || 20);
       sec = Math.max(5, sec);
       clearTimeout(Screens.timer);
       Screens.timer = setTimeout(guard(function () { Screens.next(); Screens.cycle(); }), sec * 1000);
+      Screens.pager(sec);
+    },
+    pager: function (sec) { // header segments; the current one fills over its time on screen
+      var pg = $('pager'), n = 0, i, s, el, bar;
+      clear(pg);
+      for (i = 0; i < Screens.list.length; i++) {
+        s = Screens.list[i];
+        if (s !== Screens.main && !s.has()) { continue; }
+        n++;
+        el = mk('div', s === Screens.cur ? 'pg on' : 'pg', null, pg);
+        mk('b', null, s === Screens.main ? (CONFIG.systemName || 'JARVIS') : s.id, el);
+        bar = mk('s', null, null, mk('i', null, null, el));
+        if (s === Screens.cur) { css(bar, 'animationDuration', sec + 's'); }
+      }
+      cls(body, 'rot', n > 1);
     }
   };
 
