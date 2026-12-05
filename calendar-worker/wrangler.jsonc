@@ -4,6 +4,9 @@
   "compatibility_date": "2026-11-01",
   "vars": {
     "ALLOWED_ORIGIN": "https://sumanthpikkili.github.io"
-  }
+  },
+  "kv_namespaces": [
+    { "binding": "NOTES", "id": "3a42cdb5daf347449947c824c92e4829" }
+  ]
   // Secrets (set with `npx wrangler secret put NAME`, never committed): KEY, CALENDARS
 }

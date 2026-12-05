@@ -58,14 +58,14 @@ body.no-hex #hex{-webkit-animation:none;animation:none;}
   -webkit-transition:opacity 2s ease;transition:opacity 2s ease;}
 #tickerWrap{position:relative;overflow:hidden;height:4.7rem;-webkit-flex:none;flex:none;margin:.9rem -1.5rem 0;-webkit-transition:opacity 2s ease;transition:opacity 2s ease;}
 
-/* ---------- calendar screen (fades in over #main + #lower) ---------- */
+/* ---------- calendar and notes screens (fade in over #main + #lower) ---------- */
 #main{-webkit-transition:opacity 1.2s ease;transition:opacity 1.2s ease;}
-#calView{position:absolute;left:1.5rem;right:1.5rem;top:6.5rem;bottom:5.6rem;opacity:0;visibility:hidden;
+#calView,#notesView{position:absolute;left:1.5rem;right:1.5rem;top:6.5rem;bottom:5.6rem;opacity:0;visibility:hidden;
   display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;
   -webkit-transition:opacity 1.2s ease,visibility 0s linear 1.2s;transition:opacity 1.2s ease,visibility 0s linear 1.2s;}
-body.cal #main,body.cal #lower{opacity:0;}
-body.cal #calView{opacity:1;visibility:visible;-webkit-transition:opacity 1.2s ease;transition:opacity 1.2s ease;}
-#calView .ph{margin-bottom:.8rem;}
+body.cal #main,body.cal #lower,body.notes #main,body.notes #lower{opacity:0;}
+body.cal #calView,body.notes #notesView{opacity:1;visibility:visible;-webkit-transition:opacity 1.2s ease;transition:opacity 1.2s ease;}
+#calView .ph,#notesView .ph{margin-bottom:.8rem;}
 #calNow{font-size:1.5rem;color:#e6f9ff;margin-left:.8rem;}
 #calDays{-webkit-flex:1;flex:1;display:-webkit-flex;display:flex;min-height:0;}
 .cday{-webkit-flex:1;flex:1;min-width:0;margin-left:.6rem;padding:.7rem .6rem;overflow:hidden;}
@@ -77,7 +77,15 @@ body.cal #calView{opacity:1;visibility:visible;-webkit-transition:opacity 1.2s e
 .cev b{font-weight:400;color:#8fc9db;margin-right:.35rem;}
 .cev.ad{background:rgba(255,179,0,.09);}
 .cmore{font-size:.75rem;letter-spacing:.16em;color:#5f93a6;}
-#calEmpty{font-size:.9rem;color:#5f93a6;}
+#notesBox{-webkit-flex:1;flex:1;min-height:0;overflow:hidden;display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;
+  -webkit-align-content:flex-start;align-content:flex-start;margin:0 -.3rem;}
+.npanel{-webkit-flex:1 1 20rem;flex:1 1 20rem;margin:0 .3rem .6rem;max-height:100%;overflow:hidden;}
+.npanel .pt{display:block;margin-bottom:.6rem;white-space:normal;}
+.nlines{-webkit-column-width:13rem;-moz-column-width:13rem;column-width:13rem;-webkit-column-gap:1.6rem;-moz-column-gap:1.6rem;column-gap:1.6rem;}
+.nl{position:relative;padding-left:1.2rem;margin-bottom:.3rem;font-size:1.15rem;line-height:1.4;color:#dff6ff;word-wrap:break-word;
+  -webkit-column-break-inside:avoid;page-break-inside:avoid;break-inside:avoid;}
+.nl:before{content:"";position:absolute;left:0;top:.45em;width:.5rem;height:.5rem;border:1px solid #00e5ff;}
+.nempty{font-size:.9rem;color:#5f93a6;}
 
 /* ---------- reveal-on-load ---------- */
 .rv{opacity:0;}
@@ -515,6 +523,12 @@ body.night .clk-main{color:#d6f3fa;}
     <div id="calDays"></div>
   </section>
 
+  <!-- NOTES SCREEN (notes and lists sent by the iPhone Shortcut) -->
+  <section id="notesView">
+    <div class="ph"><span class="pt">Notes</span><span class="pl"></span><span class="pc mono" id="notesStat">NOTES</span></div>
+    <div id="notesBox"></div>
+  </section>
+
   <!-- NEWS TICKER -->
   <div id="tickerWrap">
     <div id="ticker" class="rv">
@@ -688,15 +702,22 @@ var CONFIG = {
     sources: ["CBC", "BBC", "TECH"] // remove "TECH" to hide technology headlines
   },
 
-  // ---- Calendar screen (events come from your calendar-worker, see calendar-worker/README.md) ----
+  // ---- Extra screens: calendar and notes (both come from calendar-worker, see calendar-worker/README.md) ----
   // The access key is NOT stored here. Add it once to the tablet's Start URL as  #calkey=YOUR-KEY
+  screens: {
+    mode: "rotate",               // "rotate" | "jarvis" | "calendar" | "notes"; add ?mode=... to a URL to override
+    mainSeconds: 45               // how long the main JARVIS screen shows
+  },
   calendar: {
     url: "https://home-hud-calendar.sumanthpikkili.workers.dev/events", // empty = off
-    mode: "rotate",               // "rotate" | "jarvis" (main screen only) | "calendar" (calendar only); add ?mode=... to a URL to override
-    mainSeconds: 45,              // how long the main screen shows
-    calendarSeconds: 20,          // how long the calendar shows
+    seconds: 20,                  // how long the calendar shows
     refreshMinutes: 5,
     maxPerDay: 7                  // more than this shows "+N more"
+  },
+  notes: {
+    url: "https://home-hud-calendar.sumanthpikkili.workers.dev/notes", // empty = off
+    seconds: 20,                  // how long the notes show
+    refreshMinutes: 5
   }
 };
 
@@ -1957,41 +1978,14 @@ var CONFIG = {
     if (CONFIG.use24Hour) { return pad2(p.h) + ':' + pad2(p.mi); }
     return ((p.h % 12) || 12) + (p.mi ? ':' + pad2(p.mi) : '') + (p.h < 12 ? 'a' : 'p');
   }
+  // Each extra screen: id (also its ?mode= name), body class, CONFIG key, localStorage key, data check, render.
   var Cal = {
-    data: null, on: false, timer: null, k: null,
-    init: function () {
-      var c = CONFIG.calendar || {}, m = /[#&]calkey=([^&]+)/.exec(W.location.hash || '');
-      if (m) { sSet('hud_calkey', decodeURIComponent(m[1])); } // auto-reloads drop the #, so keep the key on the tablet
-      Cal.k = sGet('hud_calkey');
-      Cal.mode = QS.mode || c.mode || 'rotate';
-      if (!c.url || !Cal.k || Cal.mode === 'jarvis') { return; }
-      var cached = sGet('hud_cal'); if (cached && isArr(cached.events) && isArr(cached.cals)) { Cal.data = cached; }
-      Cal.fetch(); setInterval(guard(Cal.fetch), Math.max(5, +c.refreshMinutes || 15) * 60000);
-      setInterval(guard(function () { if (Cal.on) { Cal.render(); } }), 60000); // keeps the clock and "today" current
-      if (Cal.mode === 'calendar') { Cal.show(true); return; }
-      Cal.cycle();
-      D.addEventListener('click', guard(function () { Cal.show(!Cal.on); Cal.cycle(); })); // tap to switch now
-    },
-    fetch: function () {
-      getJSON(CONFIG.calendar.url, 20000, function (d) {
-        if (!d || !isArr(d.events) || !isArr(d.cals)) { return; }
-        Cal.data = d; sSet('hud_cal', d);
-        if (Cal.mode === 'calendar') { Cal.show(true); } else if (Cal.on) { Cal.render(); }
-      }, null, { Authorization: 'Bearer ' + Cal.k });
-    },
-    cycle: function () {
-      var c = CONFIG.calendar;
-      clearTimeout(Cal.timer);
-      Cal.timer = setTimeout(guard(function () { Cal.show(!Cal.on); Cal.cycle(); }), (Cal.on ? +c.calendarSeconds || 20 : +c.mainSeconds || 45) * 1000);
-    },
-    show: function (on) {
-      if (on && !Cal.data) { on = false; } // never switch to an empty screen before the first load
-      Cal.on = on;
-      if (on) { Cal.render(); }
-      cls(body, 'cal', on);
-    },
+    id: 'calendar', cls: 'cal', store: 'hud_cal', data: null,
+    cfg: function () { return CONFIG.calendar || {}; },
+    valid: function (d) { return d && isArr(d.events) && isArr(d.cals); },
+    has: function () { return !!Cal.data; }, // an empty week still shows
     render: function () {
-      var d = Cal.data, max = +CONFIG.calendar.maxPerDay || 7, box = $('calDays'), p = zParts(), base = Date.UTC(p.y, p.mo - 1, p.d);
+      var d = Cal.data, max = +Cal.cfg().maxPerDay || 7, box = $('calDays'), p = zParts(), base = Date.UTC(p.y, p.mo - 1, p.d);
       var DOW = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'], days = [], i, j, t, ev, a, b, col, el, list;
       for (i = 0; i < 7; i++) { t = new Date(base + i * 86400000); days.push({ key: t.toISOString().slice(0, 10), dow: t.getUTCDay(), d: t.getUTCDate(), evs: [] }); }
       for (j = 0; j < d.events.length; j++) {
@@ -2024,6 +2018,75 @@ var CONFIG = {
     }
   };
 
+  var Notes = {
+    id: 'notes', cls: 'notes', store: 'hud_notes', data: null,
+    cfg: function () { return CONFIG.notes || {}; },
+    valid: function (d) { return d && isArr(d.notes); },
+    has: function () { return !!(Notes.data && Notes.data.notes.length); },
+    render: function () {
+      var d = Notes.data, box = $('notesBox'), i, j, n, p, el, ul;
+      while (box.firstChild) { box.removeChild(box.firstChild); }
+      for (i = 0; i < d.notes.length; i++) {
+        n = d.notes[i];
+        p = D.createElement('div'); p.className = 'panel npanel';
+        el = D.createElement('div'); el.className = 'pt'; el.textContent = n.title; p.appendChild(el);
+        ul = D.createElement('div'); ul.className = 'nlines';
+        for (j = 0; j < n.lines.length; j++) { el = D.createElement('div'); el.className = 'nl'; el.textContent = n.lines[j]; ul.appendChild(el); }
+        if (!n.lines.length) { el = D.createElement('div'); el.className = 'nempty'; el.textContent = 'Nothing here'; ul.appendChild(el); }
+        p.appendChild(ul); box.appendChild(p);
+      }
+      var today = ymd(zParts(d.at)) === ymd(zParts());
+      setText($('notesStat'), 'UPDATED ' + (today ? fmtMs(d.at) : ymd(zParts(d.at))));
+    }
+  };
+
+  var Screens = {
+    main: { id: 'jarvis' }, list: [], cur: null, fixed: null, timer: null, k: null,
+    init: function () {
+      var m = /[#&]calkey=([^&]+)/.exec(W.location.hash || ''), mode, all = [Cal, Notes], i;
+      if (m) { sSet('hud_calkey', decodeURIComponent(m[1])); } // auto-reloads drop the #, so keep the key on the tablet
+      Screens.k = sGet('hud_calkey');
+      mode = QS.mode || (CONFIG.screens && CONFIG.screens.mode) || 'rotate';
+      Screens.cur = Screens.main;
+      Screens.list = [Screens.main];
+      if (!Screens.k || mode === 'jarvis') { return; }
+      for (i = 0; i < all.length; i++) {
+        if (!all[i].cfg().url) { continue; }
+        Screens.list.push(all[i]);
+        if (all[i].id === mode) { Screens.fixed = all[i]; }
+        var cached = sGet(all[i].store); if (all[i].valid(cached)) { all[i].data = cached; }
+        Screens.load(all[i]);
+        setInterval(guard((function (s) { return function () { Screens.load(s); }; })(all[i])), Math.max(5, +all[i].cfg().refreshMinutes || 15) * 60000);
+      }
+      setInterval(guard(function () { if (Screens.cur.render && Screens.cur.has()) { Screens.cur.render(); } }), 60000); // clock, "today", midnight rollover
+      if (Screens.fixed) { if (Screens.fixed.has()) { Screens.show(Screens.fixed); } return; }
+      Screens.cycle();
+      D.addEventListener('click', guard(function () { Screens.next(); Screens.cycle(); })); // tap to switch now
+    },
+    load: function (s) {
+      getJSON(s.cfg().url, 20000, function (d) {
+        if (!s.valid(d)) { return; }
+        s.data = d; sSet(s.store, d);
+        if (Screens.fixed === s || Screens.cur === s) { Screens.show(s.has() ? s : Screens.main); }
+      }, null, { Authorization: 'Bearer ' + Screens.k });
+    },
+    show: function (s) {
+      var i;
+      Screens.cur = s;
+      if (s.render) { s.render(); }
+      for (i = 1; i < Screens.list.length; i++) { cls(body, Screens.list[i].cls, Screens.list[i] === s); }
+    },
+    next: function () { // the next screen that has something to show
+      var n = Screens.list.length, at = Screens.list.indexOf(Screens.cur), j, s;
+      for (j = 1; j <= n; j++) { s = Screens.list[(at + j) % n]; if (s === Screens.main || s.has()) { Screens.show(s); return; } }
+    },
+    cycle: function () {
+      var c = Screens.cur, sec = c === Screens.main ? +(CONFIG.screens && CONFIG.screens.mainSeconds) || 45 : +c.cfg().seconds || 20;
+      clearTimeout(Screens.timer);
+      Screens.timer = setTimeout(guard(function () { Screens.next(); Screens.cycle(); }), sec * 1000);
+    }
+  };
+
   /* =====================================================================
      START
      ===================================================================== */
@@ -2051,7 +2114,7 @@ var CONFIG = {
     Ticker.init();
     Alerts.init();
     Upd.init();
-    Cal.init();
+    Screens.init();
     rotateTip(); setInterval(guard(rotateTip), Math.max(4, +CONFIG.tipSeconds || 10) * 1000);
     rotateQuote(true); setInterval(guard(function () { rotateQuote(false); }), Math.max(1, +CONFIG.quoteMinutes || 3) * 60000);
     setText($('subTxt'), subLines()[0]); setInterval(guard(rotateSub), 15000);
