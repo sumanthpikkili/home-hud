@@ -11,6 +11,11 @@ test('splits Shortcut text into titled notes and strips bullets', () => {
   ]);
 });
 
+test('drops ticked Markdown checklist items from Apple Notes', () => {
+  const text = '# Costco\n- [x] Chicken\n- [ ] Eggs\n- [X] Rice\n☑ Paper towels\n- [ ] Coffee - dark roast\n';
+  assert.deepEqual(parseNotes(text), [{ title: 'Costco', lines: ['Eggs', 'Coffee - dark roast'] }]);
+});
+
 test('keeps an empty list as a title only, ignores blank blocks', () => {
   assert.deepEqual(parseNotes('---\n\n---\nGroceries\n---\n'), [{ title: 'Groceries', lines: [] }]);
   assert.deepEqual(parseNotes(''), []);
