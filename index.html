@@ -692,6 +692,7 @@ var CONFIG = {
   // The access key is NOT stored here. Add it once to the tablet's Start URL as  #calkey=YOUR-KEY
   calendar: {
     url: "https://home-hud-calendar.sumanthpikkili.workers.dev/events", // empty = off
+    mode: "rotate",               // "rotate" | "jarvis" (main screen only) | "calendar" (calendar only); add ?mode=... to a URL to override
     mainSeconds: 45,              // how long the main screen shows
     calendarSeconds: 20,          // how long the calendar shows
     refreshMinutes: 15,
@@ -1962,9 +1963,12 @@ var CONFIG = {
       var c = CONFIG.calendar || {}, m = /[#&]calkey=([^&]+)/.exec(W.location.hash || '');
       if (m) { sSet('hud_calkey', decodeURIComponent(m[1])); } // auto-reloads drop the #, so keep the key on the tablet
       Cal.k = sGet('hud_calkey');
-      if (!c.url || !Cal.k) { return; }
+      Cal.mode = QS.mode || c.mode || 'rotate';
+      if (!c.url || !Cal.k || Cal.mode === 'jarvis') { return; }
       var cached = sGet('hud_cal'); if (cached && isArr(cached.events) && isArr(cached.cals)) { Cal.data = cached; }
       Cal.fetch(); setInterval(guard(Cal.fetch), Math.max(5, +c.refreshMinutes || 15) * 60000);
+      setInterval(guard(function () { if (Cal.on) { Cal.render(); } }), 60000); // keeps the clock and "today" current
+      if (Cal.mode === 'calendar') { Cal.show(true); return; }
       Cal.cycle();
       D.addEventListener('click', guard(function () { Cal.show(!Cal.on); Cal.cycle(); })); // tap to switch now
     },
@@ -1972,7 +1976,7 @@ var CONFIG = {
       getJSON(CONFIG.calendar.url, 20000, function (d) {
         if (!d || !isArr(d.events) || !isArr(d.cals)) { return; }
         Cal.data = d; sSet('hud_cal', d);
-        if (Cal.on) { Cal.render(); }
+        if (Cal.mode === 'calendar') { Cal.show(true); } else if (Cal.on) { Cal.render(); }
       }, null, { Authorization: 'Bearer ' + Cal.k });
     },
     cycle: function () {
