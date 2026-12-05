@@ -566,7 +566,7 @@ var CONFIG = {
   units: "metric",                // "metric" (C, km/h) or "imperial" (F, mph)
 
   // ---- Night / dim mode ----
-  nightStart: "00:00",           // midnight
+  nightStart: "01:00",           // 1 AM
   nightEnd: "06:30",
   nightDim: 0.55,                 // 0 = no dimming, 0.85 = very dark
 
@@ -706,7 +706,8 @@ var CONFIG = {
   // The access key is NOT stored here. Add it once to the tablet's Start URL as  #calkey=YOUR-KEY
   screens: {
     mode: "rotate",               // "rotate" | "jarvis" | "calendar" | "notes"; add ?mode=... to a URL to override
-    mainSeconds: 45               // how long the main JARVIS screen shows
+    mainSeconds: 30               // how long the main JARVIS screen shows
+    // Per-device timing in the URL, in seconds: ?jarvis=30&calendar=20&notes=20
   },
   calendar: {
     url: "https://home-hud-calendar.sumanthpikkili.workers.dev/events", // empty = off
@@ -2081,7 +2082,8 @@ var CONFIG = {
       for (j = 1; j <= n; j++) { s = Screens.list[(at + j) % n]; if (s === Screens.main || s.has()) { Screens.show(s); return; } }
     },
     cycle: function () {
-      var c = Screens.cur, sec = c === Screens.main ? +(CONFIG.screens && CONFIG.screens.mainSeconds) || 45 : +c.cfg().seconds || 20;
+      var c = Screens.cur, sec = +QS[c.id] || (c === Screens.main ? +(CONFIG.screens && CONFIG.screens.mainSeconds) || 30 : +c.cfg().seconds || 20);
+      sec = Math.max(5, sec);
       clearTimeout(Screens.timer);
       Screens.timer = setTimeout(guard(function () { Screens.next(); Screens.cycle(); }), sec * 1000);
     }
