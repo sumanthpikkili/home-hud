@@ -73,7 +73,7 @@ body.cal #calView{opacity:1;visibility:visible;-webkit-transition:opacity 1.2s e
 .cday .lbl{margin-bottom:.6rem;white-space:nowrap;}
 .cday:first-child .lbl{color:#00e5ff;}
 .cev{font-size:1.1rem;line-height:1.3;padding:.35rem .5rem;margin-bottom:.45rem;border-left:.2rem solid #00e5ff;
-  background:rgba(0,229,255,.07);color:#dff6ff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  background:rgba(0,229,255,.07);color:#dff6ff;word-wrap:break-word;overflow-wrap:break-word;}
 .cev b{font-weight:400;color:#8fc9db;margin-right:.35rem;}
 .cev.ad{background:rgba(255,179,0,.09);}
 .cmore{font-size:.75rem;letter-spacing:.16em;color:#5f93a6;}
@@ -695,7 +695,7 @@ var CONFIG = {
     mode: "rotate",               // "rotate" | "jarvis" (main screen only) | "calendar" (calendar only); add ?mode=... to a URL to override
     mainSeconds: 45,              // how long the main screen shows
     calendarSeconds: 20,          // how long the calendar shows
-    refreshMinutes: 15,
+    refreshMinutes: 5,
     maxPerDay: 7                  // more than this shows "+N more"
   }
 };
