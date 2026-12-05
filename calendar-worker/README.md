@@ -56,23 +56,21 @@ To change calendars later, run `npx wrangler secret put CALENDARS` again. To loc
 
 ## 5. Notes and grocery list (iPhone Shortcut)
 
-Apple Notes can't be read from outside your iPhone, so a Shortcut sends them. The dashboard shows every note in a Notes folder called **HUD**, plus the unfinished items of a Reminders list called **Groceries**.
+Apple Notes can't be read from outside your iPhone, so a Shortcut sends them. The dashboard shows every note in a Notes folder called **HUD**. Notes checklists keep their ticks: ticked items are hidden on the wall.
 
 **Build the Shortcut** (Shortcuts app → **+**, name it `Send to HUD`):
 
 1. **Find Notes** → Add Filter → **Folder** is **HUD**.
 2. **Repeat with Each** (Notes). Inside the repeat, add a **Text** action containing the variable **Repeat Item**, then a new line, then `---`.
 3. After **End Repeat**: **Combine Text** → Repeat Results, with **New Lines**.
-4. **Find Reminders** → Add Filter → **List** is **Groceries**, and **Is Completed** is off.
-5. **Combine Text** → Reminders, with **New Lines**.
-6. **Text** action, four lines: `Groceries` / the **Combined Text** from step 5 / `---` / the **Combined Text** from step 3.
-7. **Get Contents of URL** → `https://home-hud-calendar.sumanthpikkili.workers.dev/notes`
+4. **Get Contents of URL** → `https://home-hud-calendar.sumanthpikkili.workers.dev/notes`
    - Method: **POST**
    - Headers: `Authorization` = `Bearer ` followed by your key (from `.calkey`)
-   - Request Body: **JSON**, add a **Text** field named `text` set to the **Text** from step 6.
+   - Request Body: **JSON**, add a **Text** field named `text` set to the **Combined Text** from step 3.
 
 Run it once by hand: the result should list your note titles.
 
-**Make it automatic** (Shortcuts → Automation → **+** → **App**): choose **Notes** and **Reminders**, tick **Is Closed**, set **Run Immediately**, and pick `Send to HUD`. Leaving Notes or Reminders then updates the wall within about 5 minutes.
+**Make it automatic** (Shortcuts → Automation → **+** → **App**): choose **Notes**, tick **Is Closed**, set **Run Immediately**, and pick `Send to HUD`. Leaving Notes then updates the wall within about 5 minutes.
 
-Notes: each note's first line is its title. Ticked checklist items in Notes still show (Shortcuts doesn't pass the tick), so use the Reminders list for anything you tick off. Up to 12 notes and 60 lines each are kept.
+
+Each note's first line is its title. Up to 12 notes and 60 lines each are kept. If an edit shows up one close late, add a 1–2 second **Wait** as the Shortcut's first action.
