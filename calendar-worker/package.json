@@ -1,0 +1,15 @@
+{
+  "name": "home-hud-calendar",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "deploy": "npm test && wrangler deploy"
+  },
+  "dependencies": {
+    "ical.js": "^2.2.1"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

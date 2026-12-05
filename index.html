@@ -58,6 +58,27 @@ body.no-hex #hex{-webkit-animation:none;animation:none;}
   -webkit-transition:opacity 2s ease;transition:opacity 2s ease;}
 #tickerWrap{position:relative;overflow:hidden;height:4.7rem;-webkit-flex:none;flex:none;margin:.9rem -1.5rem 0;-webkit-transition:opacity 2s ease;transition:opacity 2s ease;}
 
+/* ---------- calendar screen (fades in over #main + #lower) ---------- */
+#main{-webkit-transition:opacity 1.2s ease;transition:opacity 1.2s ease;}
+#calView{position:absolute;left:1.5rem;right:1.5rem;top:6.5rem;bottom:5.6rem;opacity:0;visibility:hidden;
+  display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;
+  -webkit-transition:opacity 1.2s ease,visibility 0s linear 1.2s;transition:opacity 1.2s ease,visibility 0s linear 1.2s;}
+body.cal #main,body.cal #lower{opacity:0;}
+body.cal #calView{opacity:1;visibility:visible;-webkit-transition:opacity 1.2s ease;transition:opacity 1.2s ease;}
+#calView .ph{margin-bottom:.8rem;}
+#calNow{font-size:1.5rem;color:#e6f9ff;margin-left:.8rem;}
+#calDays{-webkit-flex:1;flex:1;display:-webkit-flex;display:flex;min-height:0;}
+.cday{-webkit-flex:1;flex:1;min-width:0;margin-left:.6rem;padding:.7rem .6rem;overflow:hidden;}
+.cday:first-child{margin-left:0;border-color:rgba(0,229,255,.6);}
+.cday .lbl{margin-bottom:.6rem;white-space:nowrap;}
+.cday:first-child .lbl{color:#00e5ff;}
+.cev{font-size:1.1rem;line-height:1.3;padding:.35rem .5rem;margin-bottom:.45rem;border-left:.2rem solid #00e5ff;
+  background:rgba(0,229,255,.07);color:#dff6ff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.cev b{font-weight:400;color:#8fc9db;margin-right:.35rem;}
+.cev.ad{background:rgba(255,179,0,.09);}
+.cmore{font-size:.75rem;letter-spacing:.16em;color:#5f93a6;}
+#calEmpty{font-size:.9rem;color:#5f93a6;}
+
 /* ---------- reveal-on-load ---------- */
 .rv{opacity:0;}
 .rv.go{-webkit-animation:revU .95s cubic-bezier(.2,.8,.2,1) both;animation:revU .95s cubic-bezier(.2,.8,.2,1) both;}
@@ -488,6 +509,12 @@ body.night .clk-main{color:#d6f3fa;}
     </div>
   </div>
 
+  <!-- CALENDAR SCREEN (rotates with the main screen when CONFIG.calendar is set up) -->
+  <section id="calView">
+    <div class="ph"><span class="pt">Schedule</span><span id="calNow" class="mono"></span><span class="pl"></span><span class="pc mono" id="calStat">CAL</span></div>
+    <div id="calDays"></div>
+  </section>
+
   <!-- NEWS TICKER -->
   <div id="tickerWrap">
     <div id="ticker" class="rv">
@@ -659,6 +686,16 @@ var CONFIG = {
     nightSpeedFactor: 0.4,        // in night mode, scroll at 40% speed
     staleHours: 6,
     sources: ["CBC", "BBC", "TECH"] // remove "TECH" to hide technology headlines
+  },
+
+  // ---- Calendar screen (events come from your calendar-worker, see calendar-worker/README.md) ----
+  // The access key is NOT stored here. Add it once to the tablet's Start URL as  #calkey=YOUR-KEY
+  calendar: {
+    url: "https://home-hud-calendar.sumanthpikkili.workers.dev/events", // empty = off
+    mainSeconds: 45,              // how long the main screen shows
+    calendarSeconds: 20,          // how long the calendar shows
+    refreshMinutes: 15,
+    maxPerDay: 7                  // more than this shows "+N more"
   }
 };
 
@@ -699,7 +736,7 @@ var CONFIG = {
   function nowMs() { return (W.performance && W.performance.now) ? W.performance.now() : Date.now(); }
 
   /* ---------- XHR (no fetch) ---------- */
-  function getText(url, timeoutMs, ok, fail) {
+  function getText(url, timeoutMs, ok, fail, hdrs) {
     var done = false, x = null, to;
     function finish(err, data) {
       if (done) { return; } done = true; clearTimeout(to);
@@ -709,6 +746,7 @@ var CONFIG = {
     try {
       x = new XMLHttpRequest();
       x.open('GET', url, true);
+      for (var h in hdrs) { if (hdrs.hasOwnProperty(h)) { x.setRequestHeader(h, hdrs[h]); } }
       x.onreadystatechange = function () {
         if (x.readyState !== 4) { return; }
         if ((x.status >= 200 && x.status < 300) || (x.status === 0 && x.responseText)) {
@@ -718,12 +756,12 @@ var CONFIG = {
       x.send();
     } catch (e) { finish('xhr'); }
   }
-  function getJSON(url, timeoutMs, ok, fail) {
+  function getJSON(url, timeoutMs, ok, fail, hdrs) {
     getText(url, timeoutMs, function (t) {
       var d;
       try { d = JSON.parse(t); } catch (e) { if (fail) { fail('parse'); } return; }
       ok(d);
-    }, fail);
+    }, fail, hdrs);
   }
   function hashStr(s) { var h = 5381, i; for (i = 0; i < s.length; i++) { h = ((h << 5) + h + s.charCodeAt(i)) | 0; } return h; }
   function isArr(a) { return Object.prototype.toString.call(a) === '[object Array]'; }
@@ -1911,6 +1949,78 @@ var CONFIG = {
   }
 
   /* =====================================================================
+     CALENDAR SCREEN (events from calendar-worker; rotates with the main screen)
+     ===================================================================== */
+  function shortHM(ms) {
+    var p = zParts(ms);
+    if (CONFIG.use24Hour) { return pad2(p.h) + ':' + pad2(p.mi); }
+    return ((p.h % 12) || 12) + (p.mi ? ':' + pad2(p.mi) : '') + (p.h < 12 ? 'a' : 'p');
+  }
+  var Cal = {
+    data: null, on: false, timer: null, k: null,
+    init: function () {
+      var c = CONFIG.calendar || {}, m = /[#&]calkey=([^&]+)/.exec(W.location.hash || '');
+      if (m) { sSet('hud_calkey', decodeURIComponent(m[1])); } // auto-reloads drop the #, so keep the key on the tablet
+      Cal.k = sGet('hud_calkey');
+      if (!c.url || !Cal.k) { return; }
+      var cached = sGet('hud_cal'); if (cached && isArr(cached.events) && isArr(cached.cals)) { Cal.data = cached; }
+      Cal.fetch(); setInterval(guard(Cal.fetch), Math.max(5, +c.refreshMinutes || 15) * 60000);
+      Cal.cycle();
+      D.addEventListener('click', guard(function () { Cal.show(!Cal.on); Cal.cycle(); })); // tap to switch now
+    },
+    fetch: function () {
+      getJSON(CONFIG.calendar.url, 20000, function (d) {
+        if (!d || !isArr(d.events) || !isArr(d.cals)) { return; }
+        Cal.data = d; sSet('hud_cal', d);
+        if (Cal.on) { Cal.render(); }
+      }, null, { Authorization: 'Bearer ' + Cal.k });
+    },
+    cycle: function () {
+      var c = CONFIG.calendar;
+      clearTimeout(Cal.timer);
+      Cal.timer = setTimeout(guard(function () { Cal.show(!Cal.on); Cal.cycle(); }), (Cal.on ? +c.calendarSeconds || 20 : +c.mainSeconds || 45) * 1000);
+    },
+    show: function (on) {
+      if (on && !Cal.data) { on = false; } // never switch to an empty screen before the first load
+      Cal.on = on;
+      if (on) { Cal.render(); }
+      cls(body, 'cal', on);
+    },
+    render: function () {
+      var d = Cal.data, max = +CONFIG.calendar.maxPerDay || 7, box = $('calDays'), p = zParts(), base = Date.UTC(p.y, p.mo - 1, p.d);
+      var DOW = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'], days = [], i, j, t, ev, a, b, col, el, list;
+      for (i = 0; i < 7; i++) { t = new Date(base + i * 86400000); days.push({ key: t.toISOString().slice(0, 10), dow: t.getUTCDay(), d: t.getUTCDate(), evs: [] }); }
+      for (j = 0; j < d.events.length; j++) {
+        ev = d.events[j];
+        if (typeof ev.s === 'string') { a = ev.s; b = ev.e > ev.s ? ev.e : ev.s + '~'; } // all-day: end date is exclusive
+        else { a = ymd(zParts(ev.s)); b = ymd(zParts(Math.max(ev.s, ev.e - 1))) + '~'; }
+        for (i = 0; i < 7; i++) { if (days[i].key >= a && days[i].key < b) { days[i].evs.push(ev); } }
+      }
+      while (box.firstChild) { box.removeChild(box.firstChild); }
+      for (i = 0; i < 7; i++) {
+        col = D.createElement('div'); col.className = 'panel cday';
+        el = D.createElement('div'); el.className = 'lbl'; el.textContent = (i === 0 ? 'Today' : DOW[days[i].dow]) + ' ' + days[i].d; col.appendChild(el);
+        list = days[i].evs.sort(function (x, y) { return (typeof x.s === 'string' ? -1 : x.s) - (typeof y.s === 'string' ? -1 : y.s); });
+        for (j = 0; j < list.length && j < max; j++) { col.appendChild(Cal.item(list[j], days[i].key, d.cals)); }
+        if (list.length > max) { el = D.createElement('div'); el.className = 'cmore'; el.textContent = '+' + (list.length - max) + ' MORE'; col.appendChild(el); }
+        box.appendChild(col);
+      }
+      setText($('calNow'), fmtMs());
+      var bad = isArr(d.failed) && d.failed.length, old = Date.now() - (d.at || 0) > 3600000, st = $('calStat');
+      setText(st, bad ? 'NO SYNC · ' + d.failed.join(', ').toUpperCase() : old ? 'STALE · ' + fmtMs(d.at) : 'SYNC ' + fmtMs(d.at));
+      cls(st, 'stale', bad || old);
+    },
+    item: function (ev, dayKey, cals) {
+      var el = D.createElement('div'), b, allDay = typeof ev.s === 'string';
+      el.className = allDay ? 'cev ad' : 'cev';
+      el.style.borderLeftColor = (cals[ev.c] && cals[ev.c].color) || '#00e5ff';
+      if (!allDay) { b = D.createElement('b'); b.textContent = ymd(zParts(ev.s)) === dayKey ? shortHM(ev.s) : '…'; el.appendChild(b); }
+      el.appendChild(D.createTextNode(ev.t));
+      return el;
+    }
+  };
+
+  /* =====================================================================
      START
      ===================================================================== */
   function start() {
@@ -1937,6 +2047,7 @@ var CONFIG = {
     Ticker.init();
     Alerts.init();
     Upd.init();
+    Cal.init();
     rotateTip(); setInterval(guard(rotateTip), Math.max(4, +CONFIG.tipSeconds || 10) * 1000);
     rotateQuote(true); setInterval(guard(function () { rotateQuote(false); }), Math.max(1, +CONFIG.quoteMinutes || 3) * 60000);
     setText($('subTxt'), subLines()[0]); setInterval(guard(rotateSub), 15000);

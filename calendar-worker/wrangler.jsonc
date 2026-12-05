@@ -1,0 +1,9 @@
+{
+  "name": "home-hud-calendar",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "vars": {
+    "ALLOWED_ORIGIN": "https://sumanthpikkili.github.io"
+  }
+  // Secrets (set with `npx wrangler secret put NAME`, never committed): KEY, CALENDARS
+}
