@@ -65,7 +65,7 @@ Apple Notes can't be read from outside your iPhone, so a Shortcut sends them. Th
 3. After **End Repeat**: **Combine Text** → Repeat Results, with **New Lines**.
 4. **Find Reminders** → Add Filter → **List** is **Groceries**, and **Is Completed** is off.
 5. **Combine Text** → Reminders, with **New Lines**.
-6. **Text** action: `Groceries`, new line, the **Combined Text** from step 5. Then a new line and the **Combined Text** from step 3.
+6. **Text** action, four lines: `Groceries` / the **Combined Text** from step 5 / `---` / the **Combined Text** from step 3.
 7. **Get Contents of URL** → `https://home-hud-calendar.sumanthpikkili.workers.dev/notes`
    - Method: **POST**
    - Headers: `Authorization` = `Bearer ` followed by your key (from `.calkey`)
