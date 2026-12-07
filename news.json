@@ -1,19 +1,68 @@
 {
- "updated": "2026-12-07T03:21:10.851Z",
+ "updated": "2026-12-07T14:08:34.371Z",
  "items": [
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "The National | Eisenkot says he's formed a new government",
-   "time": "2026-12-07T02:00:00.000Z",
-   "link": "https://www.cbc.ca/player/play/9.4236164"
+   "title": "Golden Globe nominations: Movie, TV contenders unveiled",
+   "time": "2026-12-07T12:45:00.000Z",
+   "link": "https://www.cbc.ca/news/entertainment/golden-globe-nominations-9.7448612"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Wall Street's new 23-hour-a-day trading kicks off in Asia",
-   "time": "2026-12-07T02:50:03.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o"
+   "title": "As regulator investigates, who's in the Man City 'circle of trust'?",
+   "time": "2026-12-07T13:57:30.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Photographer captures 1st footage of an anglerfish sucking its prey | The Moment",
+   "time": "2026-12-07T03:20:48.000Z",
+   "link": "https://www.cbc.ca/player/play/9.7450601"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+   "time": "2026-12-07T10:47:52.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "Feds ask court to delay release of RCMP spy file on Sask. First Nations leaders",
+   "time": "2026-12-07T10:54:19.000Z",
+   "link": "https://www.cbc.ca/news/indigenous/fsin-rcmp-surveillance-file-9.7448503"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Surprise marmot colony discovered on Vancouver Island",
+   "time": "2026-12-06T14:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/british-columbia/marmot-vancouver-island-colony-9.7448407"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "India wants to be a chip powerhouse. What's standing in its way?",
+   "time": "2026-12-07T00:28:13.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "Outgoing CEO of Canadian Museum for Human Rights encourages support for national museum following resignation",
+   "time": "2026-12-07T10:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/manitoba/outgoing-ceo-winnipeg-museum-support-resignation-9.7450467"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "UK will continue to 'stand with Ukraine', PM says as he meets Zelensky in London",
+   "time": "2026-12-07T13:53:23.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo"
   },
   {
    "source": "CBC",
@@ -25,34 +74,6 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
-   "time": "2026-12-07T00:28:13.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Father of Vancouver teen who died by suicide speaks out following arrest of alleged online extremist in U.S.",
-   "time": "2026-12-07T01:23:55.000Z",
-   "link": "https://www.cbc.ca/news/canada/british-columbia/father-of-penelope-sokolowski-vancouver-on-culprit-s-arrest-9.7450540"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "The Papers: 'Putin hates Britain' and 'Red and blue murder'",
-   "time": "2026-12-07T02:49:47.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqgkl0m82n5ko"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "Cracking a 300-million-year-old eggshell mystery, and more",
-   "time": "2026-12-04T23:38:27.000Z",
-   "link": "https://www.cbc.ca/radio/quirks/eggshell-flowers-oyster-9.7448541"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
    "title": "Hits, misses and hidden gems - the games that made 2026",
    "time": "2026-12-06T10:17:43.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro"
@@ -60,23 +81,23 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "These Kyiv students are learning without power in an underground shelter",
-   "time": "2026-12-06T23:03:49.000Z",
-   "link": "https://www.cbc.ca/news/world/ukraine-war-school-9.7450286"
+   "title": "Student on the hook for $10K after challenging bad grade on ethics exam in court",
+   "time": "2026-12-07T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/ottawa/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethics-exam-in-court-9.7447188"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
-   "time": "2026-12-07T01:35:32.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo"
+   "title": "Cameron vacates belt for longer rounds in Mayer rematch",
+   "time": "2026-12-07T13:11:57.000Z",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/ck9d745vygd3o"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "Heat storms are fuelling apocalyptic fires — and Canada is at their epicentre",
-   "time": "2026-12-04T18:50:10.000Z",
-   "link": "https://www.cbc.ca/news/science/heat-storms-fires-9.7447991"
+   "title": "Trapped orcas seem to be 'longing to connect with their family,' researcher says",
+   "time": "2026-12-05T00:32:59.000Z",
+   "link": "https://www.cbc.ca/news/canada/british-columbia/prince-rupert-orcas-trapped-northern-resident-killer-whales-9.7448474"
   },
   {
    "source": "BBC",
@@ -88,23 +109,23 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Child dies after being shot by another child in Esterhazy, Sask.: RCMP",
-   "time": "2026-12-06T23:01:37.000Z",
-   "link": "https://www.cbc.ca/news/canada/saskatchewan/rcmp-investigates-child-shooting-and-killing-another-child-9.7450446"
+   "title": "Chinese foreign interference prosecution could collapse after RCMP repeatedly bungles records",
+   "time": "2026-12-07T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/ottawa/chinese-foreign-interference-prosecution-could-collapse-after-rcmp-repeatedly-bungles-records-9.7442234"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Eisenkot says he's ready to form Israeli government",
-   "time": "2026-12-07T01:32:32.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno"
+   "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+   "time": "2026-12-07T13:10:26.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia",
-   "time": "2026-12-04T10:10:00.000Z",
-   "link": "https://www.cbc.ca/news/world/russia-nuclear-accident-workers-killed-9.7447695"
+   "title": "Cracking a 300-million-year-old eggshell mystery, and more",
+   "time": "2026-12-04T23:38:27.000Z",
+   "link": "https://www.cbc.ca/radio/quirks/eggshell-flowers-oyster-9.7448541"
   },
   {
    "source": "BBC",
@@ -116,23 +137,23 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
-   "time": "2026-12-06T22:45:08.000Z",
-   "link": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272"
+   "title": "Inuit leaders seek equal partnership in Arctic projects at historic first ministers’ meeting",
+   "time": "2026-12-07T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/politics/inuit-first-ministers-meeting-9.7450402"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-   "time": "2026-12-07T01:20:04.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq39g790rmngo"
+   "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+   "time": "2026-12-07T13:04:24.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "Behold the 1st footage of an anglerfish sucking prey into its pointy-toothed maw",
-   "time": "2026-12-03T23:16:48.000Z",
-   "link": "https://www.cbc.ca/radio/asithappens/anglerfish-feeding-footage-9.7447059"
+   "title": "Will we be drinking oilsands wastewater?",
+   "time": "2026-12-04T20:22:02.000Z",
+   "link": "https://www.cbc.ca/player/play/9.7448610"
   },
   {
    "source": "BBC",
@@ -144,23 +165,23 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "F-16 jet went down after 'incorrect targeting' by another U.S. aircraft, military says",
-   "time": "2026-12-06T21:22:22.000Z",
-   "link": "https://www.cbc.ca/news/world/us-f16-targeted-emergency-ejection-9.7450370"
+   "title": "'Fighting technology with technology’ won’t solve drone issue at Atlantic prisons, union says",
+   "time": "2026-12-07T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/new-brunswick/nl-drones-maritime-prisons-9.7448409"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Hospital bosses given one month to draw up plans to end corridor care",
-   "time": "2026-12-07T00:56:27.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo"
+   "title": "Man Utd blame Premier League for Yoro injury",
+   "time": "2026-12-07T12:55:40.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "19-year-old fined after off-leash dog attacks woman, dog in Lake Louise",
-   "time": "2026-12-03T11:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/calgary/lake-louise-off-leash-dog-attack-parks-canada-9.7389511"
+   "title": "Heat storms are fuelling apocalyptic fires — and Canada is at their epicentre",
+   "time": "2026-12-04T18:50:10.000Z",
+   "link": "https://www.cbc.ca/news/science/heat-storms-fires-9.7447991"
   },
   {
    "source": "BBC",
@@ -172,23 +193,23 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Interac says AI-assisted 'data security incident' detected, contained",
-   "time": "2026-12-06T19:26:34.000Z",
-   "link": "https://www.cbc.ca/news/canada/interac-data-security-9.7450260"
+   "title": "Some Ontarians learned about nuclear plants from The Simpsons, don't trust the government: internal poll",
+   "time": "2026-12-07T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/toronto/ontario-nuclear-poll-simpsons-9.7447019"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-   "time": "2026-12-07T00:45:21.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo"
+   "title": "Stonehenge to hold weddings inside stone circle from 2027",
+   "time": "2026-12-07T12:49:50.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/crwy40pn78y1o"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "AI giants, tech companies urge organizations to adopt post-quantum cryptography 'as soon as possible'",
-   "time": "2026-12-03T10:55:36.000Z",
-   "link": "https://www.cbc.ca/news/world/us-ai-tech-cryptography-joint-warning-9.7446062"
+   "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia",
+   "time": "2026-12-04T10:10:00.000Z",
+   "link": "https://www.cbc.ca/news/world/russia-nuclear-accident-workers-killed-9.7447695"
   },
   {
    "source": "BBC",
@@ -198,53 +219,46 @@
    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
   },
   {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Montreal commemorates 37th anniversary of Polytechnique massacre",
-   "time": "2026-12-06T19:02:27.000Z",
-   "link": "https://www.cbc.ca/news/canada/montreal/polytechnique-commemoration-ceremony-2026-9.7450161"
-  },
-  {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Why reading to kids can boost their life chances",
-   "time": "2026-12-07T00:08:46.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o"
+   "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+   "time": "2026-12-07T12:48:42.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "Why this drone is flying through whale snot",
-   "time": "2026-12-03T00:15:38.000Z",
-   "link": "https://www.cbc.ca/player/play/9.7445824"
+   "title": "Behold the 1st footage of an anglerfish sucking prey into its pointy-toothed maw",
+   "time": "2026-12-03T23:16:48.000Z",
+   "link": "https://www.cbc.ca/radio/asithappens/anglerfish-feeding-footage-9.7447059"
   },
   {
    "source": "BBC",
    "cat": "TECH",
    "title": "Tech Now",
-   "time": "2026-12-05T01:00:00.000Z",
+   "time": "2026-12-05T01:00:17.000Z",
    "link": "https://www.bbc.co.uk/iplayer/episode/m0035ckw"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Canada's Armed Forces heading to Rankin Inlet to help with power issues",
-   "time": "2026-12-06T15:39:20.000Z",
-   "link": "https://www.cbc.ca/news/canada/north/canada-armed-forces-heading-to-rankin-inlet-9.7450117"
+   "title": "Canadian who flew over Cuba is missing after 2nd flight ends in emergency landing in Florida: police",
+   "time": "2026-12-07T03:10:50.000Z",
+   "link": "https://www.cbc.ca/news/world/canadian-pilot-cuba-florida-missing-9.7450596"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Will more budget airlines go bankrupt and ticket prices go up?",
-   "time": "2026-12-07T00:05:38.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go"
+   "title": "Pickford fined £86k for careless driving in Lamborghini",
+   "time": "2026-12-07T12:04:07.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckq5v9q8ldwvo"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "This was the warmest November on record. December and January could be the same",
-   "time": "2026-12-02T22:10:00.000Z",
-   "link": "https://www.cbc.ca/news/climate/warmest-november-ever-9.7445375"
+   "title": "More than 100 great white sharks identified off Nova Scotia",
+   "time": "2026-12-03T22:01:41.000Z",
+   "link": "https://www.cbc.ca/player/play/9.7447006"
   },
   {
    "source": "BBC",
@@ -252,34 +266,6 @@
    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
    "time": "2026-12-04T21:14:42.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Surprise marmot colony discovered on Vancouver Island",
-   "time": "2026-12-06T14:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/british-columbia/marmot-vancouver-island-colony-9.7448407"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
-   "time": "2026-12-07T00:05:33.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "How social networking helped humans survive the last ice age",
-   "time": "2026-12-02T16:00:00.000Z",
-   "link": "https://www.cbc.ca/news/science/ancient-human-dna-ice-age-9.7438253"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-   "time": "2026-12-04T18:26:00.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo"
   }
  ]
 }

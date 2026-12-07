@@ -1,4 +1,13 @@
 {
- "updated": "2026-11-26T01:31:07.790Z",
- "alerts": []
+ "updated": "2026-12-07T14:08:34.671Z",
+ "alerts": [
+  {
+   "type": "statement",
+   "name": "special weather statement",
+   "headline": "Gusty westerly winds today.",
+   "colour": null,
+   "region": "Mississauga - Brampton",
+   "until": "2026-12-08T00:00:00.000Z"
+  }
+ ]
 }
