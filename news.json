@@ -1,19 +1,75 @@
 {
- "updated": "2026-12-08T15:24:57.405Z",
+ "updated": "2026-12-09T01:26:40.704Z",
  "items": [
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Senior couple says Winnipeg police used excessive force during medical call",
-   "time": "2026-12-08T14:39:38.000Z",
-   "link": "https://www.cbc.ca/news/canada/manitoba/winnipeg-seniors-police-force-mental-health-lera-9.7449252"
+   "title": "One man found guilty of kidnapping 'Crypto King,' two other men acquitted",
+   "time": "2026-12-09T00:42:27.000Z",
+   "link": "https://www.cbc.ca/news/canada/toronto/crypto-king-kidnapping-verdict-9.7452699"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Lauren Laverne to step down as Desert Island Discs host",
-   "time": "2026-12-08T15:17:25.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq0742k85kz9o"
+   "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+   "time": "2026-12-09T01:21:51.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Environment Canada forecasts a warmer-than-average winter across the country",
+   "time": "2026-12-08T19:23:30.000Z",
+   "link": "https://www.cbc.ca/news/climate/eccc-2026-winter-forecast-9.7452878"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
+   "time": "2026-12-09T00:33:11.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "As 2SLGBTQ+ representation falls in TV, Canadian shows are keeping things queer",
+   "time": "2026-12-09T00:15:58.000Z",
+   "link": "https://www.cbc.ca/news/entertainment/canadian-tv-heated-rivalry-2slgbtq-representation-9.7453073"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Councils say local government shake-up has cost millions and delayed decisions",
+   "time": "2026-12-09T01:18:02.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Quebec man killed in avalanche on Mount Alberta in Jasper National Park",
+   "time": "2026-12-08T15:18:17.000Z",
+   "link": "https://www.cbc.ca/news/canada/edmonton/alberta-avalanche-fatal-9.7452350"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "A resurgence for the soap that grows on trees",
+   "time": "2026-12-09T00:00:08.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "MLB, players' union scheduled to resume talks, meet twice in days ahead",
+   "time": "2026-12-08T23:50:00.000Z",
+   "link": "https://www.cbc.ca/sports/baseball/mlb/mlb-mlbpa-negotiations-lockout-9.7453515"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "More universities at risk of going bust, report says",
+   "time": "2026-12-09T01:14:35.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c9n70pm77246o"
   },
   {
    "source": "CBC",
@@ -25,23 +81,51 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-   "time": "2026-12-08T11:35:44.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo"
+   "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+   "time": "2026-12-08T23:21:10.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "N.L. premier directs negotiating team to look into new concerns over Churchill power deal",
-   "time": "2026-12-08T14:33:16.000Z",
-   "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/wakeham-churchill-power-9.7452288"
+   "title": "Cancer patients lose legal battle against Ontario over its refusal to fund out-of-country treatment",
+   "time": "2026-12-08T23:49:20.000Z",
+   "link": "https://www.cbc.ca/news/canada/toronto/ontario-cancer-patients-out-of-country-care-court-9.7453474"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Mindless drivel or useful tool? How social media impacts UK pupils' lives",
-   "time": "2026-12-08T15:07:37.000Z",
-   "link": "https://www.bbc.co.uk/news/videos/cm1742ewy0x0o"
+   "title": "AI revision adverts aimed at students banned after making misleading claims",
+   "time": "2026-12-09T01:11:36.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c623j28p8zlko"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Residents near contaminated land frustrated by continued delays on cancer study results",
+   "time": "2026-12-08T13:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/edmonton/edmonton-domtar-cancer-redevelopment-9.7451123"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Tech Life",
+   "time": "2026-12-08T21:00:00.000Z",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyz"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "Ex-Porter flight attendant who posed as pilot to get free travel sentenced to 6 months in U.S. prison",
+   "time": "2026-12-08T23:41:09.000Z",
+   "link": "https://www.cbc.ca/news/canada/porter-flight-attendant-sentenced-dallas-pokornik-9.7453506"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "The Papers: 'BBC poll tax' and 'Dame Helen's pride'",
+   "time": "2026-12-09T01:10:04.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck62p6g48ql1o"
   },
   {
    "source": "CBC",
@@ -53,23 +137,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-   "time": "2026-12-08T10:17:17.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo"
+   "title": "World on borrowed time with AI safety, Microsoft warns",
+   "time": "2026-12-08T17:47:05.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "What makes a politician successful on TikTok — and why some fall flat",
-   "time": "2026-12-08T14:17:34.000Z",
-   "link": "https://www.cbc.ca/news/world/politicians-on-tiktok-and-social-media-9.7446514"
+   "title": "Manitoba and Quebec premiers keep it cordial, shake hands despite dispute over constitutional issues",
+   "time": "2026-12-08T22:13:05.000Z",
+   "link": "https://www.cbc.ca/news/canada/manitoba/premiers-manitoba-quebec-kinew-st-pierre-plamondon-9.7453322"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Far right takes power in German state for first time since World War Two",
-   "time": "2026-12-08T15:00:06.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
+   "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+   "time": "2026-12-09T00:07:34.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo"
   },
   {
    "source": "CBC",
@@ -81,23 +165,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Seven key questions about the UK's social media ban for under-16s",
-   "time": "2026-12-08T09:59:39.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo"
+   "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+   "time": "2026-12-08T17:14:28.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on presidential run",
-   "time": "2026-12-08T14:01:37.000Z",
-   "link": "https://www.cbc.ca/news/world/aoc-senate-run-bid-2028-9.7452271"
+   "title": "Princess Diana's 'revenge dress' to be sold at auction",
+   "time": "2026-12-08T22:03:47.000Z",
+   "link": "https://www.cbc.ca/news/entertainment/princess-diana-revenge-dress-auction-2026-sothebys-9.7453145"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "TRNSMT organisers axe Scotland's biggest music festival",
-   "time": "2026-12-08T14:34:49.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo"
+   "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+   "time": "2026-12-09T00:00:11.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo"
   },
   {
    "source": "CBC",
@@ -109,16 +193,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Social media to be banned for under-16s from May",
-   "time": "2026-12-07T22:30:03.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po"
+   "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+   "time": "2026-12-08T11:35:44.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "United Conservative Party president quits in protest after Danielle Smith declares 'unity' at convention",
+   "time": "2026-12-08T21:41:51.000Z",
+   "link": "https://www.cbc.ca/news/canada/calgary/rob-smith-ucp-president-resigns-9.7453247"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-   "time": "2026-12-08T14:10:15.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo"
+   "title": "No protests, but no win - Man Utd continue with baby steps",
+   "time": "2026-12-08T23:51:39.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo"
   },
   {
    "source": "CBC",
@@ -130,23 +221,51 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-   "time": "2026-12-07T21:16:30.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
+   "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+   "time": "2026-12-08T10:17:17.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "These siblings are both playing pro hockey in Ottawa — one for the Charge, the other for the Senators",
-   "time": "2026-12-08T13:10:41.000Z",
-   "link": "https://www.cbc.ca/news/canada/ottawa/ridly-dara-greig-ottawa-senators-charge-siblings-9.7451595"
+   "title": "Did Amazon’s 'union-busting' backfire?",
+   "time": "2026-12-08T21:26:40.000Z",
+   "link": "https://www.cbc.ca/player/play/9.7453154"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "'Knock louder, wait longer': Parcel delivery firms may face stricter rules",
-   "time": "2026-12-08T13:37:16.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo"
+   "title": "Burnham's Man City disclosures held up by fears of missing meetings",
+   "time": "2026-12-08T23:49:11.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Dead minke whale washes ashore in western Prince Edward Island",
+   "time": "2026-12-07T18:45:25.000Z",
+   "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-dead-whale-western-pei-9.7451146"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Seven key questions about the UK's social media ban for under-16s",
+   "time": "2026-12-08T09:59:39.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "'Shattered' Cindy Crawford opens up about grieving her son, Presley Gerber",
+   "time": "2026-12-08T21:13:51.000Z",
+   "link": "https://www.cbc.ca/news/entertainment/cindy-crawford-son-death-presley-grief-post-9.7453065"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Why two teens charged with murder in NY subway beating may face very different fates",
+   "time": "2026-12-08T23:30:37.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo"
   },
   {
    "source": "CBC",
@@ -158,114 +277,9 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-   "time": "2026-12-07T10:47:52.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Mother of Nowak killer detained under immigration powers after early prison sentence release",
-   "time": "2026-12-08T13:31:17.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "Photographer captures 1st footage of an anglerfish sucking its prey | The Moment",
-   "time": "2026-12-07T03:20:48.000Z",
-   "link": "https://www.cbc.ca/player/play/9.7450601"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "India wants to be a chip powerhouse. What's standing in its way?",
-   "time": "2026-12-07T00:28:13.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Germany's far-right AfD party to govern for first time, in Saxony-Anhalt state",
-   "time": "2026-12-08T12:50:13.000Z",
-   "link": "https://www.cbc.ca/news/world/germany-saxony-anhalt-afd-siegmund-9.7452177"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Ofsted school inspections shaken up after union criticism",
-   "time": "2026-12-08T13:20:37.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c3n0lpe572geo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "Surprise marmot colony discovered on Vancouver Island",
-   "time": "2026-12-06T14:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/british-columbia/marmot-vancouver-island-colony-9.7448407"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Hits, misses and hidden gems - the games that made 2026",
-   "time": "2026-12-06T10:17:43.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Trump administration ready to halt Ukraine intelligence support, move troops from Europe if shutdown occurs",
-   "time": "2026-12-08T12:30:11.000Z",
-   "link": "https://www.cbc.ca/news/world/us-defence-memo-shutdown-ukraine-war-9.7452167"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Man Utd fan group rules out protest before Leipzig game",
-   "time": "2026-12-08T13:07:35.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say",
-   "time": "2026-12-06T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/science/spacex-million-satellites-data-centres-9.7446629"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-   "time": "2026-12-05T20:56:26.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "'Dozens or hundreds' of B.C. victims suspected in alleged multimillion-dollar Ponzi scheme",
-   "time": "2026-12-08T11:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/british-columbia/ceres-investment-ponzi-investors-9.7451746"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
-   "time": "2026-12-08T13:03:14.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "'It's surreal': B.C. man survives crocodile attack in Mexico",
-   "time": "2026-12-05T22:40:23.000Z",
-   "link": "https://www.cbc.ca/news/canada/bc-man-crocodile-attack-mexico-9.7449700"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-   "time": "2026-12-05T10:59:40.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o"
+   "title": "Social media to be banned for under-16s from May",
+   "time": "2026-12-07T22:30:03.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po"
   }
  ]
 }
