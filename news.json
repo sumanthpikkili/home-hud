@@ -1,19 +1,40 @@
 {
- "updated": "2026-12-09T13:34:33.209Z",
+ "updated": "2026-12-10T04:33:30.953Z",
  "items": [
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "U.S. Supreme Court takes up Trump administration's controversial 3rd-country deportations",
-   "time": "2026-12-09T13:08:35.000Z",
-   "link": "https://www.cbc.ca/news/world/us-scotus-third-country-deportation-case-9.7453786"
+   "title": "'No one could verify' whether checks done before a 4-year-old died, Manitoba child welfare director says",
+   "time": "2026-12-10T01:30:29.000Z",
+   "link": "https://www.cbc.ca/news/canada/manitoba/lauren-anderson-affidavit-cfs-9.7454619"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "time": "2026-12-09T13:08:04.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
+   "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "time": "2026-12-10T03:59:52.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Are mice and rats taking over Halifax?",
+   "time": "2026-12-09T15:22:45.000Z",
+   "link": "https://www.cbc.ca/player/play/9.7452697"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "Unsealed court records reveal Tumbler Ridge shooter's mother argued gun use helped mental health",
+   "time": "2026-12-10T00:54:15.000Z",
+   "link": "https://www.cbc.ca/news/canada/british-columbia/which-firearms-were-used-by-tumbler-ridge-shooter-9.7455087"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+   "time": "2026-12-10T03:04:24.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o"
   },
   {
    "source": "CBC",
@@ -23,25 +44,18 @@
    "link": "https://www.cbc.ca/news/health/fluoride-shortage-concerns-9.7452935"
   },
   {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-   "time": "2026-12-09T13:09:45.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o"
-  },
-  {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Anand unveils new global foreign policy",
-   "time": "2026-12-09T13:00:00.000Z",
-   "link": "https://www.cbc.ca/player/play/9.7453491"
+   "title": "B.C. NDP call for firing of Conservative appointee who compared Dr. Bonnie Henry to Nazi war criminal",
+   "time": "2026-12-10T00:35:39.000Z",
+   "link": "https://www.cbc.ca/news/canada/british-columbia/cosmin-dzsurdzsa-comments-bc-political-reactions-9.7454587"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Two charged after girl, 11, dies crossing Channel",
-   "time": "2026-12-09T12:54:59.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm2kl3zyyyp2o"
+   "title": "Every pregnant woman in England to have named midwife in maternity overhaul",
+   "time": "2026-12-10T02:38:14.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo"
   },
   {
    "source": "CBC",
@@ -51,18 +65,25 @@
    "link": "https://www.cbc.ca/player/play/9.7453711"
   },
   {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+   "time": "2026-12-09T19:19:54.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo"
+  },
+  {
    "source": "CBC",
    "cat": "TOP",
-   "title": "U.K. blames Iran for July cyberattack, charges dual national with spying from inside Foreign Office",
-   "time": "2026-12-09T12:45:19.000Z",
-   "link": "https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788"
+   "title": "Chiefs call to extend deadline for destruction of residential school abuse records",
+   "time": "2026-12-10T00:24:17.000Z",
+   "link": "https://www.cbc.ca/news/indigenous/iap-records-deadline-afn-9.7455000"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Iran in public shutdown over flu outbreak and gas shortages",
-   "time": "2026-12-09T12:49:43.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
+   "title": "GCHQ reveals code-cracking challenge in this year's Christmas card",
+   "time": "2026-12-10T01:33:05.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c5m2lppz194no"
   },
   {
    "source": "CBC",
@@ -74,23 +95,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "TikTok first company to be fined under Australia's social media ban",
-   "time": "2026-12-09T11:01:36.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o"
+   "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+   "time": "2026-12-09T19:05:08.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "How a young woman with an intellectual disability spiralled into violence, addiction and a tragic death",
-   "time": "2026-12-09T11:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/british-columbia/stacey-reid-involuntary-care-9.7452984"
+   "title": "Why Tesla and SpaceX couldn’t agree on a merger | About That",
+   "time": "2026-12-09T23:51:59.000Z",
+   "link": "https://www.cbc.ca/player/play/9.7455107"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "More universities at risk of going bust, report says",
-   "time": "2026-12-09T12:34:44.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c9n70pm77246o"
+   "title": "I started a campaign to spot fake make-up after foundation bought online felt like burning",
+   "time": "2026-12-10T01:28:27.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo"
   },
   {
    "source": "CBC",
@@ -102,23 +123,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Hacking suspects face online curbs in UK cyber crime action plan",
-   "time": "2026-12-09T10:44:41.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo"
+   "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+   "time": "2026-12-09T17:45:48.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Toronto Sceptres set PWHL single-game points record with 10-2 win over Hamilton Havoc",
-   "time": "2026-12-09T10:55:34.000Z",
-   "link": "https://www.cbc.ca/sports/hockey/pwhl/toronto-sceptres-hamilton-havoc-recap-december-8-9.7453792"
+   "title": "To meet threat from AI and cyberattacks, 'humans, not algorithms, must remain in control,' Carney says",
+   "time": "2026-12-09T23:23:57.000Z",
+   "link": "https://www.cbc.ca/news/politics/mark-carney-emerging-technological-threats-9.7454663"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Footballer Christian Eriksen retires five years after on-field cardiac arrest",
-   "time": "2026-12-09T12:31:18.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o"
+   "title": "Is it safe for teens to lift weights? What the evidence says",
+   "time": "2026-12-10T01:27:35.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c9772jz3rr1lo"
   },
   {
    "source": "CBC",
@@ -130,16 +151,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
-   "time": "2026-12-09T06:25:30.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o"
+   "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+   "time": "2026-12-09T13:09:45.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Iran-backed Houthi rebels strike landmark skyscraper in Saudi capital, injuring 13",
-   "time": "2026-12-09T09:36:59.000Z",
-   "link": "https://www.cbc.ca/news/world/houthi-attack-kingdom-tower-saudi-ariabia-9.7453773"
+   "title": "Anger grows over Universal Harry Potter ad appearing to urge former fans to 'let go' of beef with J.K. Rowling",
+   "time": "2026-12-09T23:13:08.000Z",
+   "link": "https://www.cbc.ca/news/entertainment/harry-potter-universal-theme-park-ad-9.7454580"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "The Papers: '400K homeless for Christmas' and 'Nandy signals return of Elgin Marbles'",
+   "time": "2026-12-10T01:15:42.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm75295er2d1o"
   },
   {
    "source": "CBC",
@@ -151,23 +179,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "A resurgence for the soap that grows on trees",
-   "time": "2026-12-09T00:00:08.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro"
+   "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+   "time": "2026-12-09T13:08:04.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Worried about your data? Here are some things you can do",
-   "time": "2026-12-09T09:19:12.000Z",
-   "link": "https://www.cbc.ca/news/canada/cyberattacks-data-breaches-what-can-you-do-9.7453527"
+   "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
+   "time": "2026-12-09T23:09:54.000Z",
+   "link": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Man charged with spying on UK Foreign Office staff for Iran",
-   "time": "2026-12-09T12:21:58.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo"
+   "title": "Apprentice star made 'millions' selling unproven treatment for illness and disease",
+   "time": "2026-12-10T00:54:07.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo"
   },
   {
    "source": "CBC",
@@ -179,23 +207,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Tech Life",
-   "time": "2026-12-08T21:00:00.000Z",
-   "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa"
+   "title": "Hacking suspects face online curbs in UK cyber-crime action plan",
+   "time": "2026-12-09T10:44:41.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Quebec's $1.26B toxic legacy: Documents reveal toll, price tag of 336 abandoned mines",
-   "time": "2026-12-09T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/montreal/quebec-abandoned-mines-9.7441876"
+   "title": "Fact check: Can you trust this scientific study?",
+   "time": "2026-12-09T22:44:04.000Z",
+   "link": "https://www.cbc.ca/player/play/9.7454975"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Three charged with murder of woman hit by brick on bus",
-   "time": "2026-12-09T12:11:36.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cw24e2gelnpqo"
+   "title": "Next year 'virtually certain' to be world's hottest on record, says Met Office",
+   "time": "2026-12-10T00:31:09.000Z",
+   "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo"
   },
   {
    "source": "CBC",
@@ -207,16 +235,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "World on borrowed time with AI safety, Microsoft warns",
-   "time": "2026-12-08T17:47:05.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o"
+   "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+   "time": "2026-12-09T06:25:30.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Porter Airlines told of fake pilot's fraud scheme 4 years before arrest, emails show",
-   "time": "2026-12-09T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/world/pokornik-fake-pilot-porter-9.7453395"
+   "title": "Dune: Part Three has a Zendaya problem",
+   "time": "2026-12-09T22:00:00.000Z",
+   "link": "https://www.cbc.ca/news/entertainment/dune-part-three-review-9.7454221"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Militarised and fractured: 20 years of Mexico's drug war",
+   "time": "2026-12-10T00:27:48.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo"
   },
   {
    "source": "CBC",
@@ -228,37 +263,9 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
-   "time": "2026-12-08T17:14:28.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Ontario nuclear plant barrier had hole for 16 years that helped cause massive fish kill, regulator says",
-   "time": "2026-12-09T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/bruce-power-fish-barrier-gap-9.7442174"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "PM to hold cross-party talks on social care ahead of review",
-   "time": "2026-12-09T10:55:20.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "Oldest Sumatran orangutan in North America dies at Toronto Zoo",
-   "time": "2026-12-07T19:09:43.000Z",
-   "link": "https://www.cbc.ca/news/canada/toronto/ont-toronto-zoo-orangutan-9.7451298"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-   "time": "2026-12-08T11:35:44.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo"
+   "title": "A resurgence for the soap that grows on trees",
+   "time": "2026-12-09T00:00:08.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro"
   }
  ]
 }
