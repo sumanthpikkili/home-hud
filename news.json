@@ -1,19 +1,47 @@
 {
- "updated": "2026-12-10T04:33:30.953Z",
+ "updated": "2026-12-10T20:08:57.411Z",
  "items": [
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "'No one could verify' whether checks done before a 4-year-old died, Manitoba child welfare director says",
-   "time": "2026-12-10T01:30:29.000Z",
-   "link": "https://www.cbc.ca/news/canada/manitoba/lauren-anderson-affidavit-cfs-9.7454619"
+   "title": "Mystery buyer of Diana 'revenge dress' is a museum devoted to iconic fashion",
+   "time": "2026-12-10T18:47:59.000Z",
+   "link": "https://www.cbc.ca/news/entertainment/diana-revenge-dress-museo-dela-moda-9.7455968"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-   "time": "2026-12-10T03:59:52.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
+   "title": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
+   "time": "2026-12-10T19:57:46.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Brazil's tiny octopuses are trading shells for plastic bottles, worrying scientists",
+   "time": "2026-12-10T15:00:28.000Z",
+   "link": "https://www.cbc.ca/news/science/brazil-octopus-plastic-bottles-9.7455632"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "ChatGPT spots man is having stroke in chat about tech support",
+   "time": "2026-12-10T16:09:02.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "Heated Rivalry fans, rejoice! Beloved steamy series is getting its own movie, with slated release in 2027",
+   "time": "2026-12-10T18:34:26.000Z",
+   "link": "https://www.cbc.ca/news/entertainment/heated-rivalry-holiday-romance-movie-announced-scott-kip-9.7456114"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Construction jobs shielded as visa rules tightened further",
+   "time": "2026-12-10T19:49:11.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw143yg8x843o"
   },
   {
    "source": "CBC",
@@ -23,18 +51,25 @@
    "link": "https://www.cbc.ca/player/play/9.7452697"
   },
   {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+   "time": "2026-12-10T13:26:22.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo"
+  },
+  {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Unsealed court records reveal Tumbler Ridge shooter's mother argued gun use helped mental health",
-   "time": "2026-12-10T00:54:15.000Z",
-   "link": "https://www.cbc.ca/news/canada/british-columbia/which-firearms-were-used-by-tumbler-ridge-shooter-9.7455087"
+   "title": "LCBO website and app down after 'security incident'",
+   "time": "2026-12-10T18:22:16.000Z",
+   "link": "https://www.cbc.ca/news/business/lcbo-website-offline-9.7456154"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-   "time": "2026-12-10T03:04:24.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o"
+   "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+   "time": "2026-12-10T19:28:58.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko"
   },
   {
    "source": "CBC",
@@ -44,18 +79,25 @@
    "link": "https://www.cbc.ca/news/health/fluoride-shortage-concerns-9.7452935"
   },
   {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+   "time": "2026-12-10T11:25:53.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o"
+  },
+  {
    "source": "CBC",
    "cat": "TOP",
-   "title": "B.C. NDP call for firing of Conservative appointee who compared Dr. Bonnie Henry to Nazi war criminal",
-   "time": "2026-12-10T00:35:39.000Z",
-   "link": "https://www.cbc.ca/news/canada/british-columbia/cosmin-dzsurdzsa-comments-bc-political-reactions-9.7454587"
+   "title": "Carney says Modi's Toronto rally is a 'personal event' and it 'made sense' for him to skip it",
+   "time": "2026-12-10T18:13:57.000Z",
+   "link": "https://www.cbc.ca/news/politics/carney-modi-toronto-rally-9.7456081"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Every pregnant woman in England to have named midwife in maternity overhaul",
-   "time": "2026-12-10T02:38:14.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo"
+   "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+   "time": "2026-12-10T19:23:11.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o"
   },
   {
    "source": "CBC",
@@ -67,23 +109,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-   "time": "2026-12-09T19:19:54.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo"
+   "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "time": "2026-12-10T10:10:25.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Chiefs call to extend deadline for destruction of residential school abuse records",
-   "time": "2026-12-10T00:24:17.000Z",
-   "link": "https://www.cbc.ca/news/indigenous/iap-records-deadline-afn-9.7455000"
+   "title": "Indigenous senators vow to vote against major projects bill if amendments refused",
+   "time": "2026-12-10T17:40:06.000Z",
+   "link": "https://www.cbc.ca/news/indigenous/senators-afn-bill-c39-9.7455930"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "GCHQ reveals code-cracking challenge in this year's Christmas card",
-   "time": "2026-12-10T01:33:05.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c5m2lppz194no"
+   "title": "England told to stay vigilant after armed robbery near hotel",
+   "time": "2026-12-10T19:02:36.000Z",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo"
   },
   {
    "source": "CBC",
@@ -95,23 +137,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-   "time": "2026-12-09T19:05:08.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go"
+   "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+   "time": "2026-12-10T08:18:07.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Why Tesla and SpaceX couldn’t agree on a merger | About That",
-   "time": "2026-12-09T23:51:59.000Z",
-   "link": "https://www.cbc.ca/player/play/9.7455107"
+   "title": "Car crashes through lobby of University Hospital in London, Ont., at least 5 people injured",
+   "time": "2026-12-10T17:05:03.000Z",
+   "link": "https://www.cbc.ca/news/canada/london/london-hospital-car-crashes-through-lobby-9.7455959"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "I started a campaign to spot fake make-up after foundation bought online felt like burning",
-   "time": "2026-12-10T01:28:27.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo"
+   "title": "Fired-up Fury refuses to shake Joshua's hand at weigh-in",
+   "time": "2026-12-10T19:00:21.000Z",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo"
   },
   {
    "source": "CBC",
@@ -123,23 +165,16 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-   "time": "2026-12-09T17:45:48.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o"
+   "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+   "time": "2026-12-10T03:04:24.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "To meet threat from AI and cyberattacks, 'humans, not algorithms, must remain in control,' Carney says",
-   "time": "2026-12-09T23:23:57.000Z",
-   "link": "https://www.cbc.ca/news/politics/mark-carney-emerging-technological-threats-9.7454663"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Is it safe for teens to lift weights? What the evidence says",
-   "time": "2026-12-10T01:27:35.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c9772jz3rr1lo"
+   "title": "Collision that killed 5 Ontario siblings in family van was caused by SUV driver who ran stop sign: police",
+   "time": "2026-12-10T16:55:54.000Z",
+   "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/collision-five-siblings-dead-wellington-county-opp-update-9.7455816"
   },
   {
    "source": "CBC",
@@ -151,23 +186,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-   "time": "2026-12-09T13:09:45.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o"
+   "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+   "time": "2026-12-09T19:19:54.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Anger grows over Universal Harry Potter ad appearing to urge former fans to 'let go' of beef with J.K. Rowling",
-   "time": "2026-12-09T23:13:08.000Z",
-   "link": "https://www.cbc.ca/news/entertainment/harry-potter-universal-theme-park-ad-9.7454580"
+   "title": "Canada enters the foreign spy game with secret overseas service",
+   "time": "2026-12-10T15:25:18.000Z",
+   "link": "https://www.cbc.ca/news/politics/canada-foreign-intelligence-service-9.7455312"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "The Papers: '400K homeless for Christmas' and 'Nandy signals return of Elgin Marbles'",
-   "time": "2026-12-10T01:15:42.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm75295er2d1o"
+   "title": "President Trump is now an FBI Special Agent - but what does that mean?",
+   "time": "2026-12-10T18:59:39.000Z",
+   "link": "https://www.bbc.co.uk/news/videos/c61k9yw283veo"
   },
   {
    "source": "CBC",
@@ -179,23 +214,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "time": "2026-12-09T13:08:04.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
+   "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+   "time": "2026-12-09T19:05:08.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
-   "time": "2026-12-09T23:09:54.000Z",
-   "link": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024"
+   "title": "Judge rejects Luigi Mangione's double jeopardy claims, allowing state murder case to proceed",
+   "time": "2026-12-10T15:16:01.000Z",
+   "link": "https://www.cbc.ca/news/world/luigi-mangione-murder-trial-double-jeopardy-claim-9.7455631"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Apprentice star made 'millions' selling unproven treatment for illness and disease",
-   "time": "2026-12-10T00:54:07.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo"
+   "title": "Canada has been quietly building its own foreign spy service, Mark Carney says",
+   "time": "2026-12-10T18:01:01.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o"
   },
   {
    "source": "CBC",
@@ -207,23 +242,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Hacking suspects face online curbs in UK cyber-crime action plan",
-   "time": "2026-12-09T10:44:41.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo"
+   "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+   "time": "2026-12-09T17:45:48.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Fact check: Can you trust this scientific study?",
-   "time": "2026-12-09T22:44:04.000Z",
-   "link": "https://www.cbc.ca/player/play/9.7454975"
+   "title": "16-year-old girl charged with 2nd-degree murder in Toronto home invasion that left musician dead",
+   "time": "2026-12-10T14:30:41.000Z",
+   "link": "https://www.cbc.ca/news/canada/toronto/michael-eckert-homicide-investigation-update-toronto-police-9.7455445"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Next year 'virtually certain' to be world's hottest on record, says Met Office",
-   "time": "2026-12-10T00:31:09.000Z",
-   "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo"
+   "title": "Eritrean nationals blocked from visiting UK after row over migrant returns",
+   "time": "2026-12-10T17:51:01.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o"
   },
   {
    "source": "CBC",
@@ -235,37 +270,9 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
-   "time": "2026-12-09T06:25:30.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Dune: Part Three has a Zendaya problem",
-   "time": "2026-12-09T22:00:00.000Z",
-   "link": "https://www.cbc.ca/news/entertainment/dune-part-three-review-9.7454221"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Militarised and fractured: 20 years of Mexico's drug war",
-   "time": "2026-12-10T00:27:48.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "These lobsters are one in a million. And now they're mating",
-   "time": "2026-12-07T19:44:21.000Z",
-   "link": "https://www.cbc.ca/player/play/9.7451335"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "A resurgence for the soap that grows on trees",
-   "time": "2026-12-09T00:00:08.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro"
+   "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+   "time": "2026-12-09T13:09:45.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o"
   }
  ]
 }
