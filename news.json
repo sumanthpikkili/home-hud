@@ -1,19 +1,75 @@
 {
- "updated": "2026-12-14T00:06:37.789Z",
+ "updated": "2026-12-14T13:57:05.387Z",
  "items": [
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Former PM Paul Martin, who balanced federal budget as finance minister, dead at 88",
-   "time": "2026-12-13T21:36:14.000Z",
-   "link": "https://www.cbc.ca/news/politics/paul-martin-former-prime-minister-dead-88-years-old-9.7460070"
+   "title": "Gas prices see biggest monthly drop since 2020 as inflation cools to 2.4%: StatsCan",
+   "time": "2026-12-14T13:36:22.000Z",
+   "link": "https://www.cbc.ca/news/business/cpi-inflation-november-9.7460429"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
-   "time": "2026-12-13T23:23:53.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo"
+   "title": "AJ Bell latest firm hit by suspected cyber attack",
+   "time": "2026-12-14T13:31:30.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Powerful quake in northwest China kills dozens as rescuers search in freezing temperatures",
+   "time": "2026-12-14T02:37:33.000Z",
+   "link": "https://www.cbc.ca/news/world/northwest-china-earthquake-9.7460279"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+   "time": "2026-12-14T12:53:07.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "'It keeps us young': New daycare in N.S. long-term care home brings joy to seniors and children alike",
+   "time": "2026-12-14T10:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/nova-scotia/intergenerational-daycare-nova-scotia-child-care-seniors-home-9.7457459"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Man guilty of raping woman on Brighton beach",
+   "time": "2026-12-14T13:16:19.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqzjrz1mn8r0o"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Serval cat trapped after several days on the loose in Halifax neighbourhood",
+   "time": "2026-12-13T16:18:42.000Z",
+   "link": "https://www.cbc.ca/news/canada/nova-scotia/serval-cat-trapped-after-several-days-on-the-loose-in-halifax-neighbourhood-9.7459789"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Anthropic boss says 'we don't know how' AI models work",
+   "time": "2026-12-14T04:45:19.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "U.K. 'almost certain' Russia behind energy cyberattack, Burnham says",
+   "time": "2026-12-14T09:35:53.000Z",
+   "link": "https://www.cbc.ca/news/world/u-k-burnham-russia-energy-cyberattack-9.7460350"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Rangers great Johnston, hero of Cup Winners' Cup final, dies aged 79",
+   "time": "2026-12-14T13:07:47.000Z",
+   "link": "https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo"
   },
   {
    "source": "CBC",
@@ -32,23 +88,23 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Eisenkot says new Israeli government will launch inquiry into Oct. 7 security failures",
-   "time": "2026-12-13T21:26:02.000Z",
-   "link": "https://www.cbc.ca/news/world/inquiry-oct-7-security-failures-eisenkot-9.7460055"
+   "title": "'Bonkers' court battle over MHA financial statements cost N.L. taxpayers almost $50K so far",
+   "time": "2026-12-14T09:30:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/court-battle-mha-financial-statement-disclosure-9.7457788"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "'Inconsistent but electric' - why future looks bright for Emery's new Villa",
-   "time": "2026-12-13T23:19:04.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo"
+   "title": "How Man Utd defence has got worse - and a dilemma for January",
+   "time": "2026-12-14T13:07:01.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crjwj515151yo"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "How maternity pens protect newborn caribou, and more",
-   "time": "2026-12-11T23:41:18.000Z",
-   "link": "https://www.cbc.ca/radio/quirks/c39-caribou-moon-flashes-vaccine-dementia-9.7457318"
+   "title": "Richmond man fined more than $5,500 for possessing prohibited snakehead fish",
+   "time": "2026-12-12T22:16:03.000Z",
+   "link": "https://www.cbc.ca/news/canada/british-columbia/richmond-man-invasive-fish-fine-9.7459329"
   },
   {
    "source": "BBC",
@@ -60,23 +116,23 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Two inmates, one guard injured in B.C. prison stabbing",
-   "time": "2026-12-13T18:42:44.000Z",
-   "link": "https://www.cbc.ca/news/canada/british-columbia/stabbing-abbotsford-prison-9.7459965"
+   "title": "Is UN head António Guterres responsible for its decline during his tenure? We asked him",
+   "time": "2026-12-14T09:05:49.000Z",
+   "link": "https://www.cbc.ca/news/world/un-decline-antonio-guterres-9.7460081"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-   "time": "2026-12-13T23:00:50.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o"
+   "title": "Eamonn Holmes 'never lost his connection to Belfast', priest tells mourners",
+   "time": "2026-12-14T13:02:35.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "How and when to watch the Geminids, the 'granddaddy' of meteor showers",
-   "time": "2026-12-11T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/science/2026-geminid-meteor-shower-9.7455907"
+   "title": "5 years after H5N1 bird flu hit Canada, scientists warn killer virus is here to stay",
+   "time": "2026-12-12T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/health/avian-flu-5-years-in-canada-9.7454897"
   },
   {
    "source": "BBC",
@@ -88,23 +144,23 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Montreal college student to be deported before graduating",
-   "time": "2026-12-13T17:35:18.000Z",
-   "link": "https://www.cbc.ca/news/canada/montreal/montreal-college-student-to-be-deported-before-graduating-9.7459671"
+   "title": "What Trump wants from the G20 summit",
+   "time": "2026-12-14T09:02:48.000Z",
+   "link": "https://www.cbc.ca/news/world/trump-g20-summit-preview-9.7457745"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "England's Fitzpatrick and Woad win Grant Thornton Invitational",
-   "time": "2026-12-13T22:33:12.000Z",
-   "link": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko"
+   "title": "Tommy Robinson denies failing to give phone Pin code to police",
+   "time": "2026-12-14T12:53:39.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6742k7n0483o"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "2 spacecraft successfully separate at Mercury for BepiColombo mission",
-   "time": "2026-12-10T20:47:26.000Z",
-   "link": "https://www.cbc.ca/news/science/bepicolombo-mercury-9.7456344"
+   "title": "When Trump cut funding for a major Arctic climate report, scientists went rogue and did it anyway",
+   "time": "2026-12-12T09:00:00.000Z",
+   "link": "https://www.cbc.ca/radio/asithappens/researchers-call-on-canadian-gov-t-to-step-up-as-sea-ice-melts-oceans-acidify-and-polar-bears-starve-9.7458378"
   },
   {
    "source": "BBC",
@@ -116,23 +172,16 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dead at 87",
-   "time": "2026-12-13T16:37:01.000Z",
-   "link": "https://www.cbc.ca/news/entertainment/lee-majors-obituary-9.7459820"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
-   "time": "2026-12-13T22:00:49.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go"
+   "title": "Supreme Court's Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
+   "time": "2026-12-14T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "Brazil's tiny octopuses are trading shells for plastic bottles, worrying scientists",
-   "time": "2026-12-10T15:00:28.000Z",
-   "link": "https://www.cbc.ca/news/science/brazil-octopus-plastic-bottles-9.7455632"
+   "title": "How maternity pens protect newborn caribou, and more",
+   "time": "2026-12-11T23:41:18.000Z",
+   "link": "https://www.cbc.ca/radio/quirks/c39-caribou-moon-flashes-vaccine-dementia-9.7457318"
   },
   {
    "source": "BBC",
@@ -144,23 +193,23 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Serval cat trapped after several days on the loose in Halifax neighbourhood",
-   "time": "2026-12-13T16:18:42.000Z",
-   "link": "https://www.cbc.ca/news/canada/nova-scotia/serval-cat-trapped-after-several-days-on-the-loose-in-halifax-neighbourhood-9.7459789"
+   "title": "Why Air Canada is part of the team building Canada's high-speed train",
+   "time": "2026-12-14T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/ottawa/air-canada-cadence-consortium-high-speed-rail-9.7455747"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Burnham will call out Putin if he joins G20 via video",
-   "time": "2026-12-13T21:36:18.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo"
+   "title": "Man City lawyer Pannick 'confident' as appeal begins",
+   "time": "2026-12-14T12:46:18.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "Are mice and rats taking over Halifax?",
-   "time": "2026-12-09T15:22:45.000Z",
-   "link": "https://www.cbc.ca/player/play/9.7452697"
+   "title": "How and when to watch the Geminids, the 'granddaddy' of meteor showers",
+   "time": "2026-12-11T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/science/2026-geminid-meteor-shower-9.7455907"
   },
   {
    "source": "BBC",
@@ -171,24 +220,10 @@
   },
   {
    "source": "CBC",
-   "cat": "TOP",
-   "title": "Residences evacuated as P.E.I. RCMP dismantle suspected meth lab",
-   "time": "2026-12-13T14:07:41.000Z",
-   "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-west-prince-rcmp-investigation-suspected-drug-lab-9.7459680"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Aston Martin ditch sponsor that supplies Israeli army",
-   "time": "2026-12-13T21:14:00.000Z",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko"
-  },
-  {
-   "source": "CBC",
    "cat": "TECH",
-   "title": "Canadian cities are facing a fluoride shortage. What does that mean for our teeth?",
-   "time": "2026-12-09T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/health/fluoride-shortage-concerns-9.7452935"
+   "title": "2 spacecraft successfully separate at Mercury for BepiColombo mission",
+   "time": "2026-12-10T20:47:26.000Z",
+   "link": "https://www.cbc.ca/news/science/bepicolombo-mercury-9.7456344"
   },
   {
    "source": "BBC",
@@ -200,23 +235,23 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Why so many kids are being priced out of youth sports",
-   "time": "2026-12-13T13:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/british-columbia/volleyball-coach-quits-over-families-being-priced-out-9.7455145"
+   "title": "Flair Airlines confirms unauthorized access to booking system amid fraudulent emails",
+   "time": "2026-12-13T22:47:45.000Z",
+   "link": "https://www.cbc.ca/news/canada/british-columbia/flair-airlines-data-breach-emails-9.7460126"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Burnham rejects claims his Man City dealings look 'dodgy'",
-   "time": "2026-12-13T21:00:24.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o"
+   "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+   "time": "2026-12-14T12:36:25.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "Polish firefighters rescue herd of bison stuck in muddy swamp | The Moment",
-   "time": "2026-12-09T03:15:15.000Z",
-   "link": "https://www.cbc.ca/player/play/9.7453711"
+   "title": "Brazil's tiny octopuses are trading shells for plastic bottles, worrying scientists",
+   "time": "2026-12-10T15:00:28.000Z",
+   "link": "https://www.cbc.ca/news/science/brazil-octopus-plastic-bottles-9.7455632"
   },
   {
    "source": "BBC",
@@ -224,55 +259,6 @@
    "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
    "time": "2026-12-11T13:53:36.000Z",
    "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "National menopause medication shortage leaves Manitoba patients counting patches, seeking alternatives",
-   "time": "2026-12-13T11:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/manitoba/menopause-medication-shortage-9.7455980"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-   "time": "2026-12-13T20:59:41.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "Environment Canada forecasts a warmer-than-average winter across the country",
-   "time": "2026-12-08T19:23:30.000Z",
-   "link": "https://www.cbc.ca/news/climate/eccc-2026-winter-forecast-9.7452878"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-   "time": "2026-12-11T11:15:53.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "A plea that moved the PM - Goodburn wins Helen Rollason award",
-   "time": "2026-12-13T20:18:05.000Z",
-   "link": "https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "Quebec man killed in avalanche on Mount Alberta in Jasper National Park",
-   "time": "2026-12-08T15:18:17.000Z",
-   "link": "https://www.cbc.ca/news/canada/edmonton/alberta-avalanche-fatal-9.7452350"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Who is Time Person of The Year Dario Amodei?",
-   "time": "2026-12-11T04:44:15.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o"
   }
  ]
 }
