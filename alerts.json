@@ -1,13 +1,4 @@
 {
- "updated": "2026-12-14T13:57:05.925Z",
- "alerts": [
-  {
-   "type": "statement",
-   "name": "special weather statement",
-   "headline": "Rain continuing through tonight.",
-   "colour": null,
-   "region": "Mississauga - Brampton",
-   "until": "2026-12-15T11:00:00.000Z"
-  }
- ]
+ "updated": "2026-12-15T11:21:38.645Z",
+ "alerts": []
 }
