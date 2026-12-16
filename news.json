@@ -1,19 +1,159 @@
 {
- "updated": "2026-12-15T11:21:38.335Z",
+ "updated": "2026-12-16T05:12:18.933Z",
  "items": [
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Canadian home sales slid in November as interest rate hikes hit already slow market, association says",
-   "time": "2026-12-15T10:00:00.000Z",
-   "link": "https://www.cbc.ca/news/business/crea-november-2026-sales-slide-9.7461618"
+   "title": "What’s next? After a 'tsunami' of explosions, Serbian village still feels vulnerable",
+   "time": "2026-12-16T02:24:57.000Z",
+   "link": "https://www.cbc.ca/news/world/serbia-munitions-explosion-baric-9.7463340"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "US star Dionne Warwick, 86, announces retirement from performing",
-   "time": "2026-12-15T11:08:09.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo"
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "time": "2026-12-16T04:49:00.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Wildfires, record-breaking rainfall and heat waves: The top 10 weather events of 2026",
+   "time": "2026-12-15T21:51:55.000Z",
+   "link": "https://www.cbc.ca/news/science/top-10-extreme-weather-events-2026-9.7462785"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Watch: Trying out South Korea's free official AI chatbot",
+   "time": "2026-12-15T23:08:57.000Z",
+   "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "Charges refiled against actor Timothy Busfield accusing him of sexual contact with a child",
+   "time": "2026-12-16T01:45:14.000Z",
+   "link": "https://www.cbc.ca/news/entertainment/timothy-busfield-charges-refiled-9.7463339"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Divisions over Ukraine overshadow Trump's G20 summit",
+   "time": "2026-12-16T02:02:13.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Indigenous communities work to restore caribou populations and cultural connections",
+   "time": "2026-12-15T16:05:37.000Z",
+   "link": "https://www.cbc.ca/radio/unreserved/caribou-culture-connections-9.7460883"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Tech Life",
+   "time": "2026-12-15T21:00:00.000Z",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "2 air traffic controllers fired after jet-truck crash that killed 2 Air Canada pilots",
+   "time": "2026-12-16T01:36:23.000Z",
+   "link": "https://www.cbc.ca/news/world/laguardia-controllers-fired-deadly-crash-9.7463378"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+   "time": "2026-12-16T00:25:42.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Conservation project in northeast B.C. sees caribou calves survive at high rates",
+   "time": "2026-12-15T12:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/british-columbia/klinse-za-caribou-calves-predation-survival-rate-9.7461732"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+   "time": "2026-12-15T18:02:43.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "Report finds nearly 18,000 people received MAID in 2025, annual number may be stabilizing",
+   "time": "2026-12-16T01:05:34.000Z",
+   "link": "https://www.cbc.ca/news/politics/medical-assistance-in-dying-canada-numbers-report-health-canada-9.7463181"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+   "time": "2026-12-16T00:23:55.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "N.L. photographer meets emperor penguins on 'totally magical' Antarctic expedition",
+   "time": "2026-12-15T09:30:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/michael-winsor-antarctica-9.7461252"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Tesla's self-driving system approved for whole of EU",
+   "time": "2026-12-15T14:06:38.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "Avengers: Doomsday is stupid. That's not the worst of it",
+   "time": "2026-12-16T01:00:54.000Z",
+   "link": "https://www.cbc.ca/news/entertainment/avengers-doomsday-review-9.7461078"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Tesco plans grocery deliveries by drone",
+   "time": "2026-12-16T00:16:03.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Halifax man's seaweed-based plastic lands him on Forbes 30 Under 30",
+   "time": "2026-12-15T09:00:00.000Z",
+   "link": "https://www.cbc.ca/radio/asithappens/alaagi-forbes-30-under-30-9.7461427"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Dangerous AI incident could be weeks away, warns PM",
+   "time": "2026-12-15T13:21:46.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "RCMP charge 12 people with fraud and money laundering connected to pandemic-era subsidy program",
+   "time": "2026-12-15T23:50:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/cra-covid-subsidy-wage-program-fraud-12-charged-9.7463208"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "US immigration agent charged with murder over Alex Pretti shooting",
+   "time": "2026-12-16T00:07:01.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo"
   },
   {
    "source": "CBC",
@@ -25,23 +165,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Dangerous AI incident could be weeks away, warns PM",
-   "time": "2026-12-15T10:49:58.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o"
+   "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+   "time": "2026-12-15T10:00:20.000Z",
+   "link": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "N.L. photographer meets emperor penguins on 'totally magical' Antarctic expedition",
-   "time": "2026-12-15T09:30:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/michael-winsor-antarctica-9.7461252"
+   "title": "Billions in federal spending planned for last fiscal year didn't happen: budget watchdog",
+   "time": "2026-12-15T23:19:18.000Z",
+   "link": "https://www.cbc.ca/news/politics/pbo-lapsed-spending-9.7463169"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Nurses and midwives warned off snooping patient records",
-   "time": "2026-12-15T11:00:43.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmewve2p7xydo"
+   "title": "The Papers: 'Feathers fly at G20' and 'Plan to save the BBC'",
+   "time": "2026-12-15T23:26:41.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmpdwg96043xo"
   },
   {
    "source": "CBC",
@@ -53,23 +193,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Karan Johar on ending 'Koffee', single parenting and AI",
-   "time": "2026-12-15T10:00:20.000Z",
-   "link": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo"
+   "title": "Will the Nvidia scandal help rival chip makers?",
+   "time": "2026-12-15T00:03:13.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Cinemas are 'Dunesday' prepping for what could be the biggest box office weekend ever",
-   "time": "2026-12-15T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/entertainment/avengers-doomsday-dune-prep-9.7461292"
+   "title": "Grand jury refused to indict James Comey — another blow to Trump DOJ bid to prosecute ex-FBI chief",
+   "time": "2026-12-15T23:01:39.000Z",
+   "link": "https://www.cbc.ca/news/world/grand-jury-no-indictment-james-comey-9.7463137"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Oklahoma town reels after police force quits following violent traffic stop",
-   "time": "2026-12-15T11:00:17.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o"
+   "title": "Cherki's perfect response serves as reminder of magical talent",
+   "time": "2026-12-15T23:20:06.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo"
   },
   {
    "source": "CBC",
@@ -81,16 +221,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Will the Nvidia scandal help rival chip makers?",
-   "time": "2026-12-15T00:03:13.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o"
+   "title": "UK must build more data centres to support AI, says ex-PM Blair",
+   "time": "2026-12-14T15:57:56.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Delays, backlogs mark 1st anniversary of citizenship law changes",
-   "time": "2026-12-15T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/politics/c3-citizenship-descent-first-year-9.7461522"
+   "title": "Soleiman Faqiri was killed in an Ontario jail 10 years ago. His family hasn't received so much as an apology",
+   "time": "2026-12-15T22:22:42.000Z",
+   "link": "https://www.cbc.ca/radio/asithappens/soleiman-faqiri-10-years-9.7462927"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+   "time": "2026-12-15T22:17:57.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo"
   },
   {
    "source": "CBC",
@@ -102,23 +249,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "UK must build more data centres to support AI, says ex-PM Blair",
-   "time": "2026-12-14T15:57:56.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo"
+   "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+   "time": "2026-12-14T12:53:07.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Halifax man's seaweed-based plastic lands him on Forbes 30 Under 30",
-   "time": "2026-12-15T09:00:00.000Z",
-   "link": "https://www.cbc.ca/radio/asithappens/alaagi-forbes-30-under-30-9.7461427"
+   "title": "Protesters say Martensville High School protected alleged suspect over victims of fake AI nudes",
+   "time": "2026-12-15T22:12:56.000Z",
+   "link": "https://www.cbc.ca/news/canada/saskatchewan/martensville-protest-ai-nude-images-9.7462996"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-   "time": "2026-12-15T10:48:53.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo"
+   "title": "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
+   "time": "2026-12-15T22:01:19.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o"
   },
   {
    "source": "CBC",
@@ -130,149 +277,9 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-   "time": "2026-12-14T12:53:07.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Spotify twins find each other in real life | The Moment",
-   "time": "2026-12-15T03:23:18.000Z",
-   "link": "https://www.cbc.ca/player/play/9.7461869"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "time": "2026-12-15T10:24:52.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "5 years after H5N1 bird flu hit Canada, scientists warn killer virus is here to stay",
-   "time": "2026-12-12T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/health/avian-flu-5-years-in-canada-9.7454897"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
    "title": "Anthropic boss says 'we don't know how' AI models work",
    "time": "2026-12-14T04:45:19.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Porter Airlines pilots issue 72-hour strike notice",
-   "time": "2026-12-15T01:21:21.000Z",
-   "link": "https://www.cbc.ca/news/canada/porter-airlines-strike-notice-9.7461805"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Man charged with murder over Mile End shooting",
-   "time": "2026-12-15T10:17:38.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm62pywek7lzo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "When Trump cut funding for a major Arctic climate report, scientists went rogue and did it anyway",
-   "time": "2026-12-12T09:00:00.000Z",
-   "link": "https://www.cbc.ca/radio/asithappens/researchers-call-on-canadian-gov-t-to-step-up-as-sea-ice-melts-oceans-acidify-and-polar-bears-starve-9.7458378"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Should India's bank customers be worried about their money?",
-   "time": "2026-12-13T23:34:11.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "The MultiPail runneth over: How a blue bucket became an internet sensation",
-   "time": "2026-12-15T00:43:20.000Z",
-   "link": "https://www.cbc.ca/news/world/multipail-viral-memes-9.7461658"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Pressley resigns as Dundee manager",
-   "time": "2026-12-15T10:14:09.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "How maternity pens protect newborn caribou, and more",
-   "time": "2026-12-11T23:41:18.000Z",
-   "link": "https://www.cbc.ca/radio/quirks/c39-caribou-moon-flashes-vaccine-dementia-9.7457318"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-   "time": "2026-12-12T11:14:55.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Gluten-free chicken strips, burgers and nuggets recalled due to undeclared wheat",
-   "time": "2026-12-14T23:25:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/gluten-free-chicken-products-presidents-choice-recall-9.7461612"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
-   "time": "2026-12-15T10:02:22.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "How and when to watch the Geminids, the 'granddaddy' of meteor showers",
-   "time": "2026-12-11T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/science/2026-geminid-meteor-shower-9.7455907"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Tech Now",
-   "time": "2026-12-12T01:00:00.000Z",
-   "link": "https://www.bbc.co.uk/iplayer/episode/m0035nh5"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Newborn baby survives airstrike after being pierced by shrapnel in mother's womb",
-   "time": "2026-12-14T21:41:24.000Z",
-   "link": "https://www.cbc.ca/news/world/gaza-baby-survives-strike-in-mother-womb-9.7461380"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Players claim £182m in lost earnings from LIV Golf",
-   "time": "2026-12-15T09:35:31.000Z",
-   "link": "https://www.bbc.co.uk/sport/golf/articles/ckvg26d6eplgo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "2 spacecraft successfully separate at Mercury for BepiColombo mission",
-   "time": "2026-12-10T20:47:26.000Z",
-   "link": "https://www.cbc.ca/news/science/bepicolombo-mercury-9.7456344"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-   "time": "2026-12-11T21:49:15.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo"
   }
  ]
 }
