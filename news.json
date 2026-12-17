@@ -1,19 +1,47 @@
 {
- "updated": "2026-12-17T10:28:30.010Z",
+ "updated": "2026-12-17T16:53:48.349Z",
  "items": [
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Computer repair man under investigation in intimate images case involving more than 100 alleged victims",
-   "time": "2026-12-17T10:14:18.000Z",
-   "link": "https://www.cbc.ca/news/canada/nova-scotia/computer-repair-man-intimate-images-investigation-women-speaking-out-9.7464680"
+   "title": "House of Representatives overrides Trump veto on new Epstein bill",
+   "time": "2026-12-17T16:42:54.000Z",
+   "link": "https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
+   "title": "A fairy-tale comedy about a troll, a ghost and a witch",
    "time": "2026-12-25T15:36:00.000Z",
    "link": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "How a Canadian hospital turns discarded placentas into innovative way to heal wounds",
+   "time": "2026-12-17T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/health/placenta-donation-program-9.7464683"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+   "time": "2026-12-17T14:03:48.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "U.K. will abolish Parliament's unelected 700-year-old House of Lords: prime minister",
+   "time": "2026-12-17T14:17:15.000Z",
+   "link": "https://www.cbc.ca/news/world/uk-parliament-house-of-lords-burnham-9.7465237"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "How MI5 stopped an Iran 'assassination' plot in London",
+   "time": "2026-12-17T16:47:42.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o"
   },
   {
    "source": "CBC",
@@ -25,23 +53,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "A company has been hacked and my data has been stolen - what should I do?",
-   "time": "2026-12-17T10:07:16.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo"
+   "title": "England's esports team crowned champions of Europe",
+   "time": "2026-12-17T13:05:17.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Trump vetoes new bill requiring release of Epstein files minutes before deadline",
-   "time": "2026-12-17T09:37:04.000Z",
-   "link": "https://www.cbc.ca/news/world/epstein-trump-files-veto-9.7465054"
+   "title": "As fish sauce plant gets demolished, St. Mary's, N.L., lures tourists with 'smell forecasts'",
+   "time": "2026-12-17T13:30:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/st-marys-smell-forecast-9.7462211"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-   "time": "2026-12-17T10:20:02.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo"
+   "title": "First ever climate loss and damage funds handed to five countries",
+   "time": "2026-12-17T16:38:34.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo"
   },
   {
    "source": "CBC",
@@ -53,16 +81,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-   "time": "2026-12-17T03:28:01.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o"
+   "title": "A company has been hacked and my data has been stolen - what should I do?",
+   "time": "2026-12-17T10:07:16.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Airport firefighters say staffing levels could lead to tragedy on Canada's runways",
-   "time": "2026-12-17T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/montreal/firefighter-union-canadian-airports-staffing-shortages-9.7463951"
+   "title": "TikTok hit with record fine of more than $2B US by EU regulators",
+   "time": "2026-12-17T13:25:46.000Z",
+   "link": "https://www.cbc.ca/news/business/brussels-eu-tiktok-penalty-9.7465099"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+   "time": "2026-12-17T16:29:22.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko"
   },
   {
    "source": "CBC",
@@ -74,23 +109,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-   "time": "2026-12-17T02:23:09.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo"
+   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "time": "2026-12-17T03:28:01.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "How safe is your bank account? Cybersecurity pros say don't panic",
-   "time": "2026-12-17T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/business/canada-bank-account-safety-9.7464941"
+   "title": "Sara Duterte of Philippines, VP and 2028 presidential contender, impeached by country's senators",
+   "time": "2026-12-17T11:18:22.000Z",
+   "link": "https://www.cbc.ca/news/world/philippines-impeachment-vp-duterte-9.7465076"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Earps saves five penalties in London City shootout win",
-   "time": "2026-12-17T10:06:15.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o"
+   "title": "US population grows at lowest rate since records began, as more people leave than enter",
+   "time": "2026-12-17T16:27:47.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo"
   },
   {
    "source": "CBC",
@@ -102,23 +137,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "time": "2026-12-17T01:19:32.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o"
+   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "time": "2026-12-17T02:23:09.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Ottawa elementary school institutes cartwheel crackdown",
-   "time": "2026-12-17T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/ottawa/ottawa-elementary-school-institutes-cartwheel-crackdown-9.7463492"
+   "title": "Why Moscow's alleged cyberattack on the U.K. adds a rung on the 'escalation ladder'",
+   "time": "2026-12-17T11:00:00.000Z",
+   "link": "https://www.cbc.ca/news/world/russia-cyber-attack-fsb-16-center-9.7463983"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Will Sheikh Mansour be forced to sell Man City?",
-   "time": "2026-12-17T09:55:54.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo"
+   "title": "Does Andy Burnham's 10-year plan add up?",
+   "time": "2026-12-17T16:11:21.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwvg22nvemm7o"
   },
   {
    "source": "CBC",
@@ -130,23 +165,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-   "time": "2026-12-17T00:18:13.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo"
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "time": "2026-12-17T01:19:32.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "RCMP quietly ends structural war crime investigations of Israel-Hamas, Ukraine, Yazidi conflicts",
-   "time": "2026-12-17T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/politics/rcmp-war-crimes-structural-investigations-9.7464671"
+   "title": "Computer repair man under investigation in intimate images case involving more than 100 alleged victims",
+   "time": "2026-12-17T10:14:18.000Z",
+   "link": "https://www.cbc.ca/news/canada/nova-scotia/computer-repair-man-intimate-images-investigation-women-speaking-out-9.7464680"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Trump vetoes Epstein files bill minutes before deadline",
-   "time": "2026-12-17T09:31:08.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o"
+   "title": "Sicily to offer €500 a month to stop young people leaving",
+   "time": "2026-12-17T15:54:00.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o"
   },
   {
    "source": "CBC",
@@ -158,23 +193,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-   "time": "2026-12-16T21:15:58.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo"
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+   "time": "2026-12-17T00:18:13.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Watchdog calls for review of military police powers after ‘failures’ in probe of CFB Edmonton fire",
-   "time": "2026-12-17T04:45:30.000Z",
-   "link": "https://www.cbc.ca/news/canada/edmonton/canada-military-police-watchdog-report-edmonton-fire-9.7465051"
+   "title": "This site says it sells handmade crafts, but the details don’t add up",
+   "time": "2026-12-17T10:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/nova-scotia/craft-folk-site-verifying-images-stories-canadian-crafters-9.7463692"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "The Spurs player who returned four months after brain surgery",
-   "time": "2026-12-17T07:59:07.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo"
+   "title": "Medical experts submit new report to challenge Letby appeal evidence",
+   "time": "2026-12-17T15:52:53.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo"
   },
   {
    "source": "CBC",
@@ -186,23 +221,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Meta launches changes for teens in US following $18bn settlement",
-   "time": "2026-12-16T13:31:55.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o"
+   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+   "time": "2026-12-16T21:15:58.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Nunavut community brings youth together through dance | The Moment",
-   "time": "2026-12-17T03:15:36.000Z",
-   "link": "https://www.cbc.ca/player/play/9.7465033"
+   "title": "Case worker flagged concerns weeks before Manitoba child's death in CFS care: former staffers",
+   "time": "2026-12-17T10:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/manitoba/waywayseecappo-death-long-plain-supervisor-removal-9.7464777"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Allianz Stadium to stage more events to boost revenue",
-   "time": "2026-12-17T07:43:18.000Z",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro"
+   "title": "Nortje derails England's solid start to Fleming era",
+   "time": "2026-12-17T15:43:03.000Z",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o"
   },
   {
    "source": "CBC",
@@ -214,23 +249,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-   "time": "2026-12-16T07:42:40.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo"
+   "title": "Meta launches changes for teens in US following $18bn settlement",
+   "time": "2026-12-16T13:31:55.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Porter reaches deal with pilots, averting a holiday travel strike",
-   "time": "2026-12-17T03:11:58.000Z",
-   "link": "https://www.cbc.ca/news/canada/porter-pilots-deal-no-strike-9.7465034"
+   "title": "Trump vetoes new bill requiring release of Epstein files minutes before deadline",
+   "time": "2026-12-17T09:37:04.000Z",
+   "link": "https://www.cbc.ca/news/world/epstein-trump-files-veto-9.7465054"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Miscarriage of justice victims deserve payouts for failings, report urges",
-   "time": "2026-12-17T07:12:47.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ck868z8017p6o"
+   "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+   "time": "2026-12-17T15:34:08.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o"
   },
   {
    "source": "CBC",
@@ -242,37 +277,9 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-   "time": "2026-12-16T06:21:05.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Lottery corporations sue gambling company bet365, saying it operates in some provinces illegally",
-   "time": "2026-12-17T02:21:19.000Z",
-   "link": "https://www.cbc.ca/news/canada/manitoba/provincial-lottery-corporations-sue-bet365-9.7464822"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "I've always been called slow & now I know why - Joyce",
-   "time": "2026-12-17T06:20:18.000Z",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "Canadian bird declared extinct for 1st time in 100 years",
-   "time": "2026-12-14T14:04:33.000Z",
-   "link": "https://www.cbc.ca/news/science/eskimo-curlew-extinct-9.7460446"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Watch: Trying out South Korea's free official AI chatbot",
-   "time": "2026-12-15T23:08:57.000Z",
-   "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo"
+   "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+   "time": "2026-12-16T07:42:40.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo"
   }
  ]
 }
