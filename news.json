@@ -1,19 +1,40 @@
 {
- "updated": "2026-12-19T14:02:03.484Z",
+ "updated": "2026-12-19T18:17:42.676Z",
  "items": [
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages",
-   "time": "2026-12-19T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064"
+   "title": "Flight headed to Aklavik, N.W.T., to fix power after 2-day outage",
+   "time": "2026-12-19T17:49:14.000Z",
+   "link": "https://www.cbc.ca/news/canada/aklavik-nwt-power-outage-9.7468831"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Three dead in Londonderry house fire",
-   "time": "2026-12-19T13:30:41.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
+   "title": "Jaissle's improving Newcastle are Premier League's best away team",
+   "time": "2026-12-19T17:35:14.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
+   "time": "2026-12-19T17:04:40.000Z",
+   "link": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Tech Now",
+   "time": "2026-12-19T01:00:00.000Z",
+   "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "time": "2026-12-19T17:22:40.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
   },
   {
    "source": "CBC",
@@ -25,27 +46,6 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Tech Now",
-   "time": "2026-12-19T01:00:00.000Z",
-   "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Fat squirrels are getting noticed across Canada. What's behind their size?",
-   "time": "2026-12-19T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/fat-squirrels-el-nino-masting-trees-9.7466193"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Funeral home worker Sevada aiming to shock Littler",
-   "time": "2026-12-19T13:30:33.000Z",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
    "title": "007 will return - James Bond game sequel revealed to be in the works",
    "time": "2026-12-18T18:08:57.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o"
@@ -53,23 +53,23 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "For the sickest influenza patients, new research raises a grim question: Does Tamiflu do more harm than good?",
-   "time": "2026-12-19T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/health/tamiflu-international-study-9.7468076"
+   "title": "Semi hit by train near Portage la Prairie, Man., got stuck on black ice, company owner says",
+   "time": "2026-12-19T15:28:14.000Z",
+   "link": "https://www.cbc.ca/news/canada/manitoba/semi-train-crash-portage-la-prairie-9.7468767"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
-   "time": "2026-12-19T13:17:05.000Z",
-   "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko"
+   "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+   "time": "2026-12-19T17:16:57.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "Food, spacetime and dying brains. It’s our holiday book show!",
-   "time": "2026-12-18T21:00:00.000Z",
-   "link": "https://www.cbc.ca/radio/quirks/quirks-book-show-2026-9.7467372"
+   "title": "Fat squirrels are getting noticed across Canada. What's behind their size?",
+   "time": "2026-12-19T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/fat-squirrels-el-nino-masting-trees-9.7466193"
   },
   {
    "source": "BBC",
@@ -81,23 +81,23 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "To brie or not to brie? With all the recent cheese recalls, that is the question",
-   "time": "2026-12-19T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/cheese-recalls-canada-listeria-9.7465352"
+   "title": "China cancels some Dune: Part Three screenings after costume designer's comments about the Dalai Lama",
+   "time": "2026-12-19T15:21:00.000Z",
+   "link": "https://www.cbc.ca/news/entertainment/china-dalai-lama-dune-part-three-9.7468756"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-   "time": "2026-12-19T13:01:23.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po"
+   "title": "Greaves last woman standing as Chisnall beats Ashton",
+   "time": "2026-12-19T16:55:25.000Z",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "North Atlantic grey whale officially extinct in Canada after a century of no sightings",
-   "time": "2026-12-17T22:41:48.000Z",
-   "link": "https://www.cbc.ca/news/science/atlantic-grey-whale-walrus-extinct-9.7466413"
+   "title": "Food, spacetime and dying brains. It’s our holiday book show!",
+   "time": "2026-12-18T21:00:00.000Z",
+   "link": "https://www.cbc.ca/radio/quirks/quirks-book-show-2026-9.7467372"
   },
   {
    "source": "BBC",
@@ -109,23 +109,23 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "What does the Supreme Court ruling for traffic stops in Quebec mean for Canada?",
+   "title": "'No innocents': Women, children legitimate targets in Mexican cartel civil war, says assassin",
    "time": "2026-12-19T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/ottawa/what-does-the-supreme-court-ruling-for-traffic-stops-in-quebec-mean-for-canada-9.7467901"
+   "link": "https://www.cbc.ca/news/world/sinaloa-cartel-civil-war-9.7464333"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Glasgow carnival ride horror 'was like a car crash'",
-   "time": "2026-12-19T12:59:24.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
+   "title": "Three dead in Londonderry house fire",
+   "time": "2026-12-19T16:46:33.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "How a Canadian hospital turns discarded placentas into innovative way to heal wounds",
-   "time": "2026-12-17T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/health/placenta-donation-program-9.7464683"
+   "title": "North Atlantic grey whale officially extinct in Canada after a century of no sightings",
+   "time": "2026-12-17T22:41:48.000Z",
+   "link": "https://www.cbc.ca/news/science/atlantic-grey-whale-walrus-extinct-9.7466413"
   },
   {
    "source": "BBC",
@@ -137,23 +137,23 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Playing GTA VI? You might hear this Montreal DJ’s work",
+   "title": "To brie or not to brie? With all the recent cheese recalls, that is the question",
    "time": "2026-12-19T09:00:00.000Z",
-   "link": "https://www.cbc.ca/player/play/9.7464349"
+   "link": "https://www.cbc.ca/news/canada/cheese-recalls-canada-listeria-9.7465352"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-   "time": "2026-12-19T12:37:58.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no"
+   "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+   "time": "2026-12-19T15:59:59.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "Wintering monarch butterflies in Mexico",
-   "time": "2026-12-16T17:07:33.000Z",
-   "link": "https://www.cbc.ca/news/world/monarch-butterflies-migration-scroller-9.7463643"
+   "title": "How a Canadian hospital turns discarded placentas into innovative way to heal wounds",
+   "time": "2026-12-17T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/health/placenta-donation-program-9.7464683"
   },
   {
    "source": "BBC",
@@ -165,23 +165,23 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Major League Baseball to bar ballclubs from wearing Pride Night hats, uniforms",
-   "time": "2026-12-19T03:35:00.000Z",
-   "link": "https://www.cbc.ca/sports/baseball/mlb/mlb-pride-night-uniforms-manfred-9.7468597"
+   "title": "A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages",
+   "time": "2026-12-19T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Door 'even more closed' on Endrick exit - Mourinho",
-   "time": "2026-12-19T11:42:40.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no"
+   "title": "Emotional Root leads England before Ackerman ton",
+   "time": "2026-12-19T15:53:14.000Z",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "'Pit bull' dinosaur's face revealed by new fossils",
-   "time": "2026-12-16T11:00:00.000Z",
-   "link": "https://www.cbc.ca/news/science/atrociraptor-fossils-9.7462212"
+   "title": "Wintering monarch butterflies in Mexico",
+   "time": "2026-12-16T17:07:33.000Z",
+   "link": "https://www.cbc.ca/news/world/monarch-butterflies-migration-scroller-9.7463643"
   },
   {
    "source": "BBC",
@@ -193,23 +193,23 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "TheraTears Lubricant Eye Drops being recalled over infection risk",
-   "time": "2026-12-19T00:55:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/thera-tears-lubcricant-eye-drops-recall-9.7468514"
+   "title": "What does the Supreme Court ruling for traffic stops in Quebec mean for Canada?",
+   "time": "2026-12-19T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/ottawa/what-does-the-supreme-court-ruling-for-traffic-stops-in-quebec-mean-for-canada-9.7467901"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
-   "time": "2026-12-19T11:30:36.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ck9872g0z686o"
+   "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+   "time": "2026-12-19T14:49:15.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "AI agents can now dig up everything from your home address to your secret affair, researchers say",
-   "time": "2026-12-16T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/world/ai-agents-private-investigators-dossiers-9.7463245"
+   "title": "'Pit bull' dinosaur's face revealed by new fossils",
+   "time": "2026-12-16T11:00:00.000Z",
+   "link": "https://www.cbc.ca/news/science/atrociraptor-fossils-9.7462212"
   },
   {
    "source": "BBC",
@@ -221,23 +221,23 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "MLS Cup final: Vancouver Whitecaps are MLS champions after beating New England Revolution 1-0",
-   "time": "2026-12-19T00:30:14.000Z",
-   "link": "https://www.cbc.ca/news/canada/british-columbia/livestory/mls-cup-final-vancouver-whitecaps-new-england-revolution-bc-place-live-updates-9.7464674"
+   "title": "For the sickest influenza patients, new research raises a grim question: Does Tamiflu do more harm than good?",
+   "time": "2026-12-19T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/health/tamiflu-international-study-9.7468076"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-   "time": "2026-12-19T10:25:40.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro"
+   "title": "West End star 'unnerved' after hotel staff entered room",
+   "time": "2026-12-19T13:45:40.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmd616794yp6o"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "Honey, I found the bees: Rare pollinator species spotted in Manitoba for 1st time",
-   "time": "2026-12-16T00:12:39.000Z",
-   "link": "https://www.cbc.ca/news/canada/manitoba/new-bee-species-discovery-prairies-9.7462729"
+   "title": "AI agents can now dig up everything from your home address to your secret affair, researchers say",
+   "time": "2026-12-16T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/world/ai-agents-private-investigators-dossiers-9.7463245"
   },
   {
    "source": "BBC",
@@ -247,25 +247,18 @@
    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
   },
   {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Federal government launches first national strategy for the elimination of tuberculosis",
-   "time": "2026-12-18T23:48:44.000Z",
-   "link": "https://www.cbc.ca/news/health/tuberculosis-national-strategy-9.7468248"
-  },
-  {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
-   "time": "2026-12-19T10:21:20.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo"
+   "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+   "time": "2026-12-19T13:17:05.000Z",
+   "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "Wildfires, record-breaking rainfall and heat waves: The top 10 weather events of 2026",
-   "time": "2026-12-15T21:51:55.000Z",
-   "link": "https://www.cbc.ca/news/science/top-10-extreme-weather-events-2026-9.7462785"
+   "title": "Honey, I found the bees: Rare pollinator species spotted in Manitoba for 1st time",
+   "time": "2026-12-16T00:12:39.000Z",
+   "link": "https://www.cbc.ca/news/canada/manitoba/new-bee-species-discovery-prairies-9.7462729"
   },
   {
    "source": "BBC",
