@@ -1,19 +1,47 @@
 {
- "updated": "2026-12-21T07:09:12.980Z",
+ "updated": "2026-12-21T17:10:25.044Z",
  "items": [
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Frankie Valli, Four Seasons leader with enduring falsetto, dead at 92",
-   "time": "2026-12-21T05:11:55.000Z",
-   "link": "https://www.cbc.ca/news/entertainment/franki-valli-obit-9.7469889"
+   "title": "Israeli shells hit UN warehouse in Gaza killing 3, authorities say",
+   "time": "2026-12-21T17:03:39.000Z",
+   "link": "https://www.cbc.ca/news/world/un-warehouse-gaza-israeli-strike-9.7470319"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "time": "2026-12-21T06:32:34.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+   "title": "Greenland's PM says plan made in case he was seized by US",
+   "time": "2026-12-21T16:47:35.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Wintering monarch butterflies in Mexico",
+   "time": "2026-12-21T14:57:31.000Z",
+   "link": "https://www.cbc.ca/news/world/monarch-butterflies-migration-scroller-9.7463643"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "time": "2026-12-21T15:54:41.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "Black Hawk helicopter deal cleared by U.S. Congress after trade war delay",
+   "time": "2026-12-21T16:50:11.000Z",
+   "link": "https://www.cbc.ca/news/politics/helicopters-special-forces-us-congress-canada-military-9.7470317"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "'A whole city is in mourning': Tributes paid to three killed after house fire",
+   "time": "2026-12-21T16:42:49.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm9335jden2xo"
   },
   {
    "source": "CBC",
@@ -25,23 +53,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "I asked an AI bot to make my phone calls. Here's what happened",
-   "time": "2026-12-20T00:40:33.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro"
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "time": "2026-12-21T14:53:39.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Sask. man glows up home with 190K Christmas lights | The Moment",
-   "time": "2026-12-21T03:11:04.000Z",
-   "link": "https://www.cbc.ca/player/play/9.7469875"
+   "title": "Prince William, Catherine share Christmas message in festive family photos",
+   "time": "2026-12-21T16:31:39.000Z",
+   "link": "https://www.cbc.ca/news/entertainment/will-and-kate-christmas-message-2026-dogs-9.7470004"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
-   "time": "2026-12-21T06:31:12.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go"
+   "title": "Boy, 16, dies and two teens arrested after e-motorbike crash",
+   "time": "2026-12-21T16:30:30.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm0qqevq2ndyo"
   },
   {
    "source": "CBC",
@@ -53,23 +81,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-   "time": "2026-12-19T23:05:29.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko"
+   "title": "I asked an AI bot to make my phone calls. Here's what happened",
+   "time": "2026-12-20T00:40:33.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Alberta teen killed in avalanche while snowmobiling with father near Golden, B.C.",
-   "time": "2026-12-20T22:48:52.000Z",
-   "link": "https://www.cbc.ca/news/canada/british-columbia/snowmobile-death-bc-9.7469783"
+   "title": "British man sentenced to life in prison for drugging and raping ex-wife, advertising her for abuse online",
+   "time": "2026-12-21T15:19:17.000Z",
+   "link": "https://www.cbc.ca/news/world/british-man-sentenced-joanne-young-9.7470128"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Professional & disciplined England is just what was needed - Agnew",
-   "time": "2026-12-21T06:23:45.000Z",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o"
+   "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
+   "time": "2026-12-21T16:25:12.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo"
   },
   {
    "source": "CBC",
@@ -81,23 +109,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Tech Now",
-   "time": "2026-12-19T01:00:00.000Z",
-   "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5"
+   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "time": "2026-12-19T23:05:29.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Victoria Cross panel chair defends decision to not upgrade honours for Afghan war vets",
-   "time": "2026-12-20T22:03:13.000Z",
-   "link": "https://www.cbc.ca/news/canada/sudbury/victoria-cross-jess-larochelle-afghan-war-9.7467186"
+   "title": "Identity fraud damaged her credit in 2023 — she’s still fighting to fix it",
+   "time": "2026-12-21T15:15:40.000Z",
+   "link": "https://www.cbc.ca/news/business/identity-fraud-credit-score-recovery-9.7469987"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Joanne Young says she will look ex-husband in the eye at sentencing over abuse",
-   "time": "2026-12-21T06:16:59.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o"
+   "title": "'She's world-class' - Greaves' stock continues to rise",
+   "time": "2026-12-21T15:59:04.000Z",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o"
   },
   {
    "source": "CBC",
@@ -109,23 +137,16 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "007 will return - James Bond game sequel revealed to be in the works",
-   "time": "2026-12-18T18:08:57.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o"
+   "title": "Tech Now",
+   "time": "2026-12-19T01:00:00.000Z",
+   "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Avengers: Doomsday sets film box office record despite bad reviews",
-   "time": "2026-12-20T19:55:57.000Z",
-   "link": "https://www.cbc.ca/news/entertainment/avengers-doomsday-dune-part-three-box-office-record-9.7469680"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Watch: A look back at Frankie Valli's life and biggest hits",
-   "time": "2026-12-21T05:41:56.000Z",
-   "link": "https://www.bbc.co.uk/news/videos/c9144zv6ej3xo"
+   "title": "Aklavik, N.W.T., relies on power at warming shelter in Day 5 of blackouts",
+   "time": "2026-12-21T14:31:07.000Z",
+   "link": "https://www.cbc.ca/news/canada/north/aklavik-blackout-day-5-warming-shelter-9.7470026"
   },
   {
    "source": "CBC",
@@ -137,23 +158,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "We have never seen this many cyber-attacks. This is why they're happening",
-   "time": "2026-12-18T16:25:48.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o"
+   "title": "007 will return - James Bond game sequel revealed to be in the works",
+   "time": "2026-12-18T18:08:57.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Newly found tape reveals a creepier 1970s version of Woody the Talking Tree in N.S.",
-   "time": "2026-12-20T17:49:21.000Z",
-   "link": "https://www.cbc.ca/news/canada/nova-scotia/newly-found-tape-reveals-a-creepier-1970s-woody-the-talking-tree-9.7469565"
+   "title": "Dentist who pleaded guilty to misconduct in death of 23-year-old also overdosed 5 other patients, audit finds",
+   "time": "2026-12-21T13:14:47.000Z",
+   "link": "https://www.cbc.ca/news/canada/manitoba/virginia-blatz-ronald-janz-overdose-audit-9.7468176"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92",
-   "time": "2026-12-21T05:35:00.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo"
+   "title": "Watch: Moment Philip Young is sentenced for 'campaign of rape'",
+   "time": "2026-12-21T15:38:06.000Z",
+   "link": "https://www.bbc.co.uk/news/videos/cqkgg13ydzleo"
   },
   {
    "source": "CBC",
@@ -165,51 +186,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-   "time": "2026-12-18T15:20:54.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo"
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "time": "2026-12-18T16:25:48.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Second teen charged with murder of Toronto musician during home invasion: police",
-   "time": "2026-12-20T17:41:30.000Z",
-   "link": "https://www.cbc.ca/news/canada/toronto/2nd-youth-charged-toronto-home-invasion-musician-killed-9.7469620"
+   "title": "Meet the Albertan who may be Canada's oldest living person with Down syndrome",
+   "time": "2026-12-21T13:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/edmonton/oldest-person-living-with-down-syndrome-9.7462569"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "European investigators to arrive in Serbia to help establish cause of deadly explosion",
-   "time": "2026-12-21T05:14:59.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "Wintering monarch butterflies in Mexico",
-   "time": "2026-12-16T17:07:33.000Z",
-   "link": "https://www.cbc.ca/news/world/monarch-butterflies-migration-scroller-9.7463643"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-   "time": "2026-12-18T07:06:04.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Local governments in Upstate New York sue Trump over Lake Ontario name change",
-   "time": "2026-12-20T17:26:14.000Z",
-   "link": "https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "China detains 60 people in diseased pork scandal",
-   "time": "2026-12-21T05:06:46.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o"
+   "title": "Stokes named Kolkata Knight Riders captain",
+   "time": "2026-12-21T15:34:29.000Z",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo"
   },
   {
    "source": "CBC",
@@ -221,23 +214,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Crypto thefts soar past $9bn to new high, researchers say",
-   "time": "2026-12-18T02:13:28.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o"
+   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "time": "2026-12-18T15:20:54.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Air ambulance carrying 4 Canadians reported electrical problem before disappearing: TSB",
-   "time": "2026-12-20T17:25:22.000Z",
-   "link": "https://www.cbc.ca/news/canada/hamilton/hamilton-ontario-air-ambulance-bermuda-9.7469591"
+   "title": "Winter storm knocks out power and closes schools in central and western Newfoundland",
+   "time": "2026-12-21T10:49:54.000Z",
+   "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-storm-9.7469928"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
-   "time": "2026-12-21T04:50:40.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o"
+   "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+   "time": "2026-12-21T15:23:05.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o"
   },
   {
    "source": "CBC",
@@ -249,23 +242,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Amazon versus Walmart – the race for faster delivery",
-   "time": "2026-12-18T00:02:50.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o"
+   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "time": "2026-12-18T07:06:04.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Antti Niemi, 1st Finland-born goalie to win Stanley Cup, dead at 43",
-   "time": "2026-12-20T14:30:40.000Z",
-   "link": "https://www.cbc.ca/sports/hockey/nhl/antti-niemi-obit-9.7469464"
+   "title": "Landfill search for Ashlee Shingoose's remains could end without a recovery: premier",
+   "time": "2026-12-21T10:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/manitoba/landfill-search-ashlee-shingoose-remains-next-logical-step-9.7465438"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Former Australian councillor acquitted of stepfather's murder",
-   "time": "2026-12-21T04:30:47.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckpqqj1857j3o"
+   "title": "How to spot the peak of the Ursid meteor shower this week",
+   "time": "2026-12-21T15:00:51.000Z",
+   "link": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo"
   },
   {
    "source": "CBC",
@@ -277,9 +270,9 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "time": "2026-12-17T23:22:33.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o"
+   "title": "Crypto thefts soar past $9bn to new high, researchers say",
+   "time": "2026-12-18T02:13:28.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o"
   }
  ]
 }
