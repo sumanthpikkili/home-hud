@@ -1,19 +1,47 @@
 {
- "updated": "2026-12-22T20:32:02.604Z",
+ "updated": "2026-12-23T00:43:05.170Z",
  "items": [
   {
    "source": "CBC",
    "cat": "TOP",
+   "title": "After 25 years working at Home Depot, this 102-year-old has decided — finally — to retire",
+   "time": "2026-12-23T00:17:46.000Z",
+   "link": "https://www.cbc.ca/news/canada/windsor/102-year-old-home-depot-employee-retires-9.7472125"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+   "time": "2026-12-23T00:10:34.000Z",
+   "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
    "title": "SpaceX achieves its first double catch of massive Starship",
    "time": "2026-12-22T20:18:18.000Z",
    "link": "https://www.cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157"
   },
   {
    "source": "BBC",
+   "cat": "TECH",
+   "title": "Why TV prices are beating inflation",
+   "time": "2026-12-23T00:01:37.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo"
+  },
+  {
+   "source": "CBC",
    "cat": "TOP",
-   "title": "Ipswich close to appointing England assistant Barry",
-   "time": "2026-12-22T20:19:51.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo"
+   "title": "Alberta premier's approval rating sees small uptick from all-time low: poll",
+   "time": "2026-12-22T23:45:27.000Z",
+   "link": "https://www.cbc.ca/news/canada/calgary/danielle-smith-angus-reid-poll-9.7472475"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Severe weather threatens busy US holiday travel",
+   "time": "2026-12-23T00:07:08.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o"
   },
   {
    "source": "CBC",
@@ -25,23 +53,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-   "time": "2026-12-22T17:21:29.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o"
+   "title": "Tech Life",
+   "time": "2026-12-22T22:30:00.000Z",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Parole denied for man who killed 5-year-old girl in London, Ont., in 2001",
-   "time": "2026-12-22T20:16:26.000Z",
-   "link": "https://www.cbc.ca/news/canada/london/day-parole-denied-for-man-who-murdered-5-year-old-naiomi-almeida-in-london-ont-in-2001-9.7471926"
+   "title": "'Je me souviens' or 'Maîtres chez nous'? Quebec premier says licence plate slogan should change",
+   "time": "2026-12-22T23:27:13.000Z",
+   "link": "https://www.cbc.ca/player/play/9.7472577"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Hood sees off Noppert again to reach third round",
-   "time": "2026-12-22T20:11:48.000Z",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo"
+   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+   "time": "2026-12-22T23:41:27.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo"
   },
   {
    "source": "CBC",
@@ -53,23 +81,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-   "time": "2026-12-22T11:56:42.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo"
+   "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+   "time": "2026-12-22T17:21:29.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Britney Spears defends Justin Timberlake amid doc backlash: 'Leave Justin alone'",
-   "time": "2026-12-22T19:22:56.000Z",
-   "link": "https://www.cbc.ca/news/entertainment/britney-spears-justin-timberlake-9.7471942"
+   "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+   "time": "2026-12-22T23:19:47.000Z",
+   "link": "https://www.cbc.ca/sports/basketball/nba/las-vegas-nba-expansion-9.7472562"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "What we know about Ukraine's new ballistic missile",
-   "time": "2026-12-22T20:04:03.000Z",
-   "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo"
+   "title": "Inside Trump's $25m deal to buy American Red Cross building",
+   "time": "2026-12-22T23:17:10.000Z",
+   "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo"
   },
   {
    "source": "CBC",
@@ -81,23 +109,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "US passes bill to ban prediction market bets on death and war",
-   "time": "2026-12-22T02:55:57.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo"
+   "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+   "time": "2026-12-22T11:56:42.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Military abandoned fix for Snowbirds escape system years after deadly crash",
-   "time": "2026-12-22T19:16:25.000Z",
-   "link": "https://www.cbc.ca/news/politics/snowbird-tutor-fleet-escape-system-upgrade-safety-9.7471215"
+   "title": "Trump is caught between China and Congress on chip control bill",
+   "time": "2026-12-22T23:12:40.000Z",
+   "link": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-   "time": "2026-12-22T19:51:49.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo"
+   "title": "Anderson celebrates birthday with win over Smith",
+   "time": "2026-12-22T22:59:36.000Z",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo"
   },
   {
    "source": "CBC",
@@ -109,23 +137,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "time": "2026-12-21T22:46:57.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o"
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "time": "2026-12-22T02:55:57.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "13-year-old boy charged with second-degree murder in woman's shooting death in west Edmonton",
-   "time": "2026-12-22T19:07:10.000Z",
-   "link": "https://www.cbc.ca/news/canada/edmonton/alta-shooting-death-9.7472022"
+   "title": "Donut the cat has world's loudest meow, but his owners say he 'can do no wrong'",
+   "time": "2026-12-22T22:21:41.000Z",
+   "link": "https://www.cbc.ca/radio/asithappens/donut-loudest-meow-9.7472305"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Man Utd consider move for England striker Toney",
-   "time": "2026-12-22T19:46:42.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o"
+   "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+   "time": "2026-12-22T22:37:13.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o"
   },
   {
    "source": "CBC",
@@ -137,23 +165,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "time": "2026-12-21T20:46:23.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o"
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "time": "2026-12-21T22:46:57.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Canadian hockey players to wear generic jerseys at men's, women's world juniors",
-   "time": "2026-12-22T18:08:51.000Z",
-   "link": "https://www.cbc.ca/sports/canadian-hockey-players-generic-jerseys-world-juniors-9.7471934"
+   "title": "Man says he 'screamed like a newborn baby' when bitten by rat while incarcerated in St. John's",
+   "time": "2026-12-22T22:21:21.000Z",
+   "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/dawson-slaney-rat-bite-9.7472406"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Kerr to rejoin Chelsea - just six months after leaving",
-   "time": "2026-12-22T19:28:20.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo"
+   "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+   "time": "2026-12-22T22:17:03.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o"
   },
   {
    "source": "CBC",
@@ -165,23 +193,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "time": "2026-12-21T15:54:41.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo"
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "time": "2026-12-21T20:46:23.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "IN PHOTOS | Christmas season sights",
-   "time": "2026-12-22T17:45:00.000Z",
-   "link": "https://www.cbc.ca/news/world/christmas-photo-scroller-9.7462913"
+   "title": "8-bit no more: The Legend of Zelda gets live-action look 40 years after first game",
+   "time": "2026-12-22T21:39:36.000Z",
+   "link": "https://www.cbc.ca/news/entertainment/legend-of-zelda-trailer-9.7472289"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Police hunt seventh suspect in Joanne Young case",
-   "time": "2026-12-22T19:01:53.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo"
+   "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
+   "time": "2026-12-22T21:55:49.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo"
   },
   {
    "source": "CBC",
@@ -193,23 +221,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "I asked an AI bot to make my phone calls. Here's what happened",
-   "time": "2026-12-20T00:40:33.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro"
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "time": "2026-12-21T15:54:41.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "WestJet Encore flight attendants vote to strike over unpaid work",
-   "time": "2026-12-22T17:30:00.000Z",
-   "link": "https://www.cbc.ca/news/business/westjet-encore-strike-9.7471850"
+   "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
+   "time": "2026-12-22T20:57:32.000Z",
+   "link": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Brook to come out of retirement to face Eubank in Manchester",
-   "time": "2026-12-22T18:46:10.000Z",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno"
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "time": "2026-12-22T21:44:53.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
   },
   {
    "source": "CBC",
@@ -221,23 +249,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-   "time": "2026-12-19T23:05:29.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko"
+   "title": "I asked an AI bot to make my phone calls. Here's what happened",
+   "time": "2026-12-20T00:40:33.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Muslim woman says alleged hate incident in Fort McMurray shattered her sense of safety",
-   "time": "2026-12-22T16:58:13.000Z",
-   "link": "https://www.cbc.ca/news/canada/edmonton/alta-muslim-attack-9.7471483"
+   "title": "Health Canada investigates progesterone pill Prometrium after thousands of complaints",
+   "time": "2026-12-22T20:40:53.000Z",
+   "link": "https://www.cbc.ca/news/health/health-canada-investigates-prometrium-progesterone-pill-9.7472171"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Source of Mers virus cases in China remains unexplained",
-   "time": "2026-12-22T18:28:47.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo"
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "time": "2026-12-22T21:32:03.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno"
   },
   {
    "source": "CBC",
@@ -249,37 +277,9 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Tech Now",
-   "time": "2026-12-19T01:00:00.000Z",
-   "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Diego Maradona's neurosurgeon, medical staff sentenced to prison for negligent homicide",
-   "time": "2026-12-22T15:57:41.000Z",
-   "link": "https://www.cbc.ca/news/world/argentina-maradona-doctors-sentencing-9.7471520"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "At least 23 killed in second deadly mudslide in Peru",
-   "time": "2026-12-22T18:26:43.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "Honey, I found the bees: Rare pollinator species spotted in Manitoba for 1st time",
-   "time": "2026-12-16T00:12:39.000Z",
-   "link": "https://www.cbc.ca/news/canada/manitoba/new-bee-species-discovery-prairies-9.7462729"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "007 will return - James Bond game sequel revealed to be in the works",
-   "time": "2026-12-18T18:08:57.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o"
+   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "time": "2026-12-19T23:05:29.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko"
   }
  ]
 }
