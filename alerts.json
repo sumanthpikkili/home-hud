@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-22T20:32:03.002Z",
+ "updated": "2026-12-24T01:22:03.176Z",
  "alerts": [
   {
    "type": "statement",
    "name": "special weather statement",
-   "headline": "Rainy and windy conditions expected Wednesday through Thursday.",
+   "headline": "Rainy and windy conditions expected, with dramatic temperature drop and icy conditions possible Thursday and Thursday night.",
    "colour": null,
    "region": "Mississauga - Brampton",
-   "until": "2026-12-25T00:00:00.000Z"
+   "until": "2026-12-25T06:00:00.000Z"
   }
  ]
 }
