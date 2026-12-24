@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-24T15:38:23.746Z",
+ "updated": "2026-12-24T21:15:00.787Z",
  "alerts": [
   {
    "type": "statement",
    "name": "special weather statement",
-   "headline": "Rainy and windy conditions expected, with dramatic temperature drop and icy conditions possible today and tonight.",
+   "headline": "Windy conditions expected today.",
    "colour": null,
    "region": "Mississauga - Brampton",
-   "until": "2026-12-25T06:00:00.000Z"
+   "until": "2026-12-25T17:55:00.000Z"
   }
  ]
 }
