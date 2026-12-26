@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-25T21:32:30.871Z",
+ "updated": "2026-12-26T01:41:37.802Z",
  "items": [
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
-   "time": "2026-12-25T20:41:35.000Z",
-   "link": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885"
+   "title": "Alberta family hears late father's voice for the first time in 60 years after restoring lost documentary",
+   "time": "2026-12-25T14:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/edmonton/lost-documentary-alberta-homesteaders-9.7464647"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-   "time": "2026-12-25T21:15:05.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno"
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "time": "2026-12-26T01:15:47.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
   },
   {
    "source": "CBC",
@@ -25,23 +25,16 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "China warns of global economic chaos over US chip law",
-   "time": "2026-12-25T14:01:20.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"
+   "title": "German voice actors who fear being dubbed out of existence by AI",
+   "time": "2026-12-26T00:15:05.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Alberta family hears late father's voice for the first time in 60 years after restoring lost documentary",
-   "time": "2026-12-25T14:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/edmonton/lost-documentary-alberta-homesteaders-9.7464647"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-   "time": "2026-12-25T21:14:34.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+   "title": "‘A very old Christmas tree’: Nova Scotian finds pine cones potentially from Cretaceous era",
+   "time": "2026-12-25T10:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotian-pine-cones-potentially-cretaceous-era-9.7472132"
   },
   {
    "source": "CBC",
@@ -53,65 +46,9 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "time": "2026-12-24T16:40:54.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-   "time": "2026-12-25T12:11:28.000Z",
-   "link": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Bruce Willis' wife calls for US dementia registry",
-   "time": "2026-12-25T21:01:04.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "SpaceX achieves its first double catch of massive Starship",
-   "time": "2026-12-22T20:18:18.000Z",
-   "link": "https://www.cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "time": "2026-12-24T12:52:12.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "‘A very old Christmas tree’: Nova Scotian finds pine cones potentially from Cretaceous era",
-   "time": "2026-12-25T10:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotian-pine-cones-potentially-cretaceous-era-9.7472132"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "time": "2026-12-25T19:26:38.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "Wintering monarch butterflies in Mexico",
-   "time": "2026-12-21T14:57:31.000Z",
-   "link": "https://www.cbc.ca/news/world/monarch-butterflies-migration-scroller-9.7463643"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "time": "2026-12-23T12:36:17.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
+   "title": "China warns of global economic chaos over US chip law",
+   "time": "2026-12-25T14:01:20.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"
   },
   {
    "source": "CBC",
@@ -123,23 +60,23 @@
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
-   "time": "2026-12-25T19:25:43.000Z",
-   "link": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno"
+   "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+   "time": "2026-12-26T00:07:34.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
-   "time": "2026-12-19T17:04:40.000Z",
-   "link": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800"
+   "title": "SpaceX achieves its first double catch of massive Starship",
+   "time": "2026-12-22T20:18:18.000Z",
+   "link": "https://www.cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157"
   },
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Why new US chip controls will be all but impossible to enforce",
-   "time": "2026-12-23T09:57:01.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo"
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "time": "2026-12-24T16:40:54.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
   },
   {
    "source": "CBC",
@@ -151,23 +88,23 @@
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "UK sees one of its mildest Christmas Days on record",
-   "time": "2026-12-25T19:24:16.000Z",
-   "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo"
+   "title": "The ice swimmer who lost her tolerance to cold... and then found it again",
+   "time": "2026-12-26T00:00:55.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "What would fish wear if they could walk among us? This artist has some ideas",
-   "time": "2026-12-19T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/entertainment/ocean-creatures-fashion-9.7461268"
+   "title": "Wintering monarch butterflies in Mexico",
+   "time": "2026-12-21T14:57:31.000Z",
+   "link": "https://www.cbc.ca/news/world/monarch-butterflies-migration-scroller-9.7463643"
   },
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Why TV prices are beating inflation",
-   "time": "2026-12-23T00:01:37.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo"
+   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "time": "2026-12-24T12:52:12.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
   },
   {
    "source": "CBC",
@@ -179,23 +116,23 @@
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Strictly Come Dancing crowns its Christmas champions",
-   "time": "2026-12-25T18:38:38.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o"
+   "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+   "time": "2026-12-26T00:00:32.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "Fat squirrels are getting noticed across Canada. What's behind their size?",
-   "time": "2026-12-19T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/fat-squirrels-el-nino-masting-trees-9.7466193"
+   "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
+   "time": "2026-12-19T17:04:40.000Z",
+   "link": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800"
   },
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Tech Life",
-   "time": "2026-12-22T22:30:00.000Z",
-   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1"
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "time": "2026-12-23T12:36:17.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
   },
   {
    "source": "CBC",
@@ -207,23 +144,23 @@
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Harry Potter fans and critics give their verdicts on new TV show",
-   "time": "2026-12-25T17:42:42.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo"
+   "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+   "time": "2026-12-26T00:00:29.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "Food, space-time and dying brains. It’s our holiday book show!",
-   "time": "2026-12-18T21:00:00.000Z",
-   "link": "https://www.cbc.ca/radio/quirks/quirks-book-show-2026-9.7467372"
+   "title": "What would fish wear if they could walk among us? This artist has some ideas",
+   "time": "2026-12-19T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/entertainment/ocean-creatures-fashion-9.7461268"
   },
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-   "time": "2026-12-22T17:21:29.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o"
+   "title": "Why new US chip controls will be all but impossible to enforce",
+   "time": "2026-12-23T09:57:01.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo"
   },
   {
    "source": "CBC",
@@ -235,23 +172,23 @@
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-   "time": "2026-12-25T16:09:00.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo"
+   "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+   "time": "2026-12-26T00:00:17.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "North Atlantic grey whale officially extinct in Canada after a century of no sightings",
-   "time": "2026-12-17T22:41:48.000Z",
-   "link": "https://www.cbc.ca/news/science/atlantic-grey-whale-walrus-extinct-9.7466413"
+   "title": "Fat squirrels are getting noticed across Canada. What's behind their size?",
+   "time": "2026-12-19T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/fat-squirrels-el-nino-masting-trees-9.7466193"
   },
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-   "time": "2026-12-22T11:56:42.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo"
+   "title": "Why TV prices are beating inflation",
+   "time": "2026-12-23T00:01:37.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo"
   },
   {
    "source": "CBC",
@@ -263,9 +200,65 @@
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-   "time": "2026-12-25T15:33:54.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o"
+   "title": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
+   "time": "2026-12-25T23:50:51.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Food, space-time and dying brains. It’s our holiday book show!",
+   "time": "2026-12-18T21:00:00.000Z",
+   "link": "https://www.cbc.ca/radio/quirks/quirks-book-show-2026-9.7467372"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Tech Life",
+   "time": "2026-12-22T22:30:00.000Z",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "AI chatbots abandon sound medical advice when patients push back, study finds",
+   "time": "2026-12-24T19:00:00.000Z",
+   "link": "https://www.cbc.ca/news/health/study-ai-chatbots-medical-advice-failure-pushback-9.7474072"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Bruce Willis' wife calls for US dementia registry",
+   "time": "2026-12-25T21:01:04.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "North Atlantic grey whale officially extinct in Canada after a century of no sightings",
+   "time": "2026-12-17T22:41:48.000Z",
+   "link": "https://www.cbc.ca/news/science/atlantic-grey-whale-walrus-extinct-9.7466413"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+   "time": "2026-12-22T17:21:29.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "Canada, U.K. and U.S. call for release of jailed activist Jimmy Lai after news of his hospitalization",
+   "time": "2026-12-24T18:47:20.000Z",
+   "link": "https://www.cbc.ca/news/canada/hamilton/jimmy-lai-hospitalized-9.7474254"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
+   "time": "2026-12-25T19:25:43.000Z",
+   "link": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno"
   },
   {
    "source": "CBC",
@@ -277,9 +270,9 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "US passes bill to ban prediction market bets on death and war",
-   "time": "2026-12-22T02:55:57.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo"
+   "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+   "time": "2026-12-22T11:56:42.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo"
   }
  ]
 }

@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25T21:32:31.141Z",
+ "updated": "2026-12-26T01:41:38.592Z",
  "alerts": [
   {
    "type": "statement",
    "name": "special weather statement",
-   "headline": "Windy conditions continue today.",
+   "headline": "Windy conditions continue.",
    "colour": null,
    "region": "Mississauga - Brampton",
-   "until": "2026-12-26T02:00:00.000Z"
+   "until": "2026-12-26T03:00:00.000Z"
   }
  ]
 }
