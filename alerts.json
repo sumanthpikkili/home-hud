@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:41:38.592Z",
+ "updated": "2026-12-26T08:31:16.206Z",
  "alerts": [
   {
    "type": "statement",
@@ -7,7 +7,7 @@
    "headline": "Windy conditions continue.",
    "colour": null,
    "region": "Mississauga - Brampton",
-   "until": "2026-12-26T03:00:00.000Z"
+   "until": "2026-12-26T09:00:00.000Z"
   }
  ]
 }
