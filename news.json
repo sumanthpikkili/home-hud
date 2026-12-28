@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-27T21:24:05.559Z",
+ "updated": "2026-12-28T01:38:14.566Z",
  "items": [
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "What was the most important news story of 2026?",
-   "time": "2026-12-27T20:33:21.000Z",
-   "link": "https://www.cbc.ca/player/play/9.4228962"
+   "title": "Trump says chips export control bill can become law, but he won't sign it",
+   "time": "2026-12-27T22:36:33.000Z",
+   "link": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-   "time": "2026-12-27T21:11:37.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro"
+   "title": "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
+   "time": "2026-12-28T00:53:17.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo"
   },
   {
    "source": "CBC",
@@ -21,6 +21,34 @@
    "title": "Sounds of science: lynx groaning to brain grooving, and more",
    "time": "2026-12-25T17:30:00.000Z",
    "link": "https://www.cbc.ca/radio/quirks/science-soundscapes-groove-lynx-dandelions-fish-recognition-9.7470631"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Indian courts have more than 50 million pending cases - can AI help?",
+   "time": "2026-12-28T00:20:31.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro"
+  },
+  {
+   "source": "CBC",
+   "cat": "TOP",
+   "title": "Downtown Winnipeg Tim Hortons ends dine-in option citing 'security reasons'",
+   "time": "2026-12-27T22:07:21.000Z",
+   "link": "https://www.cbc.ca/news/canada/manitoba/downtown-winnipeg-tim-hortons-closing-dine-in-security-9.7475374"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Who has made Troy's Premier League team of the week?",
+   "time": "2026-12-27T23:56:04.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Why 'neuralese' has AI safety experts so worried",
+   "time": "2026-12-25T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280"
   },
   {
    "source": "BBC",
@@ -39,16 +67,16 @@
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
-   "time": "2026-12-27T21:09:17.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo"
+   "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
+   "time": "2026-12-27T23:45:03.000Z",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "Why 'neuralese' has AI safety experts so worried",
-   "time": "2026-12-25T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280"
+   "title": "How scientists are trying to save Atlantic Canada's oysters",
+   "time": "2026-12-24T09:00:00.000Z",
+   "link": "https://www.cbc.ca/radio/quirks/scientists-saving-atlantic-oysters-9.7458023"
   },
   {
    "source": "BBC",
@@ -65,18 +93,11 @@
    "link": "https://www.cbc.ca/news/world/russia-ukraine-attacks-drones-9.7475319"
   },
   {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Serbia's student-led movement declares victory in presidential election",
-   "time": "2026-12-27T21:08:48.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
-  },
-  {
    "source": "CBC",
    "cat": "TECH",
-   "title": "How scientists are trying to save Atlantic Canada's oysters",
-   "time": "2026-12-24T09:00:00.000Z",
-   "link": "https://www.cbc.ca/radio/quirks/scientists-saving-atlantic-oysters-9.7458023"
+   "title": "SpaceX achieves its first double catch of massive Starship",
+   "time": "2026-12-22T20:18:18.000Z",
+   "link": "https://www.cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157"
   },
   {
    "source": "BBC",
@@ -95,16 +116,16 @@
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Two police motorcyclists seriously injured in M40 crash",
-   "time": "2026-12-27T19:55:12.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"
+   "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+   "time": "2026-12-27T23:21:56.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "SpaceX achieves its first double catch of massive Starship",
-   "time": "2026-12-22T20:18:18.000Z",
-   "link": "https://www.cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157"
+   "title": "Wintering monarch butterflies in Mexico",
+   "time": "2026-12-21T14:57:31.000Z",
+   "link": "https://www.cbc.ca/news/world/monarch-butterflies-migration-scroller-9.7463643"
   },
   {
    "source": "BBC",
@@ -123,16 +144,16 @@
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Tributes to men killed in Christmas Day house fire",
-   "time": "2026-12-27T19:27:49.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c68005drrme8o"
+   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "time": "2026-12-27T23:05:52.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "Wintering monarch butterflies in Mexico",
-   "time": "2026-12-21T14:57:31.000Z",
-   "link": "https://www.cbc.ca/news/world/monarch-butterflies-migration-scroller-9.7463643"
+   "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
+   "time": "2026-12-19T17:04:40.000Z",
+   "link": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800"
   },
   {
    "source": "BBC",
@@ -151,16 +172,16 @@
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "time": "2026-12-27T19:16:26.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo"
+   "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+   "time": "2026-12-27T23:01:46.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
-   "time": "2026-12-19T17:04:40.000Z",
-   "link": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800"
+   "title": "What would fish wear if they could walk among us? This artist has some ideas",
+   "time": "2026-12-19T09:00:00.000Z",
+   "link": "https://www.cbc.ca/news/entertainment/ocean-creatures-fashion-9.7461268"
   },
   {
    "source": "BBC",
@@ -179,16 +200,16 @@
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-   "time": "2026-12-27T19:07:14.000Z",
-   "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo"
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "time": "2026-12-27T22:57:46.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
   },
   {
    "source": "CBC",
    "cat": "TECH",
-   "title": "What would fish wear if they could walk among us? This artist has some ideas",
+   "title": "Fat squirrels are getting noticed across Canada. What's behind their size?",
    "time": "2026-12-19T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/entertainment/ocean-creatures-fashion-9.7461268"
+   "link": "https://www.cbc.ca/news/canada/fat-squirrels-el-nino-masting-trees-9.7466193"
   },
   {
    "source": "BBC",
@@ -207,37 +228,9 @@
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-   "time": "2026-12-27T18:24:04.000Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "Fat squirrels are getting noticed across Canada. What's behind their size?",
-   "time": "2026-12-19T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/fat-squirrels-el-nino-masting-trees-9.7466193"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Tech Life",
-   "time": "2026-12-22T22:30:00.000Z",
-   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Alberta wolfdog sanctuary working to raise awareness on 'very misunderstood' animals",
-   "time": "2026-12-27T11:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/calgary/yamnuska-wolfdog-sanctuary-wolves-dogs-alberta-9.7440590"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
-   "time": "2026-12-27T18:22:24.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o"
+   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "time": "2026-12-27T22:37:54.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o"
   },
   {
    "source": "CBC",
@@ -249,23 +242,23 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-   "time": "2026-12-22T17:21:29.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o"
+   "title": "Tech Life",
+   "time": "2026-12-22T22:30:00.000Z",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1"
   },
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "The last tree on Sable Island is dead. But that's OK",
-   "time": "2026-12-27T10:00:21.000Z",
-   "link": "https://www.cbc.ca/news/canada/nova-scotia/the-last-tree-on-sable-island-is-dead-but-that-s-ok-9.7452353"
+   "title": "Painting from northern artist, Indigenous tradition inspire Winnipeg Jets jerseys",
+   "time": "2026-12-27T11:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/manitoba/winnipeg-jets-jersey-northern-lights-9.7474017"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "time": "2026-12-27T18:18:37.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o"
+   "title": "Woods wants to play majors in 2027 after 'long journey'",
+   "time": "2026-12-27T22:11:59.000Z",
+   "link": "https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo"
   },
   {
    "source": "CBC",
@@ -277,9 +270,9 @@
   {
    "source": "BBC",
    "cat": "TECH",
-   "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-   "time": "2026-12-22T11:56:42.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo"
+   "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+   "time": "2026-12-22T17:21:29.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o"
   }
  ]
 }
