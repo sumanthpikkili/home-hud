@@ -1,19 +1,40 @@
 {
- "updated": "2026-12-29T19:52:26.273Z",
+ "updated": "2026-12-30T01:17:45.655Z",
  "items": [
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "The Wire cast disheartened, frustrated after police called during reunion photo shoot with 4 Black actors",
-   "time": "2026-12-29T18:10:00.000Z",
-   "link": "https://www.cbc.ca/news/entertainment/the-wire-photo-shoot-police-called-9.7476383"
+   "title": "Father, daughter killed in Montreal park crash had only recently arrived in Canada",
+   "time": "2026-12-29T22:33:17.000Z",
+   "link": "https://www.cbc.ca/news/canada/montreal/macdonald-park-crash-victims-tajikistan-9.7476724"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
-   "time": "2026-12-29T19:13:29.000Z",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo"
+   "title": "The Papers: 'Isolated tyrant' and 'over-65s to outnumber under-18s in UK'",
+   "time": "2026-12-30T00:28:54.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqdjjymzr2mvo"
+  },
+  {
+   "source": "CBC",
+   "cat": "TECH",
+   "title": "Astronauts complete cooling pump repairs on ISS after 3rd spacewalk; see slight delay re-entering station",
+   "time": "2026-12-29T22:19:40.000Z",
+   "link": "https://www.cbc.ca/news/science/spacewalk-cooling-pump-replacement-airlock-9.7475754"
+  },
+  {
+   "source": "BBC",
+   "cat": "TECH",
+   "title": "Tech Life",
+   "time": "2026-12-29T20:30:00.000Z",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz2"
+  },
+  {
+   "source": "BBC",
+   "cat": "TOP",
+   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+   "time": "2026-12-29T23:46:29.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"
   },
   {
    "source": "CBC",
@@ -32,16 +53,16 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "South Korea set to end year without any foreign adoptions for 1st time in decades",
-   "time": "2026-12-29T16:55:00.000Z",
-   "link": "https://www.cbc.ca/news/world/south-korea-foreign-adoptions-drop-9.7476363"
+   "title": "Mayor of Placentia, N.L., calls for urgent start on new seawall that protects town",
+   "time": "2026-12-29T20:46:24.000Z",
+   "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/placentia-sea-wall-9.7476626"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
-   "time": "2026-12-29T18:35:25.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo"
+   "title": "Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion",
+   "time": "2026-12-29T23:45:50.000Z",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo"
   },
   {
    "source": "CBC",
@@ -60,16 +81,9 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Canadian mine company tied to Cuba sees stock jump 90% after U.S. airstrikes in Havana",
-   "time": "2026-12-29T15:53:39.000Z",
-   "link": "https://www.cbc.ca/news/business/cuba-strike-sherritt-stock-9.7476306"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-   "time": "2026-12-29T18:33:55.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"
+   "title": "Nurse dies following stabbing at Ottawa mental health centre, police say",
+   "time": "2026-12-29T19:57:26.000Z",
+   "link": "https://www.cbc.ca/news/canada/ottawa/nurse-hospital-police-9.7476586"
   },
   {
    "source": "CBC",
@@ -88,16 +102,16 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Hamilton NBA star Shai Gilgeous-Alexander named CP male athlete of year for 3rd time",
-   "time": "2026-12-29T15:34:25.000Z",
-   "link": "https://www.cbc.ca/sports/basketball/cp-male-athlete-of-year-shai-gilgeous-alexander-9.7476315"
+   "title": "Adam Grogan, Maple Leaf Foods president and chief operating officer, has died unexpectedly",
+   "time": "2026-12-29T19:52:50.000Z",
+   "link": "https://www.cbc.ca/news/business/maple-leaf-coo-adam-grogan-dies-9.7476579"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Beau Greaves buzz inspiring new darts players, clubs say",
-   "time": "2026-12-29T18:11:48.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/c3n001v128ero"
+   "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+   "time": "2026-12-29T23:23:18.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o"
   },
   {
    "source": "CBC",
@@ -116,16 +130,16 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Experts warn B.C. is a prime target for cybercriminals. Here's what you should know",
-   "time": "2026-12-29T14:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/british-columbia/bc-prime-target-for-cybercrime-9.7469177"
+   "title": "The Wire cast disheartened, frustrated after police called during reunion photo shoot with 4 Black actors",
+   "time": "2026-12-29T18:10:00.000Z",
+   "link": "https://www.cbc.ca/news/entertainment/the-wire-photo-shoot-police-called-9.7476383"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-   "time": "2026-12-29T17:54:00.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o"
+   "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+   "time": "2026-12-29T23:12:26.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo"
   },
   {
    "source": "CBC",
@@ -144,16 +158,16 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Pope Leo's household has a new member of the fold: Max the chow chow puppy",
-   "time": "2026-12-29T13:57:47.000Z",
-   "link": "https://www.cbc.ca/news/world/pope-household-puppy-vatican-max-chow-chow-9.7476205"
+   "title": "'Hearts are heavy' after 2 presumed dead in Churchill, Man., house fire",
+   "time": "2026-12-29T18:02:39.000Z",
+   "link": "https://www.cbc.ca/news/canada/manitoba/churchill-house-fire-9.7476427"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Bunting sends Barney packing as Chisnall wins again",
-   "time": "2026-12-29T17:03:54.000Z",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo"
+   "title": "Childhood neighbours from Fife reunite by 'sheer chance' as England shinty captains",
+   "time": "2026-12-29T22:49:40.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cjx2rvxr6969o"
   },
   {
    "source": "CBC",
@@ -172,16 +186,16 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "B.C.'s Comox Valley region has recruited more than 100 primary care providers since 2020",
-   "time": "2026-12-29T13:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/british-columbia/comox-valley-doctors-nurse-practitioners-9.7467939"
+   "title": "South Korea set to end year without any foreign adoptions for 1st time in decades",
+   "time": "2026-12-29T16:55:00.000Z",
+   "link": "https://www.cbc.ca/news/world/south-korea-foreign-adoptions-drop-9.7476363"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-   "time": "2026-12-29T16:44:33.000Z",
-   "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o"
+   "title": "Five star Leeds thrash Hull to move into top four",
+   "time": "2026-12-29T22:29:08.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"
   },
   {
    "source": "CBC",
@@ -200,16 +214,16 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "Remembering the blizzard of 1996: 30 years on, stories of Victoria's greatest snowfall live on",
-   "time": "2026-12-29T12:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/british-columbia/blizzard-1996-30-anniversary-9.7465796"
+   "title": "Canadian mine company tied to Cuba sees stock jump 90% after U.S. airstrikes in Havana",
+   "time": "2026-12-29T15:53:39.000Z",
+   "link": "https://www.cbc.ca/news/business/cuba-strike-sherritt-stock-9.7476306"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Mum killed at Christmas was kind friend, say family",
-   "time": "2026-12-29T16:19:05.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cv8ee76r02g9o"
+   "title": "'Giant of Northern Soul' DJ Russ Winstanley dies",
+   "time": "2026-12-29T22:12:18.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo"
   },
   {
    "source": "CBC",
@@ -228,16 +242,16 @@
   {
    "source": "CBC",
    "cat": "TOP",
-   "title": "‘Miraculous’ artifact sheds light on story of early Acadians",
-   "time": "2026-12-29T10:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/nova-scotia/miraculous-artifact-discovered-at-historical-acadian-settlement-9.7467974"
+   "title": "Experts warn B.C. is a prime target for cybercriminals. Here's what you should know",
+   "time": "2026-12-29T14:00:00.000Z",
+   "link": "https://www.cbc.ca/news/canada/british-columbia/bc-prime-target-for-cybercrime-9.7469177"
   },
   {
    "source": "BBC",
    "cat": "TOP",
-   "title": "Discount retailer Poundstretcher on brink of administration",
-   "time": "2026-12-29T16:18:28.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo"
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "time": "2026-12-29T20:40:58.000Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
   },
   {
    "source": "CBC",
@@ -252,34 +266,6 @@
    "title": "Why new US chip controls will be all but impossible to enforce",
    "time": "2026-12-23T09:57:01.000Z",
    "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo"
-  },
-  {
-   "source": "CBC",
-   "cat": "TOP",
-   "title": "Tim Hortons gets fancier treatment in South Korea than Canada, part of a lavish makeover",
-   "time": "2026-12-29T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/business/tim-hortons-south-korea-9.7464960"
-  },
-  {
-   "source": "BBC",
-   "cat": "TOP",
-   "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
-   "time": "2026-12-29T16:09:29.000Z",
-   "link": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o"
-  },
-  {
-   "source": "CBC",
-   "cat": "TECH",
-   "title": "Fat squirrels are getting noticed across Canada. What's behind their size?",
-   "time": "2026-12-19T09:00:00.000Z",
-   "link": "https://www.cbc.ca/news/canada/fat-squirrels-el-nino-masting-trees-9.7466193"
-  },
-  {
-   "source": "BBC",
-   "cat": "TECH",
-   "title": "Why TV prices are beating inflation",
-   "time": "2026-12-23T00:01:37.000Z",
-   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo"
   }
  ]
 }
